@@ -22,7 +22,7 @@ WITH ranked AS (
 SELECT * FROM ranked
 WHERE place <= 5;
 
--- The numbers in the four cards.
+-- The most important numbers of every station and year.
 CREATE VIEW key_numbers AS
 WITH months AS (
     SELECT
@@ -85,6 +85,30 @@ SELECT
 FROM complete_years AS c
 JOIN records AS r
     ON r.station = c.station AND r.place = 1;
+
+-- All days of a year in one text, for example '63 41 - 118'. '-' is a day without enough data.
+-- The averages are rounded up, so 50.1 stays above the limit.
+CREATE VIEW calendar AS
+WITH period AS (
+    SELECT date_trunc('year', MIN(day)) AS first_day, MAX(day) AS last_day
+    FROM days
+),
+all_days AS (
+    SELECT
+        st.station_code,
+        st.station,
+        UNNEST(generate_series(p.first_day, p.last_day, INTERVAL 1 DAY))::DATE AS day
+    FROM stations AS st
+    CROSS JOIN period AS p
+)
+SELECT
+    a.station,
+    YEAR(a.day) AS year,
+    STRING_AGG(COALESCE(CEIL(d.avg_pm10)::INTEGER::TEXT, '-'), ' ' ORDER BY a.day) AS days
+FROM all_days AS a
+LEFT JOIN days AS d USING (station_code, day)
+GROUP BY a.station, YEAR(a.day)
+HAVING COUNT(d.day) > 0;
 
 -- One row with the facts about the data.
 CREATE VIEW facts AS

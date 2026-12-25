@@ -38,11 +38,11 @@ official files on the internet  ->  SQL in DuckDB  ->  small CSV files  ->  web 
 | `06_months_and_hours.sql` | Which months and hours are the worst? | `CASE`, `GROUP BY`, `JOIN` |
 | `07_streaks.sql` | How many polluted days in a row? | `ROW_NUMBER`, gaps and islands |
 | `08_wind.sql` | Are calm days more polluted? | `JOIN` with weather data, `NTILE` |
-| `09_page.sql` | The answers that the page shows | first row of each group with `ROW_NUMBER` |
+| `09_page.sql` | The answers that the page shows, and a calendar with every day | first row of each group with `ROW_NUMBER`, `STRING_AGG` |
 | `10_checks.sql` | Stops everything if a number looks wrong | subqueries, `CASE` |
 | `11_export.sql` | Saves the answers in `data/` | `COPY` |
 
-The page (`index.html`, `style.css`, `page.js`) only shows the CSV files. It does not count anything. The charts are drawn with Vega-Lite.
+The page (`index.html`, `style.css`, `page.js`) only shows the CSV files. It does not count anything. There is no chart library: the charts are HTML elements with a height or a color from the data.
 
 Every Monday GitHub Actions runs the SQL with new data and publishes the page again. If a test or a check fails, the old page stays.
 

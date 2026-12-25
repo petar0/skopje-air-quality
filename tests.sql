@@ -37,11 +37,16 @@ INSERT INTO raw VALUES
     ('MK/SPO-MK0047A_00005_100', '2023-02-01 14:00', 75, -1),    -- looks normal, but it is invalid
     ('MK/SPO-MK0047A_00005_100', '2023-02-01 15:00', -5, 1);     -- valid, but impossible
 
+-- The page needs the table with the wind, the tests do not.
+CREATE TABLE weather (day DATE, wind_kmh DOUBLE);
+
 .read sql/03_clean.sql
 .read sql/04_days.sql
 .read sql/05_years.sql
 .read sql/06_months_and_hours.sql
 .read sql/07_streaks.sql
+.read sql/08_wind.sql
+.read sql/09_page.sql
 
 -- Every test must say 'ok'.
 SELECT
@@ -72,4 +77,9 @@ SELECT
         WHEN (SELECT LIST(days_in_a_row ORDER BY first_day) FROM streaks WHERE station = 'Centar')
            = [35, 2, 1] THEN 'ok'
         ELSE error('A streak must stop at a clean or a missing day')
-    END AS streaks;
+    END AS streaks,
+    CASE
+        WHEN (SELECT days FROM calendar WHERE station = 'Centar' AND year = 2023) = '80 80 - 50 51'
+         AND (SELECT len(string_split(days, ' ')) FROM calendar WHERE station = 'Karposh' AND year = 2022) = 365 THEN 'ok'
+        ELSE error('The calendar must have every day, also the ones without data')
+    END AS calendar;

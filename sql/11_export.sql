@@ -2,6 +2,7 @@
 COPY facts TO 'data/facts.csv';
 COPY (FROM station_summary ORDER BY station)                     TO 'data/station_summary.csv';
 COPY (FROM key_numbers     ORDER BY station, year)               TO 'data/key_numbers.csv';
+COPY (FROM calendar        ORDER BY station, year)               TO 'data/calendar.csv';
 COPY (FROM yearly_days     ORDER BY station, year)               TO 'data/yearly_days.csv';
 COPY (FROM monthly_days    ORDER BY station, year, month)        TO 'data/monthly_days.csv';
 COPY (FROM hourly_pattern  ORDER BY station, year, season, hour) TO 'data/hourly_pattern.csv';
