@@ -8,7 +8,7 @@ How many days a year is the air in Skopje above the EU limit? This project answe
 
 ## The problem
 
-EU rules allow at most 35 days a year with an average PM10 above 50 µg/m³. The raw data cannot answer this directly: it is split into 18 files, one fifth of the hours are invalid, and some stations reported from two instruments at the same time.
+EU rules allow at most 35 days a year with an average PM10 above 50 µg/m³. The raw data cannot answer this directly: it is split into 18 files, one fifth of the hours are invalid, and some stations sent the same measurement twice, the second time one or two hours late.
 
 ## Results
 
@@ -20,7 +20,7 @@ Data until 25 December 2026. The live page has newer numbers.
 - **Calm days are worse.** Since 2021, 64% of the calmest winter days were polluted, but only 36% of the windiest ones.
 - **The longest streak was 39 polluted days in a row**, in Centar, from 8 December 2013 to 15 January 2014.
 
-**Check:** 50 of 58 yearly counts are equal to the official numbers of the Ministry of Environment. The other 8 differ by at most 4 days.
+**Check:** all 58 yearly counts are equal to the official numbers of the Ministry of Environment.
 
 ## How it works
 
@@ -32,7 +32,7 @@ official files on the internet  ->  SQL in DuckDB  ->  small CSV files  ->  web 
 |---|---|---|
 | `01_rules.sql` | The counting rules and the stations | `CREATE TABLE`, `INSERT` |
 | `02_download.sql` | Reads the air and wind data straight from the internet | `read_parquet`, `read_csv` |
-| `03_clean.sql` | Removes invalid hours and merges instruments | `AVG`, primary and foreign key, `CHECK` |
+| `03_clean.sql` | Removes invalid hours and copies of the same measurement | `JOIN`, `MIN`, primary and foreign key, `CHECK` |
 | `04_days.sql` | What was the average of each day? | `GROUP BY`, `HAVING` |
 | `05_years.sql` | How many polluted days a year? Is it better than last year? | CTE, `FILTER`, `CASE`, `RANK`, `LAG` |
 | `06_months_and_hours.sql` | Which months and hours are the worst? | `CASE`, `GROUP BY`, `JOIN` |

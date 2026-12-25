@@ -76,10 +76,12 @@ function showFacts() {
   show("fact-stations", `${facts.stations} stations`);
   show("fact-years", `${facts.first_year}–${facts.last_year}`);
   show("fact-rows", `${number(facts.raw_rows)} hourly rows`);
-  show("quality-check", `${facts.years_equal} of ${facts.years_checked} yearly counts are the same as the numbers `
-    + `of the Ministry of Environment. The others differ by at most ${facts.max_difference} days.`);
+  const allEqual = facts.years_equal === facts.years_checked;
+  show("quality-check", `${allEqual ? "All" : `${facts.years_equal} of`} ${facts.years_checked} yearly counts are the same `
+    + `as the numbers of the Ministry of Environment.`
+    + (allEqual ? "" : ` The others differ by at most ${facts.max_difference} days.`));
   show("quality-cleaning", `${facts.invalid_pct}% of the hourly rows were invalid and were removed. `
-    + `${number(facts.duplicate_rows)} rows came from a second instrument and were averaged.`);
+    + `${number(facts.duplicate_rows)} rows were copies of the same measurement and were left out.`);
   show("quality-update", `the SQL files run again every Monday and check themselves. `
     + `The newest measurement is from ${longDate(facts.newest_day)}.`);
 }

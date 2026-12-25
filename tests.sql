@@ -31,7 +31,8 @@ WHERE hour < hours;
 
 INSERT INTO raw VALUES
     ('MK/SPO-MK0047A_00005_100', '2023-02-01 12:00', 40, 1),
-    ('MK/SPO-MK0047A_00005_101', '2023-02-01 12:00', 60, 1),     -- a second instrument
+    ('MK/SPO-MK0047A_00005_101', '2023-02-01 12:00', 60, 1),     -- a late copy, so it does not count
+    ('MK/SPO-MK0048A_00005_101', '2023-02-01 12:00', 30, 1),     -- here 101 is the only record
     ('MK/SPO-MK0047A_00005_100', '2023-02-01 13:00', -999, -1),  -- the instrument did not work
     ('MK/SPO-MK0047A_00005_100', '2023-02-01 14:00', 75, -1),    -- looks normal, but it is invalid
     ('MK/SPO-MK0047A_00005_100', '2023-02-01 15:00', -5, 1);     -- valid, but impossible
@@ -45,8 +46,9 @@ INSERT INTO raw VALUES
 -- Every test must say 'ok'.
 SELECT
     CASE
-        WHEN (SELECT LIST(pm10) FROM measurements WHERE measured_at >= '2023-02-01') = [50] THEN 'ok'
-        ELSE error('Invalid hours must be removed and two instruments averaged')
+        WHEN (SELECT LIST(pm10 ORDER BY station_code) FROM measurements WHERE measured_at >= '2023-02-01')
+           = [40, 30] THEN 'ok'
+        ELSE error('Invalid hours and copies must be removed')
     END AS cleaning,
     CASE
         WHEN (SELECT LIST(day ORDER BY day) FROM days WHERE day >= '2023-01-01')

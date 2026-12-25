@@ -1,7 +1,7 @@
 -- Every check must say 'ok'. If one fails, DuckDB stops here and the old results stay.
 SELECT
     CASE
-        WHEN (SELECT MAX(ABS(difference)) FROM official_check) <= 5 THEN 'ok'
+        WHEN (SELECT MAX(ABS(difference)) FROM official_check) <= 2 THEN 'ok'
         ELSE error('The numbers are too far from the official ones')
     END AS close_to_official,
     CASE

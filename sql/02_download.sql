@@ -1,7 +1,7 @@
 -- DuckDB can read files straight from the internet, so SQL does the download too.
 
 -- Hourly PM10 from the European Environment Agency (EEA), for the six stations.
--- 00005 means PM10. 100, 101 and 102 are different instruments at the same station.
+-- 00005 means PM10. 100, 101 and 102 are different records of the same station.
 SET VARIABLE finished_years = [
     'MK0030A_00005_100', 'MK0030A_00005_101', 'MK0030A_00005_102',
     'MK0031A_00005_100', 'MK0031A_00005_101', 'MK0031A_00005_102',

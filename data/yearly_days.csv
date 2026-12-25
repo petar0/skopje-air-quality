@@ -13,14 +13,14 @@ Centar,2023,327,86,44.3,90,true,complete,2023-12-31
 Centar,2024,355,101,43.9,97,true,complete,2024-12-31
 Centar,2025,363,101,44.5,99,true,complete,2025-12-31
 Centar,2026,352,64,34.0,96,true,in progress,2026-12-24
-Gazi Baba,2013,209,124,68.0,57,true,too few days,2013-08-09
-Gazi Baba,2014,170,127,84.6,47,true,too few days,2014-12-31
-Gazi Baba,2015,332,162,80.9,91,true,complete,2015-12-31
-Gazi Baba,2016,260,161,84.4,71,true,too few days,2016-12-31
-Gazi Baba,2017,350,169,73.2,96,true,complete,2017-12-31
+Gazi Baba,2013,208,121,68.1,57,true,too few days,2013-08-09
+Gazi Baba,2014,170,126,84.5,47,true,too few days,2014-12-31
+Gazi Baba,2015,331,161,81.0,91,true,complete,2015-12-31
+Gazi Baba,2016,259,161,84.0,71,true,too few days,2016-12-31
+Gazi Baba,2017,348,168,73.3,95,true,complete,2017-12-31
 Gazi Baba,2018,202,52,50.5,55,true,too few days,2018-08-12
-Gazi Baba,2019,126,35,41.5,35,false,too few days,2019-12-31
-Gazi Baba,2020,360,80,37.0,98,true,complete,2020-12-31
+Gazi Baba,2019,125,36,41.5,34,true,too few days,2019-12-31
+Gazi Baba,2020,360,81,37.0,98,true,complete,2020-12-31
 Gazi Baba,2021,355,70,35.1,97,true,complete,2021-12-31
 Gazi Baba,2022,360,70,35.4,99,true,complete,2022-12-31
 Gazi Baba,2023,359,60,33.7,98,true,complete,2023-12-31
@@ -41,14 +41,14 @@ Karposh,2023,305,53,37.5,84,true,complete,2023-12-31
 Karposh,2024,348,64,35.7,95,true,complete,2024-12-31
 Karposh,2025,359,59,31.3,98,true,complete,2025-12-31
 Karposh,2026,349,42,31.8,96,true,in progress,2026-12-24
-Lisice,2013,349,195,85.7,96,true,complete,2013-12-31
-Lisice,2014,350,215,90.2,96,true,complete,2014-12-31
+Lisice,2013,348,195,85.8,95,true,complete,2013-12-31
+Lisice,2014,348,213,89.6,95,true,complete,2014-12-31
 Lisice,2015,365,163,88.5,100,true,complete,2015-12-31
-Lisice,2016,351,160,79.5,96,true,complete,2016-12-31
-Lisice,2017,356,145,75.3,98,true,complete,2017-12-31
-Lisice,2018,276,69,56.3,76,true,complete,2018-10-03
-Lisice,2019,14,7,54.4,4,false,too few days,2019-12-31
-Lisice,2020,360,132,60.4,98,true,complete,2020-12-31
+Lisice,2016,351,162,79.5,96,true,complete,2016-12-31
+Lisice,2017,356,148,75.3,98,true,complete,2017-12-31
+Lisice,2018,275,72,56.3,75,true,complete,2018-10-02
+Lisice,2019,14,9,54.9,4,false,too few days,2019-12-31
+Lisice,2020,360,136,60.4,98,true,complete,2020-12-31
 Lisice,2021,362,120,52.7,99,true,complete,2021-12-31
 Lisice,2022,361,118,49.9,99,true,complete,2022-12-31
 Lisice,2023,360,91,48.3,99,true,complete,2023-12-31
