@@ -1,0 +1,59 @@
+station,year,our_days,official_days,difference
+Centar,2013,170,170,0
+Centar,2014,160,160,0
+Centar,2015,125,125,0
+Centar,2016,138,138,0
+Centar,2017,108,108,0
+Centar,2018,109,109,0
+Centar,2019,92,92,0
+Centar,2020,97,97,0
+Centar,2021,99,99,0
+Centar,2022,118,118,0
+Centar,2023,86,86,0
+Centar,2024,101,101,0
+Centar,2025,101,101,0
+Gazi Baba,2015,162,161,1
+Gazi Baba,2017,169,168,1
+Gazi Baba,2020,80,81,-1
+Gazi Baba,2021,70,70,0
+Gazi Baba,2022,70,70,0
+Gazi Baba,2023,60,60,0
+Gazi Baba,2024,63,63,0
+Gazi Baba,2025,58,58,0
+Karposh,2013,132,132,0
+Karposh,2014,141,141,0
+Karposh,2015,105,105,0
+Karposh,2016,134,134,0
+Karposh,2017,131,131,0
+Karposh,2018,125,125,0
+Karposh,2019,84,84,0
+Karposh,2020,97,97,0
+Karposh,2021,84,84,0
+Karposh,2022,67,67,0
+Karposh,2023,53,53,0
+Karposh,2024,64,64,0
+Karposh,2025,59,59,0
+Lisice,2013,195,195,0
+Lisice,2014,215,213,2
+Lisice,2015,163,163,0
+Lisice,2016,160,162,-2
+Lisice,2017,145,148,-3
+Lisice,2018,69,72,-3
+Lisice,2020,132,136,-4
+Lisice,2021,120,120,0
+Lisice,2022,118,118,0
+Lisice,2023,91,91,0
+Lisice,2024,103,103,0
+Lisice,2025,104,104,0
+Miladinovci,2015,66,66,0
+Miladinovci,2016,89,89,0
+Miladinovci,2017,109,109,0
+Miladinovci,2018,109,109,0
+Miladinovci,2019,101,101,0
+Miladinovci,2022,32,32,0
+Miladinovci,2023,35,35,0
+Miladinovci,2024,34,34,0
+Miladinovci,2025,36,36,0
+Rektorat,2022,102,102,0
+Rektorat,2024,86,86,0
+Rektorat,2025,78,78,0

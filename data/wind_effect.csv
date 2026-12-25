@@ -1,0 +1,25 @@
+station,wind_group,from_kmh,to_kmh,days,polluted_days,polluted_pct
+Centar,1,0.8,3.4,172,130,76
+Centar,2,3.4,4.7,172,99,58
+Centar,3,4.7,6.2,172,85,49
+Centar,4,6.2,13.0,172,80,47
+Gazi Baba,1,0.8,3.4,172,96,56
+Gazi Baba,2,3.4,4.7,172,81,47
+Gazi Baba,3,4.7,6.2,171,65,38
+Gazi Baba,4,6.2,13.0,171,53,31
+Karposh,1,0.8,3.3,161,98,61
+Karposh,2,3.3,4.7,161,68,42
+Karposh,3,4.7,6.1,161,69,43
+Karposh,4,6.1,13.0,161,52,32
+Lisice,1,0.8,3.4,174,140,80
+Lisice,2,3.4,4.7,174,124,71
+Lisice,3,4.7,6.2,174,107,61
+Lisice,4,6.2,13.0,173,91,53
+Miladinovci,1,0.8,3.3,162,66,41
+Miladinovci,2,3.3,4.7,162,45,28
+Miladinovci,3,4.7,6.1,162,30,19
+Miladinovci,4,6.1,13.0,162,22,14
+Rektorat,1,0.8,3.1,144,102,71
+Rektorat,2,3.1,4.6,144,88,61
+Rektorat,3,4.6,6.1,144,82,57
+Rektorat,4,6.1,13.0,144,59,41

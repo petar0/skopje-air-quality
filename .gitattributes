@@ -1,0 +1,4 @@
+# Same line endings on Windows and Linux
+* text=auto eol=lf
+# GitHub does not count SQL as a programming language on its own, so we ask for it
+*.sql linguist-language=SQL linguist-detectable=true

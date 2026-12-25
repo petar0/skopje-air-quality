@@ -1,0 +1,2 @@
+daily_limit,allowed_days,stations,first_year,last_year,newest_day,raw_rows,invalid_pct,duplicate_rows,years_checked,years_equal,max_difference
+50,35,6,2013,2026,2026-12-25,1003601,20,208726,58,50,4

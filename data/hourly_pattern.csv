@@ -1,0 +1,3625 @@
+station,year,season,hour,avg_pm10
+Centar,2013,Summer,0,40.2
+Centar,2013,Summer,1,38.9
+Centar,2013,Summer,2,39.0
+Centar,2013,Summer,3,40.3
+Centar,2013,Summer,4,40.3
+Centar,2013,Summer,5,42.6
+Centar,2013,Summer,6,44.9
+Centar,2013,Summer,7,47.3
+Centar,2013,Summer,8,48.9
+Centar,2013,Summer,9,46.6
+Centar,2013,Summer,10,43.7
+Centar,2013,Summer,11,40.2
+Centar,2013,Summer,12,37.4
+Centar,2013,Summer,13,36.0
+Centar,2013,Summer,14,35.7
+Centar,2013,Summer,15,35.7
+Centar,2013,Summer,16,36.0
+Centar,2013,Summer,17,36.3
+Centar,2013,Summer,18,37.5
+Centar,2013,Summer,19,40.7
+Centar,2013,Summer,20,42.4
+Centar,2013,Summer,21,42.5
+Centar,2013,Summer,22,42.8
+Centar,2013,Summer,23,40.9
+Centar,2013,Winter,0,142.8
+Centar,2013,Winter,1,136.2
+Centar,2013,Winter,2,135.3
+Centar,2013,Winter,3,124.7
+Centar,2013,Winter,4,120.2
+Centar,2013,Winter,5,114.2
+Centar,2013,Winter,6,115.5
+Centar,2013,Winter,7,120.0
+Centar,2013,Winter,8,125.1
+Centar,2013,Winter,9,127.1
+Centar,2013,Winter,10,124.3
+Centar,2013,Winter,11,115.7
+Centar,2013,Winter,12,107.9
+Centar,2013,Winter,13,104.3
+Centar,2013,Winter,14,105.7
+Centar,2013,Winter,15,111.3
+Centar,2013,Winter,16,113.7
+Centar,2013,Winter,17,125.9
+Centar,2013,Winter,18,135.3
+Centar,2013,Winter,19,143.9
+Centar,2013,Winter,20,151.3
+Centar,2013,Winter,21,150.3
+Centar,2013,Winter,22,155.5
+Centar,2013,Winter,23,145.8
+Centar,2014,Summer,0,37.9
+Centar,2014,Summer,1,37.8
+Centar,2014,Summer,2,37.7
+Centar,2014,Summer,3,37.4
+Centar,2014,Summer,4,37.6
+Centar,2014,Summer,5,37.9
+Centar,2014,Summer,6,38.7
+Centar,2014,Summer,7,39.5
+Centar,2014,Summer,8,42.6
+Centar,2014,Summer,9,44.4
+Centar,2014,Summer,10,42.1
+Centar,2014,Summer,11,39.0
+Centar,2014,Summer,12,36.7
+Centar,2014,Summer,13,35.0
+Centar,2014,Summer,14,33.6
+Centar,2014,Summer,15,33.2
+Centar,2014,Summer,16,32.8
+Centar,2014,Summer,17,32.9
+Centar,2014,Summer,18,33.9
+Centar,2014,Summer,19,35.8
+Centar,2014,Summer,20,36.4
+Centar,2014,Summer,21,37.3
+Centar,2014,Summer,22,37.2
+Centar,2014,Summer,23,37.2
+Centar,2014,Winter,0,123.0
+Centar,2014,Winter,1,119.3
+Centar,2014,Winter,2,113.6
+Centar,2014,Winter,3,107.5
+Centar,2014,Winter,4,102.3
+Centar,2014,Winter,5,99.2
+Centar,2014,Winter,6,99.1
+Centar,2014,Winter,7,99.7
+Centar,2014,Winter,8,100.2
+Centar,2014,Winter,9,105.9
+Centar,2014,Winter,10,106.6
+Centar,2014,Winter,11,97.0
+Centar,2014,Winter,12,91.4
+Centar,2014,Winter,13,88.0
+Centar,2014,Winter,14,87.7
+Centar,2014,Winter,15,89.7
+Centar,2014,Winter,16,94.5
+Centar,2014,Winter,17,101.6
+Centar,2014,Winter,18,111.8
+Centar,2014,Winter,19,118.5
+Centar,2014,Winter,20,128.3
+Centar,2014,Winter,21,130.8
+Centar,2014,Winter,22,130.4
+Centar,2014,Winter,23,125.7
+Centar,2015,Summer,0,43.1
+Centar,2015,Summer,1,39.4
+Centar,2015,Summer,2,36.0
+Centar,2015,Summer,3,35.3
+Centar,2015,Summer,4,35.1
+Centar,2015,Summer,5,36.1
+Centar,2015,Summer,6,36.6
+Centar,2015,Summer,7,37.2
+Centar,2015,Summer,8,36.9
+Centar,2015,Summer,9,34.7
+Centar,2015,Summer,10,29.4
+Centar,2015,Summer,11,27.0
+Centar,2015,Summer,12,25.1
+Centar,2015,Summer,13,24.4
+Centar,2015,Summer,14,24.5
+Centar,2015,Summer,15,25.5
+Centar,2015,Summer,16,26.1
+Centar,2015,Summer,17,27.3
+Centar,2015,Summer,18,31.1
+Centar,2015,Summer,19,35.7
+Centar,2015,Summer,20,39.7
+Centar,2015,Summer,21,41.3
+Centar,2015,Summer,22,43.7
+Centar,2015,Summer,23,43.6
+Centar,2015,Winter,0,154.3
+Centar,2015,Winter,1,148.5
+Centar,2015,Winter,2,143.4
+Centar,2015,Winter,3,128.2
+Centar,2015,Winter,4,131.4
+Centar,2015,Winter,5,129.2
+Centar,2015,Winter,6,118.6
+Centar,2015,Winter,7,120.4
+Centar,2015,Winter,8,126.0
+Centar,2015,Winter,9,131.8
+Centar,2015,Winter,10,127.9
+Centar,2015,Winter,11,117.3
+Centar,2015,Winter,12,112.1
+Centar,2015,Winter,13,108.1
+Centar,2015,Winter,14,108.3
+Centar,2015,Winter,15,108.7
+Centar,2015,Winter,16,112.8
+Centar,2015,Winter,17,123.3
+Centar,2015,Winter,18,138.6
+Centar,2015,Winter,19,151.9
+Centar,2015,Winter,20,156.5
+Centar,2015,Winter,21,157.6
+Centar,2015,Winter,22,158.5
+Centar,2015,Winter,23,158.1
+Centar,2016,Summer,0,35.3
+Centar,2016,Summer,1,33.3
+Centar,2016,Summer,2,31.8
+Centar,2016,Summer,3,30.5
+Centar,2016,Summer,4,29.7
+Centar,2016,Summer,5,29.6
+Centar,2016,Summer,6,29.8
+Centar,2016,Summer,7,30.4
+Centar,2016,Summer,8,32.6
+Centar,2016,Summer,9,33.7
+Centar,2016,Summer,10,32.1
+Centar,2016,Summer,11,30.0
+Centar,2016,Summer,12,30.1
+Centar,2016,Summer,13,30.4
+Centar,2016,Summer,14,30.5
+Centar,2016,Summer,15,31.4
+Centar,2016,Summer,16,32.1
+Centar,2016,Summer,17,32.7
+Centar,2016,Summer,18,35.4
+Centar,2016,Summer,19,38.3
+Centar,2016,Summer,20,38.0
+Centar,2016,Summer,21,38.3
+Centar,2016,Summer,22,37.6
+Centar,2016,Summer,23,36.1
+Centar,2016,Winter,0,142.8
+Centar,2016,Winter,1,136.5
+Centar,2016,Winter,2,130.9
+Centar,2016,Winter,3,119.6
+Centar,2016,Winter,4,114.1
+Centar,2016,Winter,5,102.4
+Centar,2016,Winter,6,97.0
+Centar,2016,Winter,7,99.7
+Centar,2016,Winter,8,103.1
+Centar,2016,Winter,9,107.9
+Centar,2016,Winter,10,100.4
+Centar,2016,Winter,11,88.4
+Centar,2016,Winter,12,82.3
+Centar,2016,Winter,13,75.9
+Centar,2016,Winter,14,77.9
+Centar,2016,Winter,15,80.9
+Centar,2016,Winter,16,89.5
+Centar,2016,Winter,17,103.7
+Centar,2016,Winter,18,120.3
+Centar,2016,Winter,19,133.2
+Centar,2016,Winter,20,137.9
+Centar,2016,Winter,21,144.3
+Centar,2016,Winter,22,149.0
+Centar,2016,Winter,23,152.5
+Centar,2017,Summer,0,34.9
+Centar,2017,Summer,1,34.5
+Centar,2017,Summer,2,33.8
+Centar,2017,Summer,3,32.8
+Centar,2017,Summer,4,31.7
+Centar,2017,Summer,5,31.3
+Centar,2017,Summer,6,30.6
+Centar,2017,Summer,7,29.3
+Centar,2017,Summer,8,30.5
+Centar,2017,Summer,9,31.6
+Centar,2017,Summer,10,31.3
+Centar,2017,Summer,11,30.7
+Centar,2017,Summer,12,30.5
+Centar,2017,Summer,13,30.0
+Centar,2017,Summer,14,29.7
+Centar,2017,Summer,15,29.5
+Centar,2017,Summer,16,30.2
+Centar,2017,Summer,17,30.2
+Centar,2017,Summer,18,31.6
+Centar,2017,Summer,19,32.9
+Centar,2017,Summer,20,34.1
+Centar,2017,Summer,21,34.9
+Centar,2017,Summer,22,35.5
+Centar,2017,Summer,23,35.2
+Centar,2017,Winter,0,115.0
+Centar,2017,Winter,1,114.1
+Centar,2017,Winter,2,110.7
+Centar,2017,Winter,3,98.1
+Centar,2017,Winter,4,90.8
+Centar,2017,Winter,5,88.0
+Centar,2017,Winter,6,89.2
+Centar,2017,Winter,7,88.5
+Centar,2017,Winter,8,89.2
+Centar,2017,Winter,9,92.7
+Centar,2017,Winter,10,94.1
+Centar,2017,Winter,11,90.1
+Centar,2017,Winter,12,82.9
+Centar,2017,Winter,13,80.5
+Centar,2017,Winter,14,83.7
+Centar,2017,Winter,15,88.7
+Centar,2017,Winter,16,96.6
+Centar,2017,Winter,17,103.1
+Centar,2017,Winter,18,115.4
+Centar,2017,Winter,19,125.0
+Centar,2017,Winter,20,132.0
+Centar,2017,Winter,21,133.5
+Centar,2017,Winter,22,130.5
+Centar,2017,Winter,23,124.3
+Centar,2018,Summer,0,35.1
+Centar,2018,Summer,1,34.6
+Centar,2018,Summer,2,34.0
+Centar,2018,Summer,3,32.6
+Centar,2018,Summer,4,31.7
+Centar,2018,Summer,5,31.5
+Centar,2018,Summer,6,31.0
+Centar,2018,Summer,7,30.8
+Centar,2018,Summer,8,31.7
+Centar,2018,Summer,9,31.0
+Centar,2018,Summer,10,30.9
+Centar,2018,Summer,11,30.4
+Centar,2018,Summer,12,30.6
+Centar,2018,Summer,13,29.9
+Centar,2018,Summer,14,30.9
+Centar,2018,Summer,15,30.8
+Centar,2018,Summer,16,31.5
+Centar,2018,Summer,17,31.1
+Centar,2018,Summer,18,33.0
+Centar,2018,Summer,19,34.7
+Centar,2018,Summer,20,35.7
+Centar,2018,Summer,21,36.0
+Centar,2018,Summer,22,37.0
+Centar,2018,Summer,23,36.2
+Centar,2018,Winter,0,96.9
+Centar,2018,Winter,1,92.3
+Centar,2018,Winter,2,87.9
+Centar,2018,Winter,3,80.7
+Centar,2018,Winter,4,76.5
+Centar,2018,Winter,5,73.5
+Centar,2018,Winter,6,73.5
+Centar,2018,Winter,7,75.8
+Centar,2018,Winter,8,76.6
+Centar,2018,Winter,9,77.2
+Centar,2018,Winter,10,76.1
+Centar,2018,Winter,11,73.0
+Centar,2018,Winter,12,65.7
+Centar,2018,Winter,13,62.8
+Centar,2018,Winter,14,61.5
+Centar,2018,Winter,15,66.4
+Centar,2018,Winter,16,74.3
+Centar,2018,Winter,17,79.5
+Centar,2018,Winter,18,89.4
+Centar,2018,Winter,19,98.3
+Centar,2018,Winter,20,102.5
+Centar,2018,Winter,21,103.5
+Centar,2018,Winter,22,103.2
+Centar,2018,Winter,23,103.0
+Centar,2019,Summer,0,34.5
+Centar,2019,Summer,1,32.3
+Centar,2019,Summer,2,30.3
+Centar,2019,Summer,3,29.8
+Centar,2019,Summer,4,28.7
+Centar,2019,Summer,5,28.0
+Centar,2019,Summer,6,27.4
+Centar,2019,Summer,7,26.2
+Centar,2019,Summer,8,27.5
+Centar,2019,Summer,9,27.9
+Centar,2019,Summer,10,27.1
+Centar,2019,Summer,11,26.5
+Centar,2019,Summer,12,25.8
+Centar,2019,Summer,13,27.0
+Centar,2019,Summer,14,26.8
+Centar,2019,Summer,15,29.1
+Centar,2019,Summer,16,29.6
+Centar,2019,Summer,17,32.0
+Centar,2019,Summer,18,32.2
+Centar,2019,Summer,19,34.3
+Centar,2019,Summer,20,35.7
+Centar,2019,Summer,21,36.3
+Centar,2019,Summer,22,36.9
+Centar,2019,Summer,23,36.0
+Centar,2019,Winter,0,78.4
+Centar,2019,Winter,1,73.1
+Centar,2019,Winter,2,67.2
+Centar,2019,Winter,3,61.3
+Centar,2019,Winter,4,57.8
+Centar,2019,Winter,5,55.3
+Centar,2019,Winter,6,55.4
+Centar,2019,Winter,7,54.5
+Centar,2019,Winter,8,58.0
+Centar,2019,Winter,9,58.5
+Centar,2019,Winter,10,56.3
+Centar,2019,Winter,11,52.1
+Centar,2019,Winter,12,50.0
+Centar,2019,Winter,13,51.3
+Centar,2019,Winter,14,51.9
+Centar,2019,Winter,15,57.2
+Centar,2019,Winter,16,60.8
+Centar,2019,Winter,17,69.0
+Centar,2019,Winter,18,76.6
+Centar,2019,Winter,19,83.7
+Centar,2019,Winter,20,88.3
+Centar,2019,Winter,21,89.4
+Centar,2019,Winter,22,93.0
+Centar,2019,Winter,23,90.0
+Centar,2020,Summer,0,29.8
+Centar,2020,Summer,1,29.6
+Centar,2020,Summer,2,28.6
+Centar,2020,Summer,3,27.5
+Centar,2020,Summer,4,26.7
+Centar,2020,Summer,5,26.4
+Centar,2020,Summer,6,25.4
+Centar,2020,Summer,7,22.7
+Centar,2020,Summer,8,22.6
+Centar,2020,Summer,9,23.9
+Centar,2020,Summer,10,24.0
+Centar,2020,Summer,11,24.5
+Centar,2020,Summer,12,24.5
+Centar,2020,Summer,13,25.6
+Centar,2020,Summer,14,26.2
+Centar,2020,Summer,15,26.6
+Centar,2020,Summer,16,26.9
+Centar,2020,Summer,17,27.2
+Centar,2020,Summer,18,29.2
+Centar,2020,Summer,19,30.7
+Centar,2020,Summer,20,31.4
+Centar,2020,Summer,21,32.2
+Centar,2020,Summer,22,31.5
+Centar,2020,Summer,23,30.6
+Centar,2020,Winter,0,95.0
+Centar,2020,Winter,1,89.8
+Centar,2020,Winter,2,87.5
+Centar,2020,Winter,3,80.0
+Centar,2020,Winter,4,76.9
+Centar,2020,Winter,5,69.9
+Centar,2020,Winter,6,64.2
+Centar,2020,Winter,7,65.3
+Centar,2020,Winter,8,68.3
+Centar,2020,Winter,9,66.8
+Centar,2020,Winter,10,62.2
+Centar,2020,Winter,11,56.3
+Centar,2020,Winter,12,51.5
+Centar,2020,Winter,13,48.7
+Centar,2020,Winter,14,49.0
+Centar,2020,Winter,15,54.5
+Centar,2020,Winter,16,59.4
+Centar,2020,Winter,17,68.4
+Centar,2020,Winter,18,80.1
+Centar,2020,Winter,19,89.1
+Centar,2020,Winter,20,89.2
+Centar,2020,Winter,21,94.8
+Centar,2020,Winter,22,94.6
+Centar,2020,Winter,23,98.4
+Centar,2021,Summer,0,37.8
+Centar,2021,Summer,1,37.7
+Centar,2021,Summer,2,36.4
+Centar,2021,Summer,3,35.5
+Centar,2021,Summer,4,34.2
+Centar,2021,Summer,5,33.6
+Centar,2021,Summer,6,32.6
+Centar,2021,Summer,7,31.5
+Centar,2021,Summer,8,31.7
+Centar,2021,Summer,9,32.0
+Centar,2021,Summer,10,32.4
+Centar,2021,Summer,11,31.7
+Centar,2021,Summer,12,31.5
+Centar,2021,Summer,13,32.3
+Centar,2021,Summer,14,32.5
+Centar,2021,Summer,15,32.6
+Centar,2021,Summer,16,33.6
+Centar,2021,Summer,17,34.8
+Centar,2021,Summer,18,36.6
+Centar,2021,Summer,19,38.7
+Centar,2021,Summer,20,39.9
+Centar,2021,Summer,21,40.0
+Centar,2021,Summer,22,39.5
+Centar,2021,Summer,23,38.4
+Centar,2021,Winter,0,76.5
+Centar,2021,Winter,1,74.1
+Centar,2021,Winter,2,65.2
+Centar,2021,Winter,3,61.3
+Centar,2021,Winter,4,60.3
+Centar,2021,Winter,5,58.0
+Centar,2021,Winter,6,56.7
+Centar,2021,Winter,7,58.2
+Centar,2021,Winter,8,59.7
+Centar,2021,Winter,9,60.2
+Centar,2021,Winter,10,57.7
+Centar,2021,Winter,11,50.1
+Centar,2021,Winter,12,43.0
+Centar,2021,Winter,13,41.0
+Centar,2021,Winter,14,41.8
+Centar,2021,Winter,15,46.6
+Centar,2021,Winter,16,51.6
+Centar,2021,Winter,17,59.0
+Centar,2021,Winter,18,66.2
+Centar,2021,Winter,19,76.1
+Centar,2021,Winter,20,79.8
+Centar,2021,Winter,21,82.5
+Centar,2021,Winter,22,81.3
+Centar,2021,Winter,23,79.2
+Centar,2022,Summer,0,37.5
+Centar,2022,Summer,1,37.9
+Centar,2022,Summer,2,37.2
+Centar,2022,Summer,3,35.9
+Centar,2022,Summer,4,34.7
+Centar,2022,Summer,5,35.1
+Centar,2022,Summer,6,34.5
+Centar,2022,Summer,7,33.2
+Centar,2022,Summer,8,34.6
+Centar,2022,Summer,9,34.5
+Centar,2022,Summer,10,34.1
+Centar,2022,Summer,11,34.1
+Centar,2022,Summer,12,34.2
+Centar,2022,Summer,13,35.0
+Centar,2022,Summer,14,34.9
+Centar,2022,Summer,15,35.8
+Centar,2022,Summer,16,36.5
+Centar,2022,Summer,17,36.5
+Centar,2022,Summer,18,39.1
+Centar,2022,Summer,19,40.0
+Centar,2022,Summer,20,40.2
+Centar,2022,Summer,21,39.9
+Centar,2022,Summer,22,39.8
+Centar,2022,Summer,23,39.1
+Centar,2022,Winter,0,86.8
+Centar,2022,Winter,1,84.2
+Centar,2022,Winter,2,78.3
+Centar,2022,Winter,3,76.2
+Centar,2022,Winter,4,71.4
+Centar,2022,Winter,5,68.4
+Centar,2022,Winter,6,66.6
+Centar,2022,Winter,7,67.1
+Centar,2022,Winter,8,66.1
+Centar,2022,Winter,9,64.9
+Centar,2022,Winter,10,66.1
+Centar,2022,Winter,11,62.3
+Centar,2022,Winter,12,57.4
+Centar,2022,Winter,13,54.5
+Centar,2022,Winter,14,55.6
+Centar,2022,Winter,15,59.2
+Centar,2022,Winter,16,63.5
+Centar,2022,Winter,17,65.6
+Centar,2022,Winter,18,70.7
+Centar,2022,Winter,19,76.4
+Centar,2022,Winter,20,83.9
+Centar,2022,Winter,21,88.2
+Centar,2022,Winter,22,87.4
+Centar,2022,Winter,23,86.1
+Centar,2023,Summer,0,31.1
+Centar,2023,Summer,1,31.3
+Centar,2023,Summer,2,30.1
+Centar,2023,Summer,3,28.7
+Centar,2023,Summer,4,27.9
+Centar,2023,Summer,5,27.4
+Centar,2023,Summer,6,26.9
+Centar,2023,Summer,7,25.6
+Centar,2023,Summer,8,26.7
+Centar,2023,Summer,9,28.1
+Centar,2023,Summer,10,28.4
+Centar,2023,Summer,11,28.5
+Centar,2023,Summer,12,28.9
+Centar,2023,Summer,13,30.7
+Centar,2023,Summer,14,31.4
+Centar,2023,Summer,15,32.3
+Centar,2023,Summer,16,34.4
+Centar,2023,Summer,17,33.7
+Centar,2023,Summer,18,35.3
+Centar,2023,Summer,19,36.1
+Centar,2023,Summer,20,35.6
+Centar,2023,Summer,21,34.4
+Centar,2023,Summer,22,33.1
+Centar,2023,Summer,23,31.6
+Centar,2023,Winter,0,78.3
+Centar,2023,Winter,1,74.7
+Centar,2023,Winter,2,75.9
+Centar,2023,Winter,3,69.2
+Centar,2023,Winter,4,67.3
+Centar,2023,Winter,5,62.6
+Centar,2023,Winter,6,61.7
+Centar,2023,Winter,7,62.9
+Centar,2023,Winter,8,64.4
+Centar,2023,Winter,9,66.0
+Centar,2023,Winter,10,65.2
+Centar,2023,Winter,11,61.5
+Centar,2023,Winter,12,58.1
+Centar,2023,Winter,13,55.4
+Centar,2023,Winter,14,52.3
+Centar,2023,Winter,15,53.6
+Centar,2023,Winter,16,58.2
+Centar,2023,Winter,17,60.2
+Centar,2023,Winter,18,66.9
+Centar,2023,Winter,19,73.6
+Centar,2023,Winter,20,76.7
+Centar,2023,Winter,21,79.6
+Centar,2023,Winter,22,81.4
+Centar,2023,Winter,23,81.3
+Centar,2024,Summer,0,34.1
+Centar,2024,Summer,1,33.4
+Centar,2024,Summer,2,29.8
+Centar,2024,Summer,3,28.8
+Centar,2024,Summer,4,27.6
+Centar,2024,Summer,5,30.2
+Centar,2024,Summer,6,38.3
+Centar,2024,Summer,7,45.3
+Centar,2024,Summer,8,45.9
+Centar,2024,Summer,9,39.2
+Centar,2024,Summer,10,40.0
+Centar,2024,Summer,11,33.4
+Centar,2024,Summer,12,32.1
+Centar,2024,Summer,13,33.6
+Centar,2024,Summer,14,31.4
+Centar,2024,Summer,15,33.7
+Centar,2024,Summer,16,36.3
+Centar,2024,Summer,17,34.0
+Centar,2024,Summer,18,40.9
+Centar,2024,Summer,19,39.9
+Centar,2024,Summer,20,40.3
+Centar,2024,Summer,21,39.9
+Centar,2024,Summer,22,39.3
+Centar,2024,Summer,23,36.9
+Centar,2024,Winter,0,69.9
+Centar,2024,Winter,1,68.7
+Centar,2024,Winter,2,65.1
+Centar,2024,Winter,3,58.0
+Centar,2024,Winter,4,56.5
+Centar,2024,Winter,5,55.0
+Centar,2024,Winter,6,53.5
+Centar,2024,Winter,7,55.1
+Centar,2024,Winter,8,58.6
+Centar,2024,Winter,9,60.5
+Centar,2024,Winter,10,61.0
+Centar,2024,Winter,11,56.6
+Centar,2024,Winter,12,51.2
+Centar,2024,Winter,13,49.3
+Centar,2024,Winter,14,48.9
+Centar,2024,Winter,15,52.3
+Centar,2024,Winter,16,59.7
+Centar,2024,Winter,17,59.5
+Centar,2024,Winter,18,62.9
+Centar,2024,Winter,19,70.5
+Centar,2024,Winter,20,72.5
+Centar,2024,Winter,21,71.3
+Centar,2024,Winter,22,69.3
+Centar,2024,Winter,23,69.8
+Centar,2025,Summer,0,31.1
+Centar,2025,Summer,1,29.7
+Centar,2025,Summer,2,27.4
+Centar,2025,Summer,3,26.3
+Centar,2025,Summer,4,25.8
+Centar,2025,Summer,5,27.3
+Centar,2025,Summer,6,35.3
+Centar,2025,Summer,7,44.0
+Centar,2025,Summer,8,41.2
+Centar,2025,Summer,9,41.6
+Centar,2025,Summer,10,35.8
+Centar,2025,Summer,11,30.8
+Centar,2025,Summer,12,28.1
+Centar,2025,Summer,13,28.9
+Centar,2025,Summer,14,27.9
+Centar,2025,Summer,15,27.3
+Centar,2025,Summer,16,28.4
+Centar,2025,Summer,17,26.3
+Centar,2025,Summer,18,29.7
+Centar,2025,Summer,19,30.2
+Centar,2025,Summer,20,33.7
+Centar,2025,Summer,21,34.0
+Centar,2025,Summer,22,35.9
+Centar,2025,Summer,23,33.1
+Centar,2025,Winter,0,70.1
+Centar,2025,Winter,1,67.2
+Centar,2025,Winter,2,65.1
+Centar,2025,Winter,3,63.0
+Centar,2025,Winter,4,60.3
+Centar,2025,Winter,5,57.2
+Centar,2025,Winter,6,59.0
+Centar,2025,Winter,7,61.9
+Centar,2025,Winter,8,65.1
+Centar,2025,Winter,9,69.7
+Centar,2025,Winter,10,67.5
+Centar,2025,Winter,11,63.0
+Centar,2025,Winter,12,61.6
+Centar,2025,Winter,13,63.1
+Centar,2025,Winter,14,65.4
+Centar,2025,Winter,15,68.9
+Centar,2025,Winter,16,65.1
+Centar,2025,Winter,17,66.8
+Centar,2025,Winter,18,69.2
+Centar,2025,Winter,19,72.9
+Centar,2025,Winter,20,74.8
+Centar,2025,Winter,21,75.6
+Centar,2025,Winter,22,76.1
+Centar,2025,Winter,23,74.1
+Centar,2026,Summer,0,21.2
+Centar,2026,Summer,1,20.3
+Centar,2026,Summer,2,19.9
+Centar,2026,Summer,3,18.2
+Centar,2026,Summer,4,18.0
+Centar,2026,Summer,5,18.8
+Centar,2026,Summer,6,22.5
+Centar,2026,Summer,7,28.3
+Centar,2026,Summer,8,31.5
+Centar,2026,Summer,9,28.0
+Centar,2026,Summer,10,24.9
+Centar,2026,Summer,11,22.1
+Centar,2026,Summer,12,20.5
+Centar,2026,Summer,13,20.8
+Centar,2026,Summer,14,20.3
+Centar,2026,Summer,15,21.3
+Centar,2026,Summer,16,22.3
+Centar,2026,Summer,17,26.5
+Centar,2026,Summer,18,20.0
+Centar,2026,Summer,19,20.8
+Centar,2026,Summer,20,24.2
+Centar,2026,Summer,21,23.3
+Centar,2026,Summer,22,23.4
+Centar,2026,Summer,23,22.6
+Centar,2026,Winter,0,51.2
+Centar,2026,Winter,1,47.3
+Centar,2026,Winter,2,43.3
+Centar,2026,Winter,3,42.7
+Centar,2026,Winter,4,40.5
+Centar,2026,Winter,5,38.4
+Centar,2026,Winter,6,39.4
+Centar,2026,Winter,7,43.3
+Centar,2026,Winter,8,47.2
+Centar,2026,Winter,9,50.2
+Centar,2026,Winter,10,51.0
+Centar,2026,Winter,11,49.4
+Centar,2026,Winter,12,47.4
+Centar,2026,Winter,13,46.5
+Centar,2026,Winter,14,48.8
+Centar,2026,Winter,15,53.5
+Centar,2026,Winter,16,54.7
+Centar,2026,Winter,17,51.4
+Centar,2026,Winter,18,53.5
+Centar,2026,Winter,19,57.8
+Centar,2026,Winter,20,60.3
+Centar,2026,Winter,21,58.4
+Centar,2026,Winter,22,58.1
+Centar,2026,Winter,23,55.6
+Gazi Baba,2013,Summer,0,62.6
+Gazi Baba,2013,Summer,1,61.7
+Gazi Baba,2013,Summer,2,60.5
+Gazi Baba,2013,Summer,3,57.8
+Gazi Baba,2013,Summer,4,57.6
+Gazi Baba,2013,Summer,5,56.5
+Gazi Baba,2013,Summer,6,41.2
+Gazi Baba,2013,Summer,7,21.2
+Gazi Baba,2013,Summer,8,18.5
+Gazi Baba,2013,Summer,9,22.6
+Gazi Baba,2013,Summer,10,22.2
+Gazi Baba,2013,Summer,11,23.8
+Gazi Baba,2013,Summer,12,29.2
+Gazi Baba,2013,Summer,13,33.8
+Gazi Baba,2013,Summer,14,34.3
+Gazi Baba,2013,Summer,15,35.9
+Gazi Baba,2013,Summer,16,44.3
+Gazi Baba,2013,Summer,17,58.5
+Gazi Baba,2013,Summer,18,73.5
+Gazi Baba,2013,Summer,19,91.2
+Gazi Baba,2013,Summer,20,103.0
+Gazi Baba,2013,Summer,21,91.7
+Gazi Baba,2013,Summer,22,72.4
+Gazi Baba,2013,Summer,23,64.3
+Gazi Baba,2013,Winter,0,129.6
+Gazi Baba,2013,Winter,1,132.4
+Gazi Baba,2013,Winter,2,129.8
+Gazi Baba,2013,Winter,3,116.5
+Gazi Baba,2013,Winter,4,104.3
+Gazi Baba,2013,Winter,5,96.4
+Gazi Baba,2013,Winter,6,95.6
+Gazi Baba,2013,Winter,7,90.5
+Gazi Baba,2013,Winter,8,84.0
+Gazi Baba,2013,Winter,9,78.6
+Gazi Baba,2013,Winter,10,83.2
+Gazi Baba,2013,Winter,11,84.1
+Gazi Baba,2013,Winter,12,76.7
+Gazi Baba,2013,Winter,13,73.6
+Gazi Baba,2013,Winter,14,74.2
+Gazi Baba,2013,Winter,15,76.7
+Gazi Baba,2013,Winter,16,90.0
+Gazi Baba,2013,Winter,17,110.1
+Gazi Baba,2013,Winter,18,121.6
+Gazi Baba,2013,Winter,19,120.5
+Gazi Baba,2013,Winter,20,122.5
+Gazi Baba,2013,Winter,21,130.6
+Gazi Baba,2013,Winter,22,132.5
+Gazi Baba,2013,Winter,23,130.5
+Gazi Baba,2014,Summer,0,66.1
+Gazi Baba,2014,Summer,1,67.7
+Gazi Baba,2014,Summer,2,75.3
+Gazi Baba,2014,Summer,3,78.8
+Gazi Baba,2014,Summer,4,77.5
+Gazi Baba,2014,Summer,5,75.1
+Gazi Baba,2014,Summer,6,63.1
+Gazi Baba,2014,Summer,7,37.9
+Gazi Baba,2014,Summer,8,21.1
+Gazi Baba,2014,Summer,9,24.6
+Gazi Baba,2014,Summer,10,33.2
+Gazi Baba,2014,Summer,11,36.1
+Gazi Baba,2014,Summer,12,30.8
+Gazi Baba,2014,Summer,13,29.2
+Gazi Baba,2014,Summer,14,35.9
+Gazi Baba,2014,Summer,15,39.0
+Gazi Baba,2014,Summer,16,52.9
+Gazi Baba,2014,Summer,17,72.8
+Gazi Baba,2014,Summer,18,80.8
+Gazi Baba,2014,Summer,19,99.9
+Gazi Baba,2014,Summer,20,108.6
+Gazi Baba,2014,Summer,21,90.5
+Gazi Baba,2014,Summer,22,72.9
+Gazi Baba,2014,Summer,23,66.7
+Gazi Baba,2014,Winter,0,150.9
+Gazi Baba,2014,Winter,1,148.7
+Gazi Baba,2014,Winter,2,139.6
+Gazi Baba,2014,Winter,3,124.9
+Gazi Baba,2014,Winter,4,115.8
+Gazi Baba,2014,Winter,5,109.8
+Gazi Baba,2014,Winter,6,103.4
+Gazi Baba,2014,Winter,7,99.4
+Gazi Baba,2014,Winter,8,90.3
+Gazi Baba,2014,Winter,9,79.2
+Gazi Baba,2014,Winter,10,80.4
+Gazi Baba,2014,Winter,11,87.0
+Gazi Baba,2014,Winter,12,80.8
+Gazi Baba,2014,Winter,13,75.0
+Gazi Baba,2014,Winter,14,80.7
+Gazi Baba,2014,Winter,15,92.8
+Gazi Baba,2014,Winter,16,113.5
+Gazi Baba,2014,Winter,17,133.3
+Gazi Baba,2014,Winter,18,147.5
+Gazi Baba,2014,Winter,19,161.0
+Gazi Baba,2014,Winter,20,162.5
+Gazi Baba,2014,Winter,21,157.3
+Gazi Baba,2014,Winter,22,154.3
+Gazi Baba,2014,Winter,23,152.2
+Gazi Baba,2015,Summer,0,58.2
+Gazi Baba,2015,Summer,1,55.6
+Gazi Baba,2015,Summer,2,56.6
+Gazi Baba,2015,Summer,3,52.6
+Gazi Baba,2015,Summer,4,51.9
+Gazi Baba,2015,Summer,5,47.9
+Gazi Baba,2015,Summer,6,37.4
+Gazi Baba,2015,Summer,7,28.0
+Gazi Baba,2015,Summer,8,16.4
+Gazi Baba,2015,Summer,9,8.3
+Gazi Baba,2015,Summer,10,10.6
+Gazi Baba,2015,Summer,11,11.9
+Gazi Baba,2015,Summer,12,19.5
+Gazi Baba,2015,Summer,13,19.4
+Gazi Baba,2015,Summer,14,29.4
+Gazi Baba,2015,Summer,15,29.5
+Gazi Baba,2015,Summer,16,42.1
+Gazi Baba,2015,Summer,17,47.0
+Gazi Baba,2015,Summer,18,61.6
+Gazi Baba,2015,Summer,19,78.1
+Gazi Baba,2015,Summer,20,78.5
+Gazi Baba,2015,Summer,21,83.0
+Gazi Baba,2015,Summer,22,71.5
+Gazi Baba,2015,Summer,23,61.1
+Gazi Baba,2015,Winter,0,190.7
+Gazi Baba,2015,Winter,1,189.9
+Gazi Baba,2015,Winter,2,174.3
+Gazi Baba,2015,Winter,3,168.6
+Gazi Baba,2015,Winter,4,152.2
+Gazi Baba,2015,Winter,5,139.5
+Gazi Baba,2015,Winter,6,129.6
+Gazi Baba,2015,Winter,7,120.5
+Gazi Baba,2015,Winter,8,107.8
+Gazi Baba,2015,Winter,9,107.8
+Gazi Baba,2015,Winter,10,108.9
+Gazi Baba,2015,Winter,11,110.5
+Gazi Baba,2015,Winter,12,115.4
+Gazi Baba,2015,Winter,13,111.2
+Gazi Baba,2015,Winter,14,113.5
+Gazi Baba,2015,Winter,15,113.4
+Gazi Baba,2015,Winter,16,140.5
+Gazi Baba,2015,Winter,17,149.3
+Gazi Baba,2015,Winter,18,177.0
+Gazi Baba,2015,Winter,19,186.0
+Gazi Baba,2015,Winter,20,190.8
+Gazi Baba,2015,Winter,21,191.8
+Gazi Baba,2015,Winter,22,190.6
+Gazi Baba,2015,Winter,23,190.2
+Gazi Baba,2016,Summer,0,88.5
+Gazi Baba,2016,Summer,1,91.2
+Gazi Baba,2016,Summer,2,82.2
+Gazi Baba,2016,Summer,3,78.7
+Gazi Baba,2016,Summer,4,72.4
+Gazi Baba,2016,Summer,5,65.6
+Gazi Baba,2016,Summer,6,49.1
+Gazi Baba,2016,Summer,7,37.5
+Gazi Baba,2016,Summer,8,20.4
+Gazi Baba,2016,Summer,9,10.5
+Gazi Baba,2016,Summer,10,6.8
+Gazi Baba,2016,Summer,11,6.3
+Gazi Baba,2016,Summer,12,6.4
+Gazi Baba,2016,Summer,13,6.8
+Gazi Baba,2016,Summer,14,10.3
+Gazi Baba,2016,Summer,15,13.5
+Gazi Baba,2016,Summer,16,23.4
+Gazi Baba,2016,Summer,17,34.2
+Gazi Baba,2016,Summer,18,46.7
+Gazi Baba,2016,Summer,19,80.5
+Gazi Baba,2016,Summer,20,90.2
+Gazi Baba,2016,Summer,21,106.6
+Gazi Baba,2016,Summer,22,107.3
+Gazi Baba,2016,Summer,23,100.4
+Gazi Baba,2016,Winter,0,171.4
+Gazi Baba,2016,Winter,1,168.8
+Gazi Baba,2016,Winter,2,156.5
+Gazi Baba,2016,Winter,3,146.4
+Gazi Baba,2016,Winter,4,129.0
+Gazi Baba,2016,Winter,5,117.6
+Gazi Baba,2016,Winter,6,103.9
+Gazi Baba,2016,Winter,7,97.7
+Gazi Baba,2016,Winter,8,86.3
+Gazi Baba,2016,Winter,9,87.2
+Gazi Baba,2016,Winter,10,83.1
+Gazi Baba,2016,Winter,11,83.8
+Gazi Baba,2016,Winter,12,87.1
+Gazi Baba,2016,Winter,13,85.2
+Gazi Baba,2016,Winter,14,91.6
+Gazi Baba,2016,Winter,15,97.7
+Gazi Baba,2016,Winter,16,120.5
+Gazi Baba,2016,Winter,17,135.9
+Gazi Baba,2016,Winter,18,160.1
+Gazi Baba,2016,Winter,19,168.7
+Gazi Baba,2016,Winter,20,176.3
+Gazi Baba,2016,Winter,21,172.6
+Gazi Baba,2016,Winter,22,176.6
+Gazi Baba,2016,Winter,23,173.1
+Gazi Baba,2017,Summer,0,64.8
+Gazi Baba,2017,Summer,1,61.7
+Gazi Baba,2017,Summer,2,59.3
+Gazi Baba,2017,Summer,3,57.0
+Gazi Baba,2017,Summer,4,53.7
+Gazi Baba,2017,Summer,5,49.6
+Gazi Baba,2017,Summer,6,37.0
+Gazi Baba,2017,Summer,7,26.2
+Gazi Baba,2017,Summer,8,17.1
+Gazi Baba,2017,Summer,9,9.7
+Gazi Baba,2017,Summer,10,11.0
+Gazi Baba,2017,Summer,11,15.7
+Gazi Baba,2017,Summer,12,18.6
+Gazi Baba,2017,Summer,13,23.8
+Gazi Baba,2017,Summer,14,29.9
+Gazi Baba,2017,Summer,15,30.9
+Gazi Baba,2017,Summer,16,40.6
+Gazi Baba,2017,Summer,17,56.2
+Gazi Baba,2017,Summer,18,58.3
+Gazi Baba,2017,Summer,19,90.6
+Gazi Baba,2017,Summer,20,81.0
+Gazi Baba,2017,Summer,21,91.3
+Gazi Baba,2017,Summer,22,80.5
+Gazi Baba,2017,Summer,23,71.6
+Gazi Baba,2017,Winter,0,163.3
+Gazi Baba,2017,Winter,1,154.0
+Gazi Baba,2017,Winter,2,148.3
+Gazi Baba,2017,Winter,3,139.1
+Gazi Baba,2017,Winter,4,125.3
+Gazi Baba,2017,Winter,5,115.4
+Gazi Baba,2017,Winter,6,106.4
+Gazi Baba,2017,Winter,7,98.0
+Gazi Baba,2017,Winter,8,88.7
+Gazi Baba,2017,Winter,9,90.3
+Gazi Baba,2017,Winter,10,92.1
+Gazi Baba,2017,Winter,11,94.7
+Gazi Baba,2017,Winter,12,101.5
+Gazi Baba,2017,Winter,13,98.8
+Gazi Baba,2017,Winter,14,101.0
+Gazi Baba,2017,Winter,15,103.2
+Gazi Baba,2017,Winter,16,116.2
+Gazi Baba,2017,Winter,17,129.5
+Gazi Baba,2017,Winter,18,148.5
+Gazi Baba,2017,Winter,19,161.3
+Gazi Baba,2017,Winter,20,167.0
+Gazi Baba,2017,Winter,21,172.2
+Gazi Baba,2017,Winter,22,167.1
+Gazi Baba,2017,Winter,23,163.4
+Gazi Baba,2018,Summer,0,37.5
+Gazi Baba,2018,Summer,1,39.0
+Gazi Baba,2018,Summer,2,37.0
+Gazi Baba,2018,Summer,3,36.0
+Gazi Baba,2018,Summer,4,34.1
+Gazi Baba,2018,Summer,5,33.2
+Gazi Baba,2018,Summer,6,31.6
+Gazi Baba,2018,Summer,7,32.6
+Gazi Baba,2018,Summer,8,32.7
+Gazi Baba,2018,Summer,9,33.0
+Gazi Baba,2018,Summer,10,34.5
+Gazi Baba,2018,Summer,11,33.3
+Gazi Baba,2018,Summer,12,33.4
+Gazi Baba,2018,Summer,13,29.8
+Gazi Baba,2018,Summer,14,30.6
+Gazi Baba,2018,Summer,15,27.5
+Gazi Baba,2018,Summer,16,30.3
+Gazi Baba,2018,Summer,17,30.0
+Gazi Baba,2018,Summer,18,31.9
+Gazi Baba,2018,Summer,19,33.3
+Gazi Baba,2018,Summer,20,36.0
+Gazi Baba,2018,Summer,21,37.0
+Gazi Baba,2018,Summer,22,38.7
+Gazi Baba,2018,Summer,23,39.4
+Gazi Baba,2018,Winter,0,126.2
+Gazi Baba,2018,Winter,1,121.0
+Gazi Baba,2018,Winter,2,112.5
+Gazi Baba,2018,Winter,3,101.6
+Gazi Baba,2018,Winter,4,90.8
+Gazi Baba,2018,Winter,5,80.2
+Gazi Baba,2018,Winter,6,72.2
+Gazi Baba,2018,Winter,7,69.9
+Gazi Baba,2018,Winter,8,70.6
+Gazi Baba,2018,Winter,9,72.0
+Gazi Baba,2018,Winter,10,76.1
+Gazi Baba,2018,Winter,11,74.7
+Gazi Baba,2018,Winter,12,71.6
+Gazi Baba,2018,Winter,13,67.5
+Gazi Baba,2018,Winter,14,61.8
+Gazi Baba,2018,Winter,15,59.3
+Gazi Baba,2018,Winter,16,65.3
+Gazi Baba,2018,Winter,17,73.0
+Gazi Baba,2018,Winter,18,91.0
+Gazi Baba,2018,Winter,19,103.4
+Gazi Baba,2018,Winter,20,116.4
+Gazi Baba,2018,Winter,21,118.5
+Gazi Baba,2018,Winter,22,124.3
+Gazi Baba,2018,Winter,23,126.3
+Gazi Baba,2019,Summer,0,36.2
+Gazi Baba,2019,Summer,1,34.8
+Gazi Baba,2019,Summer,2,36.2
+Gazi Baba,2019,Summer,3,30.0
+Gazi Baba,2019,Summer,4,29.9
+Gazi Baba,2019,Summer,5,26.1
+Gazi Baba,2019,Summer,6,25.6
+Gazi Baba,2019,Summer,7,26.1
+Gazi Baba,2019,Summer,8,28.4
+Gazi Baba,2019,Summer,9,33.9
+Gazi Baba,2019,Summer,10,35.4
+Gazi Baba,2019,Summer,11,38.2
+Gazi Baba,2019,Summer,12,37.4
+Gazi Baba,2019,Summer,13,32.1
+Gazi Baba,2019,Summer,14,26.4
+Gazi Baba,2019,Summer,15,25.3
+Gazi Baba,2019,Summer,16,24.4
+Gazi Baba,2019,Summer,17,26.7
+Gazi Baba,2019,Summer,18,25.7
+Gazi Baba,2019,Summer,19,26.5
+Gazi Baba,2019,Summer,20,28.3
+Gazi Baba,2019,Summer,21,32.1
+Gazi Baba,2019,Summer,22,33.6
+Gazi Baba,2019,Summer,23,36.6
+Gazi Baba,2019,Winter,0,56.7
+Gazi Baba,2019,Winter,1,52.3
+Gazi Baba,2019,Winter,2,48.6
+Gazi Baba,2019,Winter,3,44.3
+Gazi Baba,2019,Winter,4,40.0
+Gazi Baba,2019,Winter,5,36.5
+Gazi Baba,2019,Winter,6,33.1
+Gazi Baba,2019,Winter,7,32.4
+Gazi Baba,2019,Winter,8,33.4
+Gazi Baba,2019,Winter,9,36.1
+Gazi Baba,2019,Winter,10,39.3
+Gazi Baba,2019,Winter,11,41.3
+Gazi Baba,2019,Winter,12,40.7
+Gazi Baba,2019,Winter,13,38.8
+Gazi Baba,2019,Winter,14,35.3
+Gazi Baba,2019,Winter,15,35.3
+Gazi Baba,2019,Winter,16,36.0
+Gazi Baba,2019,Winter,17,41.7
+Gazi Baba,2019,Winter,18,49.3
+Gazi Baba,2019,Winter,19,55.7
+Gazi Baba,2019,Winter,20,60.8
+Gazi Baba,2019,Winter,21,64.5
+Gazi Baba,2019,Winter,22,63.5
+Gazi Baba,2019,Winter,23,62.4
+Gazi Baba,2020,Summer,0,20.4
+Gazi Baba,2020,Summer,1,19.3
+Gazi Baba,2020,Summer,2,18.5
+Gazi Baba,2020,Summer,3,17.2
+Gazi Baba,2020,Summer,4,15.7
+Gazi Baba,2020,Summer,5,15.8
+Gazi Baba,2020,Summer,6,15.6
+Gazi Baba,2020,Summer,7,17.5
+Gazi Baba,2020,Summer,8,19.2
+Gazi Baba,2020,Summer,9,20.8
+Gazi Baba,2020,Summer,10,21.5
+Gazi Baba,2020,Summer,11,20.9
+Gazi Baba,2020,Summer,12,19.5
+Gazi Baba,2020,Summer,13,18.4
+Gazi Baba,2020,Summer,14,17.7
+Gazi Baba,2020,Summer,15,17.2
+Gazi Baba,2020,Summer,16,17.6
+Gazi Baba,2020,Summer,17,17.6
+Gazi Baba,2020,Summer,18,18.8
+Gazi Baba,2020,Summer,19,19.7
+Gazi Baba,2020,Summer,20,21.2
+Gazi Baba,2020,Summer,21,21.5
+Gazi Baba,2020,Summer,22,21.6
+Gazi Baba,2020,Summer,23,21.2
+Gazi Baba,2020,Winter,0,87.7
+Gazi Baba,2020,Winter,1,85.6
+Gazi Baba,2020,Winter,2,83.3
+Gazi Baba,2020,Winter,3,75.7
+Gazi Baba,2020,Winter,4,68.3
+Gazi Baba,2020,Winter,5,62.2
+Gazi Baba,2020,Winter,6,55.1
+Gazi Baba,2020,Winter,7,51.7
+Gazi Baba,2020,Winter,8,50.5
+Gazi Baba,2020,Winter,9,54.7
+Gazi Baba,2020,Winter,10,57.4
+Gazi Baba,2020,Winter,11,59.7
+Gazi Baba,2020,Winter,12,57.5
+Gazi Baba,2020,Winter,13,53.6
+Gazi Baba,2020,Winter,14,48.5
+Gazi Baba,2020,Winter,15,47.2
+Gazi Baba,2020,Winter,16,48.6
+Gazi Baba,2020,Winter,17,54.9
+Gazi Baba,2020,Winter,18,66.1
+Gazi Baba,2020,Winter,19,75.6
+Gazi Baba,2020,Winter,20,80.3
+Gazi Baba,2020,Winter,21,85.6
+Gazi Baba,2020,Winter,22,82.7
+Gazi Baba,2020,Winter,23,86.0
+Gazi Baba,2021,Summer,0,27.9
+Gazi Baba,2021,Summer,1,25.7
+Gazi Baba,2021,Summer,2,24.0
+Gazi Baba,2021,Summer,3,22.5
+Gazi Baba,2021,Summer,4,21.5
+Gazi Baba,2021,Summer,5,21.8
+Gazi Baba,2021,Summer,6,23.5
+Gazi Baba,2021,Summer,7,26.8
+Gazi Baba,2021,Summer,8,28.8
+Gazi Baba,2021,Summer,9,28.8
+Gazi Baba,2021,Summer,10,26.4
+Gazi Baba,2021,Summer,11,24.2
+Gazi Baba,2021,Summer,12,23.2
+Gazi Baba,2021,Summer,13,22.9
+Gazi Baba,2021,Summer,14,23.4
+Gazi Baba,2021,Summer,15,23.4
+Gazi Baba,2021,Summer,16,23.5
+Gazi Baba,2021,Summer,17,23.6
+Gazi Baba,2021,Summer,18,23.7
+Gazi Baba,2021,Summer,19,27.0
+Gazi Baba,2021,Summer,20,30.2
+Gazi Baba,2021,Summer,21,29.9
+Gazi Baba,2021,Summer,22,30.3
+Gazi Baba,2021,Summer,23,29.4
+Gazi Baba,2021,Winter,0,69.6
+Gazi Baba,2021,Winter,1,61.9
+Gazi Baba,2021,Winter,2,55.2
+Gazi Baba,2021,Winter,3,50.4
+Gazi Baba,2021,Winter,4,46.8
+Gazi Baba,2021,Winter,5,43.5
+Gazi Baba,2021,Winter,6,41.6
+Gazi Baba,2021,Winter,7,39.6
+Gazi Baba,2021,Winter,8,43.0
+Gazi Baba,2021,Winter,9,52.3
+Gazi Baba,2021,Winter,10,55.1
+Gazi Baba,2021,Winter,11,51.4
+Gazi Baba,2021,Winter,12,46.0
+Gazi Baba,2021,Winter,13,37.3
+Gazi Baba,2021,Winter,14,34.2
+Gazi Baba,2021,Winter,15,34.2
+Gazi Baba,2021,Winter,16,37.9
+Gazi Baba,2021,Winter,17,47.9
+Gazi Baba,2021,Winter,18,60.4
+Gazi Baba,2021,Winter,19,73.3
+Gazi Baba,2021,Winter,20,71.8
+Gazi Baba,2021,Winter,21,69.9
+Gazi Baba,2021,Winter,22,68.9
+Gazi Baba,2021,Winter,23,69.9
+Gazi Baba,2022,Summer,0,24.6
+Gazi Baba,2022,Summer,1,23.2
+Gazi Baba,2022,Summer,2,22.1
+Gazi Baba,2022,Summer,3,21.9
+Gazi Baba,2022,Summer,4,21.4
+Gazi Baba,2022,Summer,5,21.6
+Gazi Baba,2022,Summer,6,23.0
+Gazi Baba,2022,Summer,7,24.7
+Gazi Baba,2022,Summer,8,26.3
+Gazi Baba,2022,Summer,9,24.8
+Gazi Baba,2022,Summer,10,22.3
+Gazi Baba,2022,Summer,11,20.4
+Gazi Baba,2022,Summer,12,19.3
+Gazi Baba,2022,Summer,13,19.0
+Gazi Baba,2022,Summer,14,18.5
+Gazi Baba,2022,Summer,15,18.6
+Gazi Baba,2022,Summer,16,18.9
+Gazi Baba,2022,Summer,17,18.2
+Gazi Baba,2022,Summer,18,19.3
+Gazi Baba,2022,Summer,19,23.0
+Gazi Baba,2022,Summer,20,23.5
+Gazi Baba,2022,Summer,21,25.3
+Gazi Baba,2022,Summer,22,24.9
+Gazi Baba,2022,Summer,23,24.9
+Gazi Baba,2022,Winter,0,71.9
+Gazi Baba,2022,Winter,1,67.0
+Gazi Baba,2022,Winter,2,62.1
+Gazi Baba,2022,Winter,3,56.2
+Gazi Baba,2022,Winter,4,54.0
+Gazi Baba,2022,Winter,5,51.7
+Gazi Baba,2022,Winter,6,48.2
+Gazi Baba,2022,Winter,7,45.3
+Gazi Baba,2022,Winter,8,47.4
+Gazi Baba,2022,Winter,9,51.9
+Gazi Baba,2022,Winter,10,54.5
+Gazi Baba,2022,Winter,11,52.5
+Gazi Baba,2022,Winter,12,45.7
+Gazi Baba,2022,Winter,13,41.1
+Gazi Baba,2022,Winter,14,37.1
+Gazi Baba,2022,Winter,15,37.0
+Gazi Baba,2022,Winter,16,42.9
+Gazi Baba,2022,Winter,17,51.5
+Gazi Baba,2022,Winter,18,62.1
+Gazi Baba,2022,Winter,19,71.3
+Gazi Baba,2022,Winter,20,72.0
+Gazi Baba,2022,Winter,21,76.3
+Gazi Baba,2022,Winter,22,73.1
+Gazi Baba,2022,Winter,23,72.6
+Gazi Baba,2023,Summer,0,22.5
+Gazi Baba,2023,Summer,1,21.4
+Gazi Baba,2023,Summer,2,19.9
+Gazi Baba,2023,Summer,3,18.5
+Gazi Baba,2023,Summer,4,18.0
+Gazi Baba,2023,Summer,5,17.9
+Gazi Baba,2023,Summer,6,19.3
+Gazi Baba,2023,Summer,7,21.1
+Gazi Baba,2023,Summer,8,22.9
+Gazi Baba,2023,Summer,9,22.3
+Gazi Baba,2023,Summer,10,19.5
+Gazi Baba,2023,Summer,11,18.2
+Gazi Baba,2023,Summer,12,17.8
+Gazi Baba,2023,Summer,13,17.2
+Gazi Baba,2023,Summer,14,17.0
+Gazi Baba,2023,Summer,15,17.3
+Gazi Baba,2023,Summer,16,18.0
+Gazi Baba,2023,Summer,17,16.2
+Gazi Baba,2023,Summer,18,17.1
+Gazi Baba,2023,Summer,19,18.8
+Gazi Baba,2023,Summer,20,21.2
+Gazi Baba,2023,Summer,21,22.4
+Gazi Baba,2023,Summer,22,21.9
+Gazi Baba,2023,Summer,23,21.4
+Gazi Baba,2023,Winter,0,73.1
+Gazi Baba,2023,Winter,1,68.2
+Gazi Baba,2023,Winter,2,63.0
+Gazi Baba,2023,Winter,3,58.6
+Gazi Baba,2023,Winter,4,51.3
+Gazi Baba,2023,Winter,5,47.8
+Gazi Baba,2023,Winter,6,45.7
+Gazi Baba,2023,Winter,7,45.7
+Gazi Baba,2023,Winter,8,47.8
+Gazi Baba,2023,Winter,9,54.2
+Gazi Baba,2023,Winter,10,56.3
+Gazi Baba,2023,Winter,11,53.1
+Gazi Baba,2023,Winter,12,50.3
+Gazi Baba,2023,Winter,13,43.5
+Gazi Baba,2023,Winter,14,39.8
+Gazi Baba,2023,Winter,15,37.8
+Gazi Baba,2023,Winter,16,41.5
+Gazi Baba,2023,Winter,17,50.4
+Gazi Baba,2023,Winter,18,61.5
+Gazi Baba,2023,Winter,19,67.5
+Gazi Baba,2023,Winter,20,64.7
+Gazi Baba,2023,Winter,21,67.7
+Gazi Baba,2023,Winter,22,69.6
+Gazi Baba,2023,Winter,23,72.1
+Gazi Baba,2024,Summer,0,23.4
+Gazi Baba,2024,Summer,1,22.0
+Gazi Baba,2024,Summer,2,21.3
+Gazi Baba,2024,Summer,3,20.2
+Gazi Baba,2024,Summer,4,19.2
+Gazi Baba,2024,Summer,5,19.0
+Gazi Baba,2024,Summer,6,21.0
+Gazi Baba,2024,Summer,7,23.0
+Gazi Baba,2024,Summer,8,23.9
+Gazi Baba,2024,Summer,9,23.0
+Gazi Baba,2024,Summer,10,21.0
+Gazi Baba,2024,Summer,11,20.6
+Gazi Baba,2024,Summer,12,19.6
+Gazi Baba,2024,Summer,13,19.7
+Gazi Baba,2024,Summer,14,18.7
+Gazi Baba,2024,Summer,15,18.3
+Gazi Baba,2024,Summer,16,19.2
+Gazi Baba,2024,Summer,17,19.1
+Gazi Baba,2024,Summer,18,20.4
+Gazi Baba,2024,Summer,19,21.1
+Gazi Baba,2024,Summer,20,23.4
+Gazi Baba,2024,Summer,21,24.5
+Gazi Baba,2024,Summer,22,25.6
+Gazi Baba,2024,Summer,23,23.9
+Gazi Baba,2024,Winter,0,67.8
+Gazi Baba,2024,Winter,1,67.3
+Gazi Baba,2024,Winter,2,60.7
+Gazi Baba,2024,Winter,3,55.0
+Gazi Baba,2024,Winter,4,51.1
+Gazi Baba,2024,Winter,5,47.5
+Gazi Baba,2024,Winter,6,42.5
+Gazi Baba,2024,Winter,7,41.6
+Gazi Baba,2024,Winter,8,46.6
+Gazi Baba,2024,Winter,9,51.2
+Gazi Baba,2024,Winter,10,54.2
+Gazi Baba,2024,Winter,11,50.9
+Gazi Baba,2024,Winter,12,45.2
+Gazi Baba,2024,Winter,13,39.7
+Gazi Baba,2024,Winter,14,36.3
+Gazi Baba,2024,Winter,15,36.0
+Gazi Baba,2024,Winter,16,39.6
+Gazi Baba,2024,Winter,17,50.5
+Gazi Baba,2024,Winter,18,64.6
+Gazi Baba,2024,Winter,19,70.2
+Gazi Baba,2024,Winter,20,67.7
+Gazi Baba,2024,Winter,21,67.7
+Gazi Baba,2024,Winter,22,66.8
+Gazi Baba,2024,Winter,23,67.4
+Gazi Baba,2025,Summer,0,22.4
+Gazi Baba,2025,Summer,1,21.9
+Gazi Baba,2025,Summer,2,21.2
+Gazi Baba,2025,Summer,3,20.3
+Gazi Baba,2025,Summer,4,19.8
+Gazi Baba,2025,Summer,5,19.9
+Gazi Baba,2025,Summer,6,20.7
+Gazi Baba,2025,Summer,7,23.2
+Gazi Baba,2025,Summer,8,24.7
+Gazi Baba,2025,Summer,9,24.3
+Gazi Baba,2025,Summer,10,21.1
+Gazi Baba,2025,Summer,11,18.3
+Gazi Baba,2025,Summer,12,17.4
+Gazi Baba,2025,Summer,13,16.9
+Gazi Baba,2025,Summer,14,16.6
+Gazi Baba,2025,Summer,15,16.3
+Gazi Baba,2025,Summer,16,19.2
+Gazi Baba,2025,Summer,17,15.3
+Gazi Baba,2025,Summer,18,16.0
+Gazi Baba,2025,Summer,19,17.5
+Gazi Baba,2025,Summer,20,21.3
+Gazi Baba,2025,Summer,21,23.7
+Gazi Baba,2025,Summer,22,24.0
+Gazi Baba,2025,Summer,23,22.9
+Gazi Baba,2025,Winter,0,70.5
+Gazi Baba,2025,Winter,1,66.5
+Gazi Baba,2025,Winter,2,63.8
+Gazi Baba,2025,Winter,3,58.8
+Gazi Baba,2025,Winter,4,55.1
+Gazi Baba,2025,Winter,5,49.5
+Gazi Baba,2025,Winter,6,46.9
+Gazi Baba,2025,Winter,7,46.3
+Gazi Baba,2025,Winter,8,47.8
+Gazi Baba,2025,Winter,9,50.7
+Gazi Baba,2025,Winter,10,54.4
+Gazi Baba,2025,Winter,11,51.8
+Gazi Baba,2025,Winter,12,46.3
+Gazi Baba,2025,Winter,13,42.9
+Gazi Baba,2025,Winter,14,41.2
+Gazi Baba,2025,Winter,15,41.9
+Gazi Baba,2025,Winter,16,45.0
+Gazi Baba,2025,Winter,17,53.0
+Gazi Baba,2025,Winter,18,61.1
+Gazi Baba,2025,Winter,19,65.3
+Gazi Baba,2025,Winter,20,68.4
+Gazi Baba,2025,Winter,21,69.2
+Gazi Baba,2025,Winter,22,69.1
+Gazi Baba,2025,Winter,23,68.9
+Gazi Baba,2026,Summer,0,21.2
+Gazi Baba,2026,Summer,1,21.1
+Gazi Baba,2026,Summer,2,19.6
+Gazi Baba,2026,Summer,3,18.2
+Gazi Baba,2026,Summer,4,18.1
+Gazi Baba,2026,Summer,5,18.3
+Gazi Baba,2026,Summer,6,18.9
+Gazi Baba,2026,Summer,7,21.5
+Gazi Baba,2026,Summer,8,22.8
+Gazi Baba,2026,Summer,9,23.0
+Gazi Baba,2026,Summer,10,20.0
+Gazi Baba,2026,Summer,11,18.0
+Gazi Baba,2026,Summer,12,16.5
+Gazi Baba,2026,Summer,13,16.9
+Gazi Baba,2026,Summer,14,16.1
+Gazi Baba,2026,Summer,15,16.3
+Gazi Baba,2026,Summer,16,14.9
+Gazi Baba,2026,Summer,17,16.4
+Gazi Baba,2026,Summer,18,15.7
+Gazi Baba,2026,Summer,19,18.8
+Gazi Baba,2026,Summer,20,21.8
+Gazi Baba,2026,Summer,21,21.2
+Gazi Baba,2026,Summer,22,22.2
+Gazi Baba,2026,Summer,23,22.7
+Gazi Baba,2026,Winter,0,30.9
+Gazi Baba,2026,Winter,1,29.7
+Gazi Baba,2026,Winter,2,28.6
+Gazi Baba,2026,Winter,3,27.5
+Gazi Baba,2026,Winter,4,24.3
+Gazi Baba,2026,Winter,5,24.2
+Gazi Baba,2026,Winter,6,21.8
+Gazi Baba,2026,Winter,7,21.2
+Gazi Baba,2026,Winter,8,21.9
+Gazi Baba,2026,Winter,9,23.1
+Gazi Baba,2026,Winter,10,25.1
+Gazi Baba,2026,Winter,11,22.1
+Gazi Baba,2026,Winter,12,18.9
+Gazi Baba,2026,Winter,13,17.2
+Gazi Baba,2026,Winter,14,16.8
+Gazi Baba,2026,Winter,15,16.8
+Gazi Baba,2026,Winter,16,18.6
+Gazi Baba,2026,Winter,17,23.0
+Gazi Baba,2026,Winter,18,28.4
+Gazi Baba,2026,Winter,19,31.1
+Gazi Baba,2026,Winter,20,31.2
+Gazi Baba,2026,Winter,21,31.6
+Gazi Baba,2026,Winter,22,31.3
+Gazi Baba,2026,Winter,23,30.8
+Karposh,2013,Summer,0,37.2
+Karposh,2013,Summer,1,36.4
+Karposh,2013,Summer,2,37.2
+Karposh,2013,Summer,3,38.9
+Karposh,2013,Summer,4,41.4
+Karposh,2013,Summer,5,45.8
+Karposh,2013,Summer,6,47.2
+Karposh,2013,Summer,7,48.1
+Karposh,2013,Summer,8,43.8
+Karposh,2013,Summer,9,37.9
+Karposh,2013,Summer,10,33.4
+Karposh,2013,Summer,11,30.9
+Karposh,2013,Summer,12,28.8
+Karposh,2013,Summer,13,27.4
+Karposh,2013,Summer,14,27.4
+Karposh,2013,Summer,15,27.5
+Karposh,2013,Summer,16,28.7
+Karposh,2013,Summer,17,30.0
+Karposh,2013,Summer,18,32.5
+Karposh,2013,Summer,19,36.2
+Karposh,2013,Summer,20,38.4
+Karposh,2013,Summer,21,39.1
+Karposh,2013,Summer,22,38.9
+Karposh,2013,Summer,23,38.1
+Karposh,2013,Winter,0,150.0
+Karposh,2013,Winter,1,141.4
+Karposh,2013,Winter,2,133.6
+Karposh,2013,Winter,3,124.6
+Karposh,2013,Winter,4,117.3
+Karposh,2013,Winter,5,112.7
+Karposh,2013,Winter,6,112.1
+Karposh,2013,Winter,7,114.3
+Karposh,2013,Winter,8,117.8
+Karposh,2013,Winter,9,115.9
+Karposh,2013,Winter,10,116.5
+Karposh,2013,Winter,11,114.0
+Karposh,2013,Winter,12,109.1
+Karposh,2013,Winter,13,98.2
+Karposh,2013,Winter,14,94.5
+Karposh,2013,Winter,15,94.7
+Karposh,2013,Winter,16,103.7
+Karposh,2013,Winter,17,124.4
+Karposh,2013,Winter,18,145.4
+Karposh,2013,Winter,19,154.2
+Karposh,2013,Winter,20,150.3
+Karposh,2013,Winter,21,148.8
+Karposh,2013,Winter,22,149.5
+Karposh,2013,Winter,23,151.3
+Karposh,2014,Summer,0,35.8
+Karposh,2014,Summer,1,35.9
+Karposh,2014,Summer,2,36.1
+Karposh,2014,Summer,3,36.7
+Karposh,2014,Summer,4,37.2
+Karposh,2014,Summer,5,40.5
+Karposh,2014,Summer,6,43.7
+Karposh,2014,Summer,7,44.0
+Karposh,2014,Summer,8,43.9
+Karposh,2014,Summer,9,44.2
+Karposh,2014,Summer,10,37.2
+Karposh,2014,Summer,11,31.3
+Karposh,2014,Summer,12,28.0
+Karposh,2014,Summer,13,25.8
+Karposh,2014,Summer,14,24.5
+Karposh,2014,Summer,15,24.2
+Karposh,2014,Summer,16,24.4
+Karposh,2014,Summer,17,24.9
+Karposh,2014,Summer,18,26.7
+Karposh,2014,Summer,19,29.4
+Karposh,2014,Summer,20,32.0
+Karposh,2014,Summer,21,34.3
+Karposh,2014,Summer,22,35.1
+Karposh,2014,Summer,23,35.9
+Karposh,2014,Winter,0,122.6
+Karposh,2014,Winter,1,118.6
+Karposh,2014,Winter,2,113.4
+Karposh,2014,Winter,3,104.6
+Karposh,2014,Winter,4,97.9
+Karposh,2014,Winter,5,95.6
+Karposh,2014,Winter,6,92.8
+Karposh,2014,Winter,7,97.9
+Karposh,2014,Winter,8,97.9
+Karposh,2014,Winter,9,102.6
+Karposh,2014,Winter,10,97.4
+Karposh,2014,Winter,11,94.5
+Karposh,2014,Winter,12,87.2
+Karposh,2014,Winter,13,81.7
+Karposh,2014,Winter,14,78.2
+Karposh,2014,Winter,15,78.6
+Karposh,2014,Winter,16,86.2
+Karposh,2014,Winter,17,98.8
+Karposh,2014,Winter,18,114.1
+Karposh,2014,Winter,19,127.1
+Karposh,2014,Winter,20,131.4
+Karposh,2014,Winter,21,128.3
+Karposh,2014,Winter,22,127.6
+Karposh,2014,Winter,23,125.0
+Karposh,2015,Summer,0,39.3
+Karposh,2015,Summer,1,38.3
+Karposh,2015,Summer,2,36.9
+Karposh,2015,Summer,3,36.5
+Karposh,2015,Summer,4,38.9
+Karposh,2015,Summer,5,42.4
+Karposh,2015,Summer,6,44.0
+Karposh,2015,Summer,7,43.0
+Karposh,2015,Summer,8,37.0
+Karposh,2015,Summer,9,32.9
+Karposh,2015,Summer,10,27.3
+Karposh,2015,Summer,11,24.5
+Karposh,2015,Summer,12,22.9
+Karposh,2015,Summer,13,21.7
+Karposh,2015,Summer,14,20.7
+Karposh,2015,Summer,15,20.6
+Karposh,2015,Summer,16,21.0
+Karposh,2015,Summer,17,22.4
+Karposh,2015,Summer,18,26.0
+Karposh,2015,Summer,19,31.5
+Karposh,2015,Summer,20,38.2
+Karposh,2015,Summer,21,39.5
+Karposh,2015,Summer,22,41.6
+Karposh,2015,Summer,23,40.9
+Karposh,2015,Winter,0,128.7
+Karposh,2015,Winter,1,115.9
+Karposh,2015,Winter,2,106.5
+Karposh,2015,Winter,3,99.8
+Karposh,2015,Winter,4,91.3
+Karposh,2015,Winter,5,89.9
+Karposh,2015,Winter,6,89.6
+Karposh,2015,Winter,7,101.3
+Karposh,2015,Winter,8,97.4
+Karposh,2015,Winter,9,95.0
+Karposh,2015,Winter,10,91.8
+Karposh,2015,Winter,11,80.5
+Karposh,2015,Winter,12,76.8
+Karposh,2015,Winter,13,72.6
+Karposh,2015,Winter,14,73.1
+Karposh,2015,Winter,15,79.8
+Karposh,2015,Winter,16,98.2
+Karposh,2015,Winter,17,128.5
+Karposh,2015,Winter,18,145.3
+Karposh,2015,Winter,19,143.2
+Karposh,2015,Winter,20,141.4
+Karposh,2015,Winter,21,138.3
+Karposh,2015,Winter,22,137.1
+Karposh,2015,Winter,23,137.3
+Karposh,2016,Summer,0,33.5
+Karposh,2016,Summer,1,33.3
+Karposh,2016,Summer,2,32.5
+Karposh,2016,Summer,3,31.3
+Karposh,2016,Summer,4,31.9
+Karposh,2016,Summer,5,32.3
+Karposh,2016,Summer,6,34.5
+Karposh,2016,Summer,7,36.4
+Karposh,2016,Summer,8,35.7
+Karposh,2016,Summer,9,32.5
+Karposh,2016,Summer,10,26.9
+Karposh,2016,Summer,11,23.5
+Karposh,2016,Summer,12,21.9
+Karposh,2016,Summer,13,21.2
+Karposh,2016,Summer,14,20.6
+Karposh,2016,Summer,15,20.7
+Karposh,2016,Summer,16,21.6
+Karposh,2016,Summer,17,22.8
+Karposh,2016,Summer,18,25.5
+Karposh,2016,Summer,19,29.8
+Karposh,2016,Summer,20,34.1
+Karposh,2016,Summer,21,35.1
+Karposh,2016,Summer,22,35.2
+Karposh,2016,Summer,23,33.9
+Karposh,2016,Winter,0,138.9
+Karposh,2016,Winter,1,125.7
+Karposh,2016,Winter,2,113.1
+Karposh,2016,Winter,3,104.4
+Karposh,2016,Winter,4,96.2
+Karposh,2016,Winter,5,87.0
+Karposh,2016,Winter,6,85.6
+Karposh,2016,Winter,7,90.0
+Karposh,2016,Winter,8,91.1
+Karposh,2016,Winter,9,87.7
+Karposh,2016,Winter,10,84.4
+Karposh,2016,Winter,11,76.5
+Karposh,2016,Winter,12,67.9
+Karposh,2016,Winter,13,65.9
+Karposh,2016,Winter,14,66.1
+Karposh,2016,Winter,15,73.6
+Karposh,2016,Winter,16,92.4
+Karposh,2016,Winter,17,123.8
+Karposh,2016,Winter,18,146.4
+Karposh,2016,Winter,19,148.7
+Karposh,2016,Winter,20,155.5
+Karposh,2016,Winter,21,158.1
+Karposh,2016,Winter,22,157.5
+Karposh,2016,Winter,23,150.1
+Karposh,2017,Summer,0,42.0
+Karposh,2017,Summer,1,41.2
+Karposh,2017,Summer,2,39.3
+Karposh,2017,Summer,3,38.2
+Karposh,2017,Summer,4,37.9
+Karposh,2017,Summer,5,35.9
+Karposh,2017,Summer,6,34.8
+Karposh,2017,Summer,7,31.4
+Karposh,2017,Summer,8,27.8
+Karposh,2017,Summer,9,26.3
+Karposh,2017,Summer,10,24.3
+Karposh,2017,Summer,11,23.5
+Karposh,2017,Summer,12,22.7
+Karposh,2017,Summer,13,22.7
+Karposh,2017,Summer,14,23.2
+Karposh,2017,Summer,15,24.8
+Karposh,2017,Summer,16,26.8
+Karposh,2017,Summer,17,29.7
+Karposh,2017,Summer,18,33.6
+Karposh,2017,Summer,19,38.7
+Karposh,2017,Summer,20,44.2
+Karposh,2017,Summer,21,45.6
+Karposh,2017,Summer,22,45.9
+Karposh,2017,Summer,23,44.2
+Karposh,2017,Winter,0,147.6
+Karposh,2017,Winter,1,133.9
+Karposh,2017,Winter,2,126.3
+Karposh,2017,Winter,3,114.9
+Karposh,2017,Winter,4,103.9
+Karposh,2017,Winter,5,97.2
+Karposh,2017,Winter,6,93.8
+Karposh,2017,Winter,7,99.6
+Karposh,2017,Winter,8,96.6
+Karposh,2017,Winter,9,93.4
+Karposh,2017,Winter,10,89.4
+Karposh,2017,Winter,11,87.8
+Karposh,2017,Winter,12,80.2
+Karposh,2017,Winter,13,77.1
+Karposh,2017,Winter,14,78.1
+Karposh,2017,Winter,15,86.4
+Karposh,2017,Winter,16,103.2
+Karposh,2017,Winter,17,133.9
+Karposh,2017,Winter,18,157.0
+Karposh,2017,Winter,19,166.9
+Karposh,2017,Winter,20,164.0
+Karposh,2017,Winter,21,169.3
+Karposh,2017,Winter,22,162.0
+Karposh,2017,Winter,23,155.9
+Karposh,2018,Summer,0,36.6
+Karposh,2018,Summer,1,34.9
+Karposh,2018,Summer,2,34.1
+Karposh,2018,Summer,3,33.1
+Karposh,2018,Summer,4,32.5
+Karposh,2018,Summer,5,31.3
+Karposh,2018,Summer,6,28.3
+Karposh,2018,Summer,7,24.2
+Karposh,2018,Summer,8,22.8
+Karposh,2018,Summer,9,22.9
+Karposh,2018,Summer,10,22.7
+Karposh,2018,Summer,11,22.8
+Karposh,2018,Summer,12,23.2
+Karposh,2018,Summer,13,23.9
+Karposh,2018,Summer,14,25.5
+Karposh,2018,Summer,15,26.9
+Karposh,2018,Summer,16,28.7
+Karposh,2018,Summer,17,31.4
+Karposh,2018,Summer,18,33.8
+Karposh,2018,Summer,19,36.7
+Karposh,2018,Summer,20,37.4
+Karposh,2018,Summer,21,38.0
+Karposh,2018,Summer,22,36.8
+Karposh,2018,Summer,23,37.1
+Karposh,2018,Winter,0,109.6
+Karposh,2018,Winter,1,100.3
+Karposh,2018,Winter,2,90.9
+Karposh,2018,Winter,3,82.7
+Karposh,2018,Winter,4,77.2
+Karposh,2018,Winter,5,74.0
+Karposh,2018,Winter,6,71.9
+Karposh,2018,Winter,7,75.3
+Karposh,2018,Winter,8,72.0
+Karposh,2018,Winter,9,67.5
+Karposh,2018,Winter,10,66.2
+Karposh,2018,Winter,11,66.6
+Karposh,2018,Winter,12,62.1
+Karposh,2018,Winter,13,57.4
+Karposh,2018,Winter,14,57.2
+Karposh,2018,Winter,15,65.3
+Karposh,2018,Winter,16,81.2
+Karposh,2018,Winter,17,100.7
+Karposh,2018,Winter,18,118.4
+Karposh,2018,Winter,19,123.0
+Karposh,2018,Winter,20,120.8
+Karposh,2018,Winter,21,122.9
+Karposh,2018,Winter,22,122.6
+Karposh,2018,Winter,23,115.8
+Karposh,2019,Summer,0,33.7
+Karposh,2019,Summer,1,32.3
+Karposh,2019,Summer,2,30.1
+Karposh,2019,Summer,3,29.3
+Karposh,2019,Summer,4,28.5
+Karposh,2019,Summer,5,27.8
+Karposh,2019,Summer,6,27.3
+Karposh,2019,Summer,7,26.1
+Karposh,2019,Summer,8,25.0
+Karposh,2019,Summer,9,24.5
+Karposh,2019,Summer,10,24.7
+Karposh,2019,Summer,11,24.6
+Karposh,2019,Summer,12,24.5
+Karposh,2019,Summer,13,24.6
+Karposh,2019,Summer,14,26.0
+Karposh,2019,Summer,15,28.5
+Karposh,2019,Summer,16,30.7
+Karposh,2019,Summer,17,31.9
+Karposh,2019,Summer,18,33.9
+Karposh,2019,Summer,19,39.1
+Karposh,2019,Summer,20,41.1
+Karposh,2019,Summer,21,42.5
+Karposh,2019,Summer,22,39.3
+Karposh,2019,Summer,23,37.1
+Karposh,2019,Winter,0,81.9
+Karposh,2019,Winter,1,76.8
+Karposh,2019,Winter,2,68.7
+Karposh,2019,Winter,3,62.3
+Karposh,2019,Winter,4,57.5
+Karposh,2019,Winter,5,54.4
+Karposh,2019,Winter,6,53.4
+Karposh,2019,Winter,7,56.3
+Karposh,2019,Winter,8,54.2
+Karposh,2019,Winter,9,51.4
+Karposh,2019,Winter,10,49.6
+Karposh,2019,Winter,11,48.5
+Karposh,2019,Winter,12,44.6
+Karposh,2019,Winter,13,44.8
+Karposh,2019,Winter,14,47.2
+Karposh,2019,Winter,15,51.8
+Karposh,2019,Winter,16,60.6
+Karposh,2019,Winter,17,72.8
+Karposh,2019,Winter,18,86.3
+Karposh,2019,Winter,19,91.9
+Karposh,2019,Winter,20,89.2
+Karposh,2019,Winter,21,82.9
+Karposh,2019,Winter,22,83.8
+Karposh,2019,Winter,23,85.0
+Karposh,2020,Summer,0,26.8
+Karposh,2020,Summer,1,25.3
+Karposh,2020,Summer,2,24.2
+Karposh,2020,Summer,3,23.4
+Karposh,2020,Summer,4,22.8
+Karposh,2020,Summer,5,22.6
+Karposh,2020,Summer,6,21.6
+Karposh,2020,Summer,7,19.8
+Karposh,2020,Summer,8,19.1
+Karposh,2020,Summer,9,19.4
+Karposh,2020,Summer,10,19.7
+Karposh,2020,Summer,11,20.1
+Karposh,2020,Summer,12,20.7
+Karposh,2020,Summer,13,21.1
+Karposh,2020,Summer,14,22.1
+Karposh,2020,Summer,15,23.5
+Karposh,2020,Summer,16,23.1
+Karposh,2020,Summer,17,24.2
+Karposh,2020,Summer,18,25.9
+Karposh,2020,Summer,19,27.1
+Karposh,2020,Summer,20,30.1
+Karposh,2020,Summer,21,31.4
+Karposh,2020,Summer,22,30.5
+Karposh,2020,Summer,23,29.7
+Karposh,2020,Winter,0,106.3
+Karposh,2020,Winter,1,99.1
+Karposh,2020,Winter,2,88.3
+Karposh,2020,Winter,3,75.0
+Karposh,2020,Winter,4,66.9
+Karposh,2020,Winter,5,63.0
+Karposh,2020,Winter,6,62.5
+Karposh,2020,Winter,7,66.1
+Karposh,2020,Winter,8,67.2
+Karposh,2020,Winter,9,61.7
+Karposh,2020,Winter,10,57.1
+Karposh,2020,Winter,11,53.6
+Karposh,2020,Winter,12,50.6
+Karposh,2020,Winter,13,46.2
+Karposh,2020,Winter,14,46.7
+Karposh,2020,Winter,15,53.2
+Karposh,2020,Winter,16,67.0
+Karposh,2020,Winter,17,84.7
+Karposh,2020,Winter,18,101.9
+Karposh,2020,Winter,19,106.2
+Karposh,2020,Winter,20,109.1
+Karposh,2020,Winter,21,115.6
+Karposh,2020,Winter,22,115.1
+Karposh,2020,Winter,23,114.4
+Karposh,2021,Summer,0,37.9
+Karposh,2021,Summer,1,35.0
+Karposh,2021,Summer,2,32.5
+Karposh,2021,Summer,3,31.3
+Karposh,2021,Summer,4,30.4
+Karposh,2021,Summer,5,29.0
+Karposh,2021,Summer,6,29.3
+Karposh,2021,Summer,7,26.6
+Karposh,2021,Summer,8,25.9
+Karposh,2021,Summer,9,27.1
+Karposh,2021,Summer,10,28.3
+Karposh,2021,Summer,11,28.9
+Karposh,2021,Summer,12,30.3
+Karposh,2021,Summer,13,31.3
+Karposh,2021,Summer,14,31.7
+Karposh,2021,Summer,15,32.8
+Karposh,2021,Summer,16,34.5
+Karposh,2021,Summer,17,37.2
+Karposh,2021,Summer,18,38.9
+Karposh,2021,Summer,19,41.6
+Karposh,2021,Summer,20,42.8
+Karposh,2021,Summer,21,42.0
+Karposh,2021,Summer,22,42.2
+Karposh,2021,Summer,23,39.9
+Karposh,2021,Winter,0,80.7
+Karposh,2021,Winter,1,73.4
+Karposh,2021,Winter,2,64.7
+Karposh,2021,Winter,3,58.5
+Karposh,2021,Winter,4,54.1
+Karposh,2021,Winter,5,49.8
+Karposh,2021,Winter,6,49.5
+Karposh,2021,Winter,7,52.5
+Karposh,2021,Winter,8,51.8
+Karposh,2021,Winter,9,49.4
+Karposh,2021,Winter,10,45.3
+Karposh,2021,Winter,11,42.1
+Karposh,2021,Winter,12,36.8
+Karposh,2021,Winter,13,34.9
+Karposh,2021,Winter,14,36.3
+Karposh,2021,Winter,15,38.8
+Karposh,2021,Winter,16,48.7
+Karposh,2021,Winter,17,62.9
+Karposh,2021,Winter,18,80.7
+Karposh,2021,Winter,19,86.9
+Karposh,2021,Winter,20,86.8
+Karposh,2021,Winter,21,85.7
+Karposh,2021,Winter,22,88.7
+Karposh,2021,Winter,23,88.8
+Karposh,2022,Summer,0,29.8
+Karposh,2022,Summer,1,27.6
+Karposh,2022,Summer,2,26.7
+Karposh,2022,Summer,3,25.5
+Karposh,2022,Summer,4,24.6
+Karposh,2022,Summer,5,25.1
+Karposh,2022,Summer,6,24.9
+Karposh,2022,Summer,7,23.5
+Karposh,2022,Summer,8,21.8
+Karposh,2022,Summer,9,22.6
+Karposh,2022,Summer,10,23.4
+Karposh,2022,Summer,11,24.0
+Karposh,2022,Summer,12,25.6
+Karposh,2022,Summer,13,27.1
+Karposh,2022,Summer,14,28.2
+Karposh,2022,Summer,15,30.7
+Karposh,2022,Summer,16,32.2
+Karposh,2022,Summer,17,35.4
+Karposh,2022,Summer,18,37.0
+Karposh,2022,Summer,19,39.5
+Karposh,2022,Summer,20,41.5
+Karposh,2022,Summer,21,39.8
+Karposh,2022,Summer,22,35.4
+Karposh,2022,Summer,23,31.7
+Karposh,2022,Winter,0,78.4
+Karposh,2022,Winter,1,69.3
+Karposh,2022,Winter,2,62.2
+Karposh,2022,Winter,3,60.3
+Karposh,2022,Winter,4,56.4
+Karposh,2022,Winter,5,53.0
+Karposh,2022,Winter,6,52.3
+Karposh,2022,Winter,7,54.4
+Karposh,2022,Winter,8,52.2
+Karposh,2022,Winter,9,49.2
+Karposh,2022,Winter,10,48.0
+Karposh,2022,Winter,11,48.0
+Karposh,2022,Winter,12,43.1
+Karposh,2022,Winter,13,38.6
+Karposh,2022,Winter,14,39.9
+Karposh,2022,Winter,15,43.7
+Karposh,2022,Winter,16,49.8
+Karposh,2022,Winter,17,59.6
+Karposh,2022,Winter,18,74.0
+Karposh,2022,Winter,19,82.1
+Karposh,2022,Winter,20,83.8
+Karposh,2022,Winter,21,85.4
+Karposh,2022,Winter,22,83.5
+Karposh,2022,Winter,23,81.3
+Karposh,2023,Summer,0,26.7
+Karposh,2023,Summer,1,24.7
+Karposh,2023,Summer,2,21.7
+Karposh,2023,Summer,3,20.0
+Karposh,2023,Summer,4,18.9
+Karposh,2023,Summer,5,18.1
+Karposh,2023,Summer,6,17.6
+Karposh,2023,Summer,7,17.7
+Karposh,2023,Summer,8,17.2
+Karposh,2023,Summer,9,17.4
+Karposh,2023,Summer,10,18.5
+Karposh,2023,Summer,11,19.0
+Karposh,2023,Summer,12,21.6
+Karposh,2023,Summer,13,24.8
+Karposh,2023,Summer,14,28.5
+Karposh,2023,Summer,15,30.7
+Karposh,2023,Summer,16,34.7
+Karposh,2023,Summer,17,38.3
+Karposh,2023,Summer,18,40.5
+Karposh,2023,Summer,19,40.6
+Karposh,2023,Summer,20,39.5
+Karposh,2023,Summer,21,36.6
+Karposh,2023,Summer,22,32.7
+Karposh,2023,Summer,23,28.5
+Karposh,2023,Winter,0,71.7
+Karposh,2023,Winter,1,66.2
+Karposh,2023,Winter,2,61.8
+Karposh,2023,Winter,3,56.8
+Karposh,2023,Winter,4,53.1
+Karposh,2023,Winter,5,49.1
+Karposh,2023,Winter,6,47.5
+Karposh,2023,Winter,7,51.4
+Karposh,2023,Winter,8,51.6
+Karposh,2023,Winter,9,50.8
+Karposh,2023,Winter,10,50.5
+Karposh,2023,Winter,11,46.3
+Karposh,2023,Winter,12,43.3
+Karposh,2023,Winter,13,40.5
+Karposh,2023,Winter,14,39.4
+Karposh,2023,Winter,15,42.4
+Karposh,2023,Winter,16,47.1
+Karposh,2023,Winter,17,54.3
+Karposh,2023,Winter,18,66.4
+Karposh,2023,Winter,19,72.3
+Karposh,2023,Winter,20,72.6
+Karposh,2023,Winter,21,74.0
+Karposh,2023,Winter,22,74.8
+Karposh,2023,Winter,23,72.7
+Karposh,2024,Summer,0,25.2
+Karposh,2024,Summer,1,23.4
+Karposh,2024,Summer,2,21.2
+Karposh,2024,Summer,3,19.8
+Karposh,2024,Summer,4,19.3
+Karposh,2024,Summer,5,21.0
+Karposh,2024,Summer,6,23.3
+Karposh,2024,Summer,7,26.6
+Karposh,2024,Summer,8,27.0
+Karposh,2024,Summer,9,26.8
+Karposh,2024,Summer,10,24.7
+Karposh,2024,Summer,11,23.8
+Karposh,2024,Summer,12,23.9
+Karposh,2024,Summer,13,25.0
+Karposh,2024,Summer,14,21.9
+Karposh,2024,Summer,15,22.2
+Karposh,2024,Summer,16,22.9
+Karposh,2024,Summer,17,24.3
+Karposh,2024,Summer,18,27.8
+Karposh,2024,Summer,19,39.0
+Karposh,2024,Summer,20,54.1
+Karposh,2024,Summer,21,53.9
+Karposh,2024,Summer,22,42.1
+Karposh,2024,Summer,23,30.3
+Karposh,2024,Winter,0,69.5
+Karposh,2024,Winter,1,61.6
+Karposh,2024,Winter,2,57.0
+Karposh,2024,Winter,3,51.5
+Karposh,2024,Winter,4,48.5
+Karposh,2024,Winter,5,46.0
+Karposh,2024,Winter,6,44.0
+Karposh,2024,Winter,7,43.2
+Karposh,2024,Winter,8,44.0
+Karposh,2024,Winter,9,43.3
+Karposh,2024,Winter,10,42.9
+Karposh,2024,Winter,11,41.5
+Karposh,2024,Winter,12,39.4
+Karposh,2024,Winter,13,37.5
+Karposh,2024,Winter,14,36.1
+Karposh,2024,Winter,15,40.2
+Karposh,2024,Winter,16,46.0
+Karposh,2024,Winter,17,54.1
+Karposh,2024,Winter,18,63.7
+Karposh,2024,Winter,19,69.5
+Karposh,2024,Winter,20,71.9
+Karposh,2024,Winter,21,72.9
+Karposh,2024,Winter,22,74.5
+Karposh,2024,Winter,23,72.9
+Karposh,2025,Summer,0,19.5
+Karposh,2025,Summer,1,17.6
+Karposh,2025,Summer,2,16.6
+Karposh,2025,Summer,3,15.9
+Karposh,2025,Summer,4,15.6
+Karposh,2025,Summer,5,16.9
+Karposh,2025,Summer,6,19.6
+Karposh,2025,Summer,7,20.5
+Karposh,2025,Summer,8,22.0
+Karposh,2025,Summer,9,20.6
+Karposh,2025,Summer,10,18.4
+Karposh,2025,Summer,11,16.8
+Karposh,2025,Summer,12,15.6
+Karposh,2025,Summer,13,16.1
+Karposh,2025,Summer,14,13.8
+Karposh,2025,Summer,15,15.1
+Karposh,2025,Summer,16,15.7
+Karposh,2025,Summer,17,14.9
+Karposh,2025,Summer,18,17.9
+Karposh,2025,Summer,19,27.4
+Karposh,2025,Summer,20,42.3
+Karposh,2025,Summer,21,38.5
+Karposh,2025,Summer,22,29.8
+Karposh,2025,Summer,23,20.4
+Karposh,2025,Winter,0,61.9
+Karposh,2025,Winter,1,56.6
+Karposh,2025,Winter,2,51.6
+Karposh,2025,Winter,3,46.7
+Karposh,2025,Winter,4,44.2
+Karposh,2025,Winter,5,42.8
+Karposh,2025,Winter,6,40.8
+Karposh,2025,Winter,7,43.5
+Karposh,2025,Winter,8,45.8
+Karposh,2025,Winter,9,45.2
+Karposh,2025,Winter,10,43.5
+Karposh,2025,Winter,11,42.4
+Karposh,2025,Winter,12,40.4
+Karposh,2025,Winter,13,41.8
+Karposh,2025,Winter,14,41.5
+Karposh,2025,Winter,15,44.8
+Karposh,2025,Winter,16,47.4
+Karposh,2025,Winter,17,54.9
+Karposh,2025,Winter,18,62.8
+Karposh,2025,Winter,19,66.6
+Karposh,2025,Winter,20,68.4
+Karposh,2025,Winter,21,68.3
+Karposh,2025,Winter,22,68.9
+Karposh,2025,Winter,23,65.3
+Karposh,2026,Summer,0,25.3
+Karposh,2026,Summer,1,22.6
+Karposh,2026,Summer,2,19.9
+Karposh,2026,Summer,3,17.3
+Karposh,2026,Summer,4,16.5
+Karposh,2026,Summer,5,17.5
+Karposh,2026,Summer,6,22.3
+Karposh,2026,Summer,7,25.0
+Karposh,2026,Summer,8,29.3
+Karposh,2026,Summer,9,27.8
+Karposh,2026,Summer,10,25.5
+Karposh,2026,Summer,11,22.3
+Karposh,2026,Summer,12,22.5
+Karposh,2026,Summer,13,23.8
+Karposh,2026,Summer,14,20.9
+Karposh,2026,Summer,15,22.4
+Karposh,2026,Summer,16,22.6
+Karposh,2026,Summer,17,30.0
+Karposh,2026,Summer,18,26.0
+Karposh,2026,Summer,19,47.7
+Karposh,2026,Summer,20,64.5
+Karposh,2026,Summer,21,59.3
+Karposh,2026,Summer,22,42.2
+Karposh,2026,Summer,23,31.3
+Karposh,2026,Winter,0,44.3
+Karposh,2026,Winter,1,39.4
+Karposh,2026,Winter,2,35.1
+Karposh,2026,Winter,3,33.7
+Karposh,2026,Winter,4,30.7
+Karposh,2026,Winter,5,29.7
+Karposh,2026,Winter,6,30.2
+Karposh,2026,Winter,7,32.0
+Karposh,2026,Winter,8,33.9
+Karposh,2026,Winter,9,33.6
+Karposh,2026,Winter,10,32.4
+Karposh,2026,Winter,11,31.8
+Karposh,2026,Winter,12,30.4
+Karposh,2026,Winter,13,29.8
+Karposh,2026,Winter,14,30.0
+Karposh,2026,Winter,15,33.4
+Karposh,2026,Winter,16,38.6
+Karposh,2026,Winter,17,44.1
+Karposh,2026,Winter,18,50.2
+Karposh,2026,Winter,19,53.2
+Karposh,2026,Winter,20,52.4
+Karposh,2026,Winter,21,50.9
+Karposh,2026,Winter,22,51.0
+Karposh,2026,Winter,23,48.3
+Lisice,2013,Summer,0,50.1
+Lisice,2013,Summer,1,47.1
+Lisice,2013,Summer,2,46.0
+Lisice,2013,Summer,3,43.7
+Lisice,2013,Summer,4,42.5
+Lisice,2013,Summer,5,41.4
+Lisice,2013,Summer,6,35.2
+Lisice,2013,Summer,7,26.4
+Lisice,2013,Summer,8,28.7
+Lisice,2013,Summer,9,39.7
+Lisice,2013,Summer,10,43.4
+Lisice,2013,Summer,11,40.8
+Lisice,2013,Summer,12,38.7
+Lisice,2013,Summer,13,37.6
+Lisice,2013,Summer,14,37.5
+Lisice,2013,Summer,15,37.6
+Lisice,2013,Summer,16,44.5
+Lisice,2013,Summer,17,49.7
+Lisice,2013,Summer,18,46.9
+Lisice,2013,Summer,19,51.0
+Lisice,2013,Summer,20,56.7
+Lisice,2013,Summer,21,55.5
+Lisice,2013,Summer,22,51.4
+Lisice,2013,Summer,23,50.8
+Lisice,2013,Winter,0,210.3
+Lisice,2013,Winter,1,199.2
+Lisice,2013,Winter,2,174.2
+Lisice,2013,Winter,3,148.1
+Lisice,2013,Winter,4,129.8
+Lisice,2013,Winter,5,118.7
+Lisice,2013,Winter,6,113.8
+Lisice,2013,Winter,7,121.2
+Lisice,2013,Winter,8,134.7
+Lisice,2013,Winter,9,137.8
+Lisice,2013,Winter,10,133.7
+Lisice,2013,Winter,11,125.0
+Lisice,2013,Winter,12,115.4
+Lisice,2013,Winter,13,109.9
+Lisice,2013,Winter,14,109.3
+Lisice,2013,Winter,15,116.4
+Lisice,2013,Winter,16,132.2
+Lisice,2013,Winter,17,152.5
+Lisice,2013,Winter,18,173.0
+Lisice,2013,Winter,19,188.8
+Lisice,2013,Winter,20,204.2
+Lisice,2013,Winter,21,215.6
+Lisice,2013,Winter,22,217.0
+Lisice,2013,Winter,23,213.9
+Lisice,2014,Summer,0,47.8
+Lisice,2014,Summer,1,52.5
+Lisice,2014,Summer,2,49.8
+Lisice,2014,Summer,3,43.7
+Lisice,2014,Summer,4,41.6
+Lisice,2014,Summer,5,42.8
+Lisice,2014,Summer,6,40.0
+Lisice,2014,Summer,7,33.0
+Lisice,2014,Summer,8,39.5
+Lisice,2014,Summer,9,53.5
+Lisice,2014,Summer,10,58.7
+Lisice,2014,Summer,11,55.8
+Lisice,2014,Summer,12,50.0
+Lisice,2014,Summer,13,44.2
+Lisice,2014,Summer,14,40.3
+Lisice,2014,Summer,15,40.3
+Lisice,2014,Summer,16,40.4
+Lisice,2014,Summer,17,41.3
+Lisice,2014,Summer,18,45.2
+Lisice,2014,Summer,19,56.9
+Lisice,2014,Summer,20,62.6
+Lisice,2014,Summer,21,57.6
+Lisice,2014,Summer,22,53.9
+Lisice,2014,Summer,23,48.8
+Lisice,2014,Winter,0,216.0
+Lisice,2014,Winter,1,196.3
+Lisice,2014,Winter,2,169.4
+Lisice,2014,Winter,3,149.0
+Lisice,2014,Winter,4,132.0
+Lisice,2014,Winter,5,120.7
+Lisice,2014,Winter,6,118.0
+Lisice,2014,Winter,7,121.7
+Lisice,2014,Winter,8,124.4
+Lisice,2014,Winter,9,124.2
+Lisice,2014,Winter,10,123.8
+Lisice,2014,Winter,11,112.7
+Lisice,2014,Winter,12,96.1
+Lisice,2014,Winter,13,88.7
+Lisice,2014,Winter,14,85.7
+Lisice,2014,Winter,15,89.3
+Lisice,2014,Winter,16,107.2
+Lisice,2014,Winter,17,138.0
+Lisice,2014,Winter,18,165.7
+Lisice,2014,Winter,19,188.7
+Lisice,2014,Winter,20,211.7
+Lisice,2014,Winter,21,224.4
+Lisice,2014,Winter,22,227.0
+Lisice,2014,Winter,23,224.9
+Lisice,2015,Summer,0,46.2
+Lisice,2015,Summer,1,46.2
+Lisice,2015,Summer,2,44.0
+Lisice,2015,Summer,3,42.3
+Lisice,2015,Summer,4,40.1
+Lisice,2015,Summer,5,37.4
+Lisice,2015,Summer,6,32.5
+Lisice,2015,Summer,7,32.5
+Lisice,2015,Summer,8,28.4
+Lisice,2015,Summer,9,33.1
+Lisice,2015,Summer,10,33.0
+Lisice,2015,Summer,11,37.7
+Lisice,2015,Summer,12,39.8
+Lisice,2015,Summer,13,33.1
+Lisice,2015,Summer,14,38.2
+Lisice,2015,Summer,15,31.9
+Lisice,2015,Summer,16,32.5
+Lisice,2015,Summer,17,36.0
+Lisice,2015,Summer,18,36.7
+Lisice,2015,Summer,19,44.3
+Lisice,2015,Summer,20,47.0
+Lisice,2015,Summer,21,50.2
+Lisice,2015,Summer,22,49.9
+Lisice,2015,Summer,23,47.2
+Lisice,2015,Winter,0,278.1
+Lisice,2015,Winter,1,254.7
+Lisice,2015,Winter,2,228.9
+Lisice,2015,Winter,3,196.3
+Lisice,2015,Winter,4,169.4
+Lisice,2015,Winter,5,146.6
+Lisice,2015,Winter,6,134.0
+Lisice,2015,Winter,7,129.8
+Lisice,2015,Winter,8,133.1
+Lisice,2015,Winter,9,137.2
+Lisice,2015,Winter,10,141.6
+Lisice,2015,Winter,11,130.7
+Lisice,2015,Winter,12,123.5
+Lisice,2015,Winter,13,111.7
+Lisice,2015,Winter,14,105.2
+Lisice,2015,Winter,15,107.5
+Lisice,2015,Winter,16,126.8
+Lisice,2015,Winter,17,156.6
+Lisice,2015,Winter,18,190.5
+Lisice,2015,Winter,19,231.6
+Lisice,2015,Winter,20,258.2
+Lisice,2015,Winter,21,281.0
+Lisice,2015,Winter,22,290.7
+Lisice,2015,Winter,23,294.3
+Lisice,2016,Summer,0,49.4
+Lisice,2016,Summer,1,48.2
+Lisice,2016,Summer,2,48.2
+Lisice,2016,Summer,3,47.3
+Lisice,2016,Summer,4,42.0
+Lisice,2016,Summer,5,42.0
+Lisice,2016,Summer,6,35.6
+Lisice,2016,Summer,7,30.1
+Lisice,2016,Summer,8,32.2
+Lisice,2016,Summer,9,31.1
+Lisice,2016,Summer,10,34.0
+Lisice,2016,Summer,11,38.9
+Lisice,2016,Summer,12,37.7
+Lisice,2016,Summer,13,31.3
+Lisice,2016,Summer,14,35.4
+Lisice,2016,Summer,15,28.7
+Lisice,2016,Summer,16,35.4
+Lisice,2016,Summer,17,34.9
+Lisice,2016,Summer,18,42.6
+Lisice,2016,Summer,19,46.8
+Lisice,2016,Summer,20,53.0
+Lisice,2016,Summer,21,54.0
+Lisice,2016,Summer,22,53.7
+Lisice,2016,Summer,23,49.9
+Lisice,2016,Winter,0,239.9
+Lisice,2016,Winter,1,221.6
+Lisice,2016,Winter,2,196.1
+Lisice,2016,Winter,3,170.0
+Lisice,2016,Winter,4,149.2
+Lisice,2016,Winter,5,129.3
+Lisice,2016,Winter,6,119.0
+Lisice,2016,Winter,7,114.1
+Lisice,2016,Winter,8,113.5
+Lisice,2016,Winter,9,108.2
+Lisice,2016,Winter,10,110.6
+Lisice,2016,Winter,11,93.7
+Lisice,2016,Winter,12,89.8
+Lisice,2016,Winter,13,80.2
+Lisice,2016,Winter,14,77.1
+Lisice,2016,Winter,15,80.8
+Lisice,2016,Winter,16,95.7
+Lisice,2016,Winter,17,123.9
+Lisice,2016,Winter,18,155.9
+Lisice,2016,Winter,19,190.1
+Lisice,2016,Winter,20,219.4
+Lisice,2016,Winter,21,238.2
+Lisice,2016,Winter,22,247.5
+Lisice,2016,Winter,23,251.9
+Lisice,2017,Summer,0,45.7
+Lisice,2017,Summer,1,42.9
+Lisice,2017,Summer,2,41.9
+Lisice,2017,Summer,3,39.4
+Lisice,2017,Summer,4,34.7
+Lisice,2017,Summer,5,33.4
+Lisice,2017,Summer,6,25.9
+Lisice,2017,Summer,7,25.3
+Lisice,2017,Summer,8,20.8
+Lisice,2017,Summer,9,20.8
+Lisice,2017,Summer,10,22.8
+Lisice,2017,Summer,11,22.6
+Lisice,2017,Summer,12,28.7
+Lisice,2017,Summer,13,22.2
+Lisice,2017,Summer,14,28.7
+Lisice,2017,Summer,15,23.4
+Lisice,2017,Summer,16,26.6
+Lisice,2017,Summer,17,29.3
+Lisice,2017,Summer,18,33.4
+Lisice,2017,Summer,19,39.3
+Lisice,2017,Summer,20,44.0
+Lisice,2017,Summer,21,45.9
+Lisice,2017,Summer,22,48.2
+Lisice,2017,Summer,23,44.6
+Lisice,2017,Winter,0,222.6
+Lisice,2017,Winter,1,203.1
+Lisice,2017,Winter,2,176.4
+Lisice,2017,Winter,3,155.5
+Lisice,2017,Winter,4,137.4
+Lisice,2017,Winter,5,122.2
+Lisice,2017,Winter,6,117.4
+Lisice,2017,Winter,7,112.9
+Lisice,2017,Winter,8,115.6
+Lisice,2017,Winter,9,115.3
+Lisice,2017,Winter,10,117.0
+Lisice,2017,Winter,11,107.8
+Lisice,2017,Winter,12,103.4
+Lisice,2017,Winter,13,95.4
+Lisice,2017,Winter,14,95.4
+Lisice,2017,Winter,15,98.7
+Lisice,2017,Winter,16,114.0
+Lisice,2017,Winter,17,138.6
+Lisice,2017,Winter,18,163.8
+Lisice,2017,Winter,19,191.5
+Lisice,2017,Winter,20,213.8
+Lisice,2017,Winter,21,225.2
+Lisice,2017,Winter,22,236.9
+Lisice,2017,Winter,23,233.7
+Lisice,2018,Summer,0,43.1
+Lisice,2018,Summer,1,44.7
+Lisice,2018,Summer,2,42.4
+Lisice,2018,Summer,3,38.5
+Lisice,2018,Summer,4,36.4
+Lisice,2018,Summer,5,35.2
+Lisice,2018,Summer,6,29.1
+Lisice,2018,Summer,7,25.9
+Lisice,2018,Summer,8,22.9
+Lisice,2018,Summer,9,21.6
+Lisice,2018,Summer,10,22.3
+Lisice,2018,Summer,11,26.3
+Lisice,2018,Summer,12,30.5
+Lisice,2018,Summer,13,30.4
+Lisice,2018,Summer,14,36.3
+Lisice,2018,Summer,15,34.3
+Lisice,2018,Summer,16,37.6
+Lisice,2018,Summer,17,38.6
+Lisice,2018,Summer,18,39.8
+Lisice,2018,Summer,19,42.2
+Lisice,2018,Summer,20,43.2
+Lisice,2018,Summer,21,45.1
+Lisice,2018,Summer,22,43.8
+Lisice,2018,Summer,23,48.2
+Lisice,2018,Winter,0,188.7
+Lisice,2018,Winter,1,176.3
+Lisice,2018,Winter,2,160.3
+Lisice,2018,Winter,3,141.5
+Lisice,2018,Winter,4,125.3
+Lisice,2018,Winter,5,108.4
+Lisice,2018,Winter,6,106.2
+Lisice,2018,Winter,7,102.2
+Lisice,2018,Winter,8,102.9
+Lisice,2018,Winter,9,99.3
+Lisice,2018,Winter,10,95.0
+Lisice,2018,Winter,11,81.2
+Lisice,2018,Winter,12,71.1
+Lisice,2018,Winter,13,65.4
+Lisice,2018,Winter,14,61.2
+Lisice,2018,Winter,15,65.9
+Lisice,2018,Winter,16,73.3
+Lisice,2018,Winter,17,98.0
+Lisice,2018,Winter,18,112.5
+Lisice,2018,Winter,19,140.8
+Lisice,2018,Winter,20,165.9
+Lisice,2018,Winter,21,174.4
+Lisice,2018,Winter,22,188.9
+Lisice,2018,Winter,23,187.0
+Lisice,2019,Winter,0,70.5
+Lisice,2019,Winter,1,57.7
+Lisice,2019,Winter,2,43.3
+Lisice,2019,Winter,3,42.0
+Lisice,2019,Winter,4,31.3
+Lisice,2019,Winter,5,35.6
+Lisice,2019,Winter,6,32.3
+Lisice,2019,Winter,7,35.9
+Lisice,2019,Winter,8,47.4
+Lisice,2019,Winter,9,53.2
+Lisice,2019,Winter,10,51.2
+Lisice,2019,Winter,11,52.3
+Lisice,2019,Winter,12,43.1
+Lisice,2019,Winter,13,43.3
+Lisice,2019,Winter,14,42.7
+Lisice,2019,Winter,15,42.7
+Lisice,2019,Winter,16,41.5
+Lisice,2019,Winter,17,50.6
+Lisice,2019,Winter,18,60.2
+Lisice,2019,Winter,19,71.8
+Lisice,2019,Winter,20,85.8
+Lisice,2019,Winter,21,88.0
+Lisice,2019,Winter,22,96.5
+Lisice,2019,Winter,23,87.8
+Lisice,2020,Summer,0,32.1
+Lisice,2020,Summer,1,30.8
+Lisice,2020,Summer,2,29.8
+Lisice,2020,Summer,3,26.3
+Lisice,2020,Summer,4,25.3
+Lisice,2020,Summer,5,22.2
+Lisice,2020,Summer,6,23.6
+Lisice,2020,Summer,7,24.4
+Lisice,2020,Summer,8,27.8
+Lisice,2020,Summer,9,29.1
+Lisice,2020,Summer,10,29.5
+Lisice,2020,Summer,11,28.7
+Lisice,2020,Summer,12,27.0
+Lisice,2020,Summer,13,25.1
+Lisice,2020,Summer,14,24.0
+Lisice,2020,Summer,15,23.3
+Lisice,2020,Summer,16,23.9
+Lisice,2020,Summer,17,23.6
+Lisice,2020,Summer,18,24.7
+Lisice,2020,Summer,19,26.2
+Lisice,2020,Summer,20,28.0
+Lisice,2020,Summer,21,33.0
+Lisice,2020,Summer,22,32.8
+Lisice,2020,Summer,23,35.1
+Lisice,2020,Winter,0,175.9
+Lisice,2020,Winter,1,160.5
+Lisice,2020,Winter,2,145.2
+Lisice,2020,Winter,3,125.4
+Lisice,2020,Winter,4,107.8
+Lisice,2020,Winter,5,92.1
+Lisice,2020,Winter,6,82.2
+Lisice,2020,Winter,7,80.5
+Lisice,2020,Winter,8,85.9
+Lisice,2020,Winter,9,87.9
+Lisice,2020,Winter,10,89.2
+Lisice,2020,Winter,11,83.6
+Lisice,2020,Winter,12,72.7
+Lisice,2020,Winter,13,65.3
+Lisice,2020,Winter,14,59.3
+Lisice,2020,Winter,15,58.8
+Lisice,2020,Winter,16,65.4
+Lisice,2020,Winter,17,86.9
+Lisice,2020,Winter,18,111.7
+Lisice,2020,Winter,19,135.6
+Lisice,2020,Winter,20,159.0
+Lisice,2020,Winter,21,173.8
+Lisice,2020,Winter,22,178.8
+Lisice,2020,Winter,23,182.8
+Lisice,2021,Summer,0,40.5
+Lisice,2021,Summer,1,34.7
+Lisice,2021,Summer,2,29.3
+Lisice,2021,Summer,3,27.7
+Lisice,2021,Summer,4,28.7
+Lisice,2021,Summer,5,32.2
+Lisice,2021,Summer,6,34.3
+Lisice,2021,Summer,7,35.3
+Lisice,2021,Summer,8,36.0
+Lisice,2021,Summer,9,35.0
+Lisice,2021,Summer,10,31.4
+Lisice,2021,Summer,11,29.6
+Lisice,2021,Summer,12,29.0
+Lisice,2021,Summer,13,29.5
+Lisice,2021,Summer,14,30.7
+Lisice,2021,Summer,15,31.4
+Lisice,2021,Summer,16,31.6
+Lisice,2021,Summer,17,31.4
+Lisice,2021,Summer,18,31.8
+Lisice,2021,Summer,19,40.0
+Lisice,2021,Summer,20,43.4
+Lisice,2021,Summer,21,43.1
+Lisice,2021,Summer,22,41.6
+Lisice,2021,Summer,23,41.1
+Lisice,2021,Winter,0,123.0
+Lisice,2021,Winter,1,112.3
+Lisice,2021,Winter,2,95.9
+Lisice,2021,Winter,3,79.2
+Lisice,2021,Winter,4,68.1
+Lisice,2021,Winter,5,60.5
+Lisice,2021,Winter,6,58.8
+Lisice,2021,Winter,7,64.3
+Lisice,2021,Winter,8,74.4
+Lisice,2021,Winter,9,71.3
+Lisice,2021,Winter,10,67.1
+Lisice,2021,Winter,11,60.7
+Lisice,2021,Winter,12,52.4
+Lisice,2021,Winter,13,42.9
+Lisice,2021,Winter,14,40.8
+Lisice,2021,Winter,15,40.9
+Lisice,2021,Winter,16,48.2
+Lisice,2021,Winter,17,77.5
+Lisice,2021,Winter,18,104.4
+Lisice,2021,Winter,19,114.8
+Lisice,2021,Winter,20,129.5
+Lisice,2021,Winter,21,136.5
+Lisice,2021,Winter,22,134.7
+Lisice,2021,Winter,23,133.0
+Lisice,2022,Summer,0,31.8
+Lisice,2022,Summer,1,29.6
+Lisice,2022,Summer,2,26.2
+Lisice,2022,Summer,3,24.3
+Lisice,2022,Summer,4,24.5
+Lisice,2022,Summer,5,26.0
+Lisice,2022,Summer,6,27.2
+Lisice,2022,Summer,7,28.7
+Lisice,2022,Summer,8,29.7
+Lisice,2022,Summer,9,27.8
+Lisice,2022,Summer,10,25.4
+Lisice,2022,Summer,11,24.8
+Lisice,2022,Summer,12,24.3
+Lisice,2022,Summer,13,23.4
+Lisice,2022,Summer,14,24.0
+Lisice,2022,Summer,15,25.1
+Lisice,2022,Summer,16,24.3
+Lisice,2022,Summer,17,24.0
+Lisice,2022,Summer,18,27.0
+Lisice,2022,Summer,19,33.3
+Lisice,2022,Summer,20,37.9
+Lisice,2022,Summer,21,36.2
+Lisice,2022,Summer,22,33.6
+Lisice,2022,Summer,23,32.8
+Lisice,2022,Winter,0,120.6
+Lisice,2022,Winter,1,108.2
+Lisice,2022,Winter,2,91.5
+Lisice,2022,Winter,3,79.9
+Lisice,2022,Winter,4,70.2
+Lisice,2022,Winter,5,61.9
+Lisice,2022,Winter,6,58.2
+Lisice,2022,Winter,7,63.3
+Lisice,2022,Winter,8,73.6
+Lisice,2022,Winter,9,68.2
+Lisice,2022,Winter,10,67.8
+Lisice,2022,Winter,11,56.0
+Lisice,2022,Winter,12,51.5
+Lisice,2022,Winter,13,46.2
+Lisice,2022,Winter,14,43.5
+Lisice,2022,Winter,15,45.4
+Lisice,2022,Winter,16,53.1
+Lisice,2022,Winter,17,81.2
+Lisice,2022,Winter,18,104.6
+Lisice,2022,Winter,19,117.4
+Lisice,2022,Winter,20,131.1
+Lisice,2022,Winter,21,135.4
+Lisice,2022,Winter,22,136.7
+Lisice,2022,Winter,23,130.7
+Lisice,2023,Summer,0,28.9
+Lisice,2023,Summer,1,28.5
+Lisice,2023,Summer,2,26.4
+Lisice,2023,Summer,3,22.8
+Lisice,2023,Summer,4,22.6
+Lisice,2023,Summer,5,24.4
+Lisice,2023,Summer,6,26.2
+Lisice,2023,Summer,7,26.9
+Lisice,2023,Summer,8,26.9
+Lisice,2023,Summer,9,26.3
+Lisice,2023,Summer,10,23.8
+Lisice,2023,Summer,11,22.7
+Lisice,2023,Summer,12,21.9
+Lisice,2023,Summer,13,22.2
+Lisice,2023,Summer,14,22.6
+Lisice,2023,Summer,15,23.4
+Lisice,2023,Summer,16,23.7
+Lisice,2023,Summer,17,22.5
+Lisice,2023,Summer,18,24.2
+Lisice,2023,Summer,19,27.9
+Lisice,2023,Summer,20,31.8
+Lisice,2023,Summer,21,31.3
+Lisice,2023,Summer,22,30.7
+Lisice,2023,Summer,23,30.8
+Lisice,2023,Winter,0,120.1
+Lisice,2023,Winter,1,107.6
+Lisice,2023,Winter,2,94.0
+Lisice,2023,Winter,3,79.6
+Lisice,2023,Winter,4,69.7
+Lisice,2023,Winter,5,62.4
+Lisice,2023,Winter,6,60.4
+Lisice,2023,Winter,7,67.4
+Lisice,2023,Winter,8,75.0
+Lisice,2023,Winter,9,70.4
+Lisice,2023,Winter,10,66.7
+Lisice,2023,Winter,11,60.2
+Lisice,2023,Winter,12,57.7
+Lisice,2023,Winter,13,53.6
+Lisice,2023,Winter,14,48.2
+Lisice,2023,Winter,15,46.7
+Lisice,2023,Winter,16,57.0
+Lisice,2023,Winter,17,78.4
+Lisice,2023,Winter,18,105.4
+Lisice,2023,Winter,19,114.8
+Lisice,2023,Winter,20,124.3
+Lisice,2023,Winter,21,139.8
+Lisice,2023,Winter,22,140.8
+Lisice,2023,Winter,23,134.6
+Lisice,2024,Summer,0,33.0
+Lisice,2024,Summer,1,32.8
+Lisice,2024,Summer,2,27.9
+Lisice,2024,Summer,3,25.4
+Lisice,2024,Summer,4,25.0
+Lisice,2024,Summer,5,26.5
+Lisice,2024,Summer,6,27.3
+Lisice,2024,Summer,7,28.8
+Lisice,2024,Summer,8,29.1
+Lisice,2024,Summer,9,29.1
+Lisice,2024,Summer,10,26.8
+Lisice,2024,Summer,11,25.9
+Lisice,2024,Summer,12,24.6
+Lisice,2024,Summer,13,24.9
+Lisice,2024,Summer,14,25.7
+Lisice,2024,Summer,15,25.7
+Lisice,2024,Summer,16,26.0
+Lisice,2024,Summer,17,25.2
+Lisice,2024,Summer,18,28.2
+Lisice,2024,Summer,19,33.2
+Lisice,2024,Summer,20,38.1
+Lisice,2024,Summer,21,35.8
+Lisice,2024,Summer,22,35.5
+Lisice,2024,Summer,23,35.5
+Lisice,2024,Winter,0,125.2
+Lisice,2024,Winter,1,123.3
+Lisice,2024,Winter,2,95.0
+Lisice,2024,Winter,3,82.3
+Lisice,2024,Winter,4,71.6
+Lisice,2024,Winter,5,64.2
+Lisice,2024,Winter,6,63.2
+Lisice,2024,Winter,7,69.6
+Lisice,2024,Winter,8,80.1
+Lisice,2024,Winter,9,73.5
+Lisice,2024,Winter,10,65.2
+Lisice,2024,Winter,11,55.2
+Lisice,2024,Winter,12,49.8
+Lisice,2024,Winter,13,45.9
+Lisice,2024,Winter,14,42.4
+Lisice,2024,Winter,15,43.8
+Lisice,2024,Winter,16,55.9
+Lisice,2024,Winter,17,83.5
+Lisice,2024,Winter,18,107.5
+Lisice,2024,Winter,19,118.5
+Lisice,2024,Winter,20,130.2
+Lisice,2024,Winter,21,135.9
+Lisice,2024,Winter,22,135.7
+Lisice,2024,Winter,23,133.1
+Lisice,2025,Summer,0,34.6
+Lisice,2025,Summer,1,34.5
+Lisice,2025,Summer,2,28.0
+Lisice,2025,Summer,3,24.9
+Lisice,2025,Summer,4,25.0
+Lisice,2025,Summer,5,26.9
+Lisice,2025,Summer,6,27.5
+Lisice,2025,Summer,7,28.9
+Lisice,2025,Summer,8,29.5
+Lisice,2025,Summer,9,29.1
+Lisice,2025,Summer,10,27.3
+Lisice,2025,Summer,11,24.7
+Lisice,2025,Summer,12,22.8
+Lisice,2025,Summer,13,23.3
+Lisice,2025,Summer,14,23.4
+Lisice,2025,Summer,15,24.6
+Lisice,2025,Summer,16,26.9
+Lisice,2025,Summer,17,22.8
+Lisice,2025,Summer,18,24.8
+Lisice,2025,Summer,19,34.7
+Lisice,2025,Summer,20,38.7
+Lisice,2025,Summer,21,40.0
+Lisice,2025,Summer,22,36.2
+Lisice,2025,Summer,23,35.8
+Lisice,2025,Winter,0,121.4
+Lisice,2025,Winter,1,120.8
+Lisice,2025,Winter,2,97.3
+Lisice,2025,Winter,3,86.4
+Lisice,2025,Winter,4,73.7
+Lisice,2025,Winter,5,66.8
+Lisice,2025,Winter,6,64.4
+Lisice,2025,Winter,7,68.3
+Lisice,2025,Winter,8,77.7
+Lisice,2025,Winter,9,71.6
+Lisice,2025,Winter,10,67.3
+Lisice,2025,Winter,11,60.1
+Lisice,2025,Winter,12,55.9
+Lisice,2025,Winter,13,52.1
+Lisice,2025,Winter,14,50.8
+Lisice,2025,Winter,15,52.5
+Lisice,2025,Winter,16,59.1
+Lisice,2025,Winter,17,82.1
+Lisice,2025,Winter,18,101.1
+Lisice,2025,Winter,19,114.5
+Lisice,2025,Winter,20,122.7
+Lisice,2025,Winter,21,132.3
+Lisice,2025,Winter,22,132.2
+Lisice,2025,Winter,23,127.6
+Lisice,2026,Summer,0,30.0
+Lisice,2026,Summer,1,29.8
+Lisice,2026,Summer,2,24.3
+Lisice,2026,Summer,3,22.8
+Lisice,2026,Summer,4,22.1
+Lisice,2026,Summer,5,24.6
+Lisice,2026,Summer,6,26.0
+Lisice,2026,Summer,7,26.9
+Lisice,2026,Summer,8,27.1
+Lisice,2026,Summer,9,26.1
+Lisice,2026,Summer,10,24.8
+Lisice,2026,Summer,11,22.7
+Lisice,2026,Summer,12,22.0
+Lisice,2026,Summer,13,22.4
+Lisice,2026,Summer,14,21.2
+Lisice,2026,Summer,15,22.7
+Lisice,2026,Summer,16,21.0
+Lisice,2026,Summer,17,23.1
+Lisice,2026,Summer,18,22.7
+Lisice,2026,Summer,19,28.0
+Lisice,2026,Summer,20,33.2
+Lisice,2026,Summer,21,32.3
+Lisice,2026,Summer,22,32.4
+Lisice,2026,Summer,23,32.8
+Lisice,2026,Winter,0,88.3
+Lisice,2026,Winter,1,88.5
+Lisice,2026,Winter,2,68.4
+Lisice,2026,Winter,3,60.1
+Lisice,2026,Winter,4,52.4
+Lisice,2026,Winter,5,47.0
+Lisice,2026,Winter,6,46.3
+Lisice,2026,Winter,7,50.5
+Lisice,2026,Winter,8,56.6
+Lisice,2026,Winter,9,55.5
+Lisice,2026,Winter,10,51.5
+Lisice,2026,Winter,11,46.0
+Lisice,2026,Winter,12,40.2
+Lisice,2026,Winter,13,36.1
+Lisice,2026,Winter,14,34.1
+Lisice,2026,Winter,15,33.5
+Lisice,2026,Winter,16,40.2
+Lisice,2026,Winter,17,57.4
+Lisice,2026,Winter,18,70.8
+Lisice,2026,Winter,19,84.5
+Lisice,2026,Winter,20,92.3
+Lisice,2026,Winter,21,99.0
+Lisice,2026,Winter,22,98.9
+Lisice,2026,Winter,23,97.0
+Miladinovci,2013,Summer,0,42.0
+Miladinovci,2013,Summer,1,41.2
+Miladinovci,2013,Summer,2,38.1
+Miladinovci,2013,Summer,3,35.5
+Miladinovci,2013,Summer,4,36.2
+Miladinovci,2013,Summer,5,31.7
+Miladinovci,2013,Summer,6,26.0
+Miladinovci,2013,Summer,7,20.7
+Miladinovci,2013,Summer,8,24.5
+Miladinovci,2013,Summer,9,27.7
+Miladinovci,2013,Summer,10,27.3
+Miladinovci,2013,Summer,11,25.5
+Miladinovci,2013,Summer,12,29.4
+Miladinovci,2013,Summer,13,27.7
+Miladinovci,2013,Summer,14,30.5
+Miladinovci,2013,Summer,15,32.0
+Miladinovci,2013,Summer,16,39.0
+Miladinovci,2013,Summer,17,41.4
+Miladinovci,2013,Summer,18,46.1
+Miladinovci,2013,Summer,19,53.2
+Miladinovci,2013,Summer,20,52.3
+Miladinovci,2013,Summer,21,44.5
+Miladinovci,2013,Summer,22,44.0
+Miladinovci,2013,Summer,23,40.8
+Miladinovci,2013,Winter,0,67.2
+Miladinovci,2013,Winter,1,64.1
+Miladinovci,2013,Winter,2,63.2
+Miladinovci,2013,Winter,3,60.4
+Miladinovci,2013,Winter,4,56.7
+Miladinovci,2013,Winter,5,58.4
+Miladinovci,2013,Winter,6,58.4
+Miladinovci,2013,Winter,7,67.8
+Miladinovci,2013,Winter,8,64.2
+Miladinovci,2013,Winter,9,53.6
+Miladinovci,2013,Winter,10,62.2
+Miladinovci,2013,Winter,11,63.5
+Miladinovci,2013,Winter,12,64.1
+Miladinovci,2013,Winter,13,60.7
+Miladinovci,2013,Winter,14,55.9
+Miladinovci,2013,Winter,15,69.9
+Miladinovci,2013,Winter,16,82.7
+Miladinovci,2013,Winter,17,82.0
+Miladinovci,2013,Winter,18,78.2
+Miladinovci,2013,Winter,19,76.4
+Miladinovci,2013,Winter,20,72.6
+Miladinovci,2013,Winter,21,71.8
+Miladinovci,2013,Winter,22,64.9
+Miladinovci,2013,Winter,23,63.0
+Miladinovci,2014,Summer,0,38.8
+Miladinovci,2014,Summer,1,34.7
+Miladinovci,2014,Summer,2,33.2
+Miladinovci,2014,Summer,3,29.1
+Miladinovci,2014,Summer,4,36.5
+Miladinovci,2014,Summer,5,34.9
+Miladinovci,2014,Summer,6,25.1
+Miladinovci,2014,Summer,7,16.5
+Miladinovci,2014,Summer,8,25.0
+Miladinovci,2014,Summer,9,33.1
+Miladinovci,2014,Summer,10,30.5
+Miladinovci,2014,Summer,11,24.8
+Miladinovci,2014,Summer,12,22.3
+Miladinovci,2014,Summer,13,25.6
+Miladinovci,2014,Summer,14,25.8
+Miladinovci,2014,Summer,15,29.4
+Miladinovci,2014,Summer,16,34.7
+Miladinovci,2014,Summer,17,42.7
+Miladinovci,2014,Summer,18,45.7
+Miladinovci,2014,Summer,19,61.2
+Miladinovci,2014,Summer,20,57.9
+Miladinovci,2014,Summer,21,41.0
+Miladinovci,2014,Summer,22,38.4
+Miladinovci,2014,Summer,23,41.5
+Miladinovci,2014,Winter,0,79.7
+Miladinovci,2014,Winter,1,79.0
+Miladinovci,2014,Winter,2,75.9
+Miladinovci,2014,Winter,3,71.9
+Miladinovci,2014,Winter,4,71.5
+Miladinovci,2014,Winter,5,75.2
+Miladinovci,2014,Winter,6,80.0
+Miladinovci,2014,Winter,7,89.2
+Miladinovci,2014,Winter,8,83.6
+Miladinovci,2014,Winter,9,75.1
+Miladinovci,2014,Winter,10,66.6
+Miladinovci,2014,Winter,11,63.2
+Miladinovci,2014,Winter,12,63.5
+Miladinovci,2014,Winter,13,60.7
+Miladinovci,2014,Winter,14,59.6
+Miladinovci,2014,Winter,15,69.7
+Miladinovci,2014,Winter,16,84.0
+Miladinovci,2014,Winter,17,87.0
+Miladinovci,2014,Winter,18,85.4
+Miladinovci,2014,Winter,19,88.0
+Miladinovci,2014,Winter,20,85.0
+Miladinovci,2014,Winter,21,84.8
+Miladinovci,2014,Winter,22,83.1
+Miladinovci,2014,Winter,23,82.5
+Miladinovci,2015,Summer,0,35.1
+Miladinovci,2015,Summer,1,31.9
+Miladinovci,2015,Summer,2,29.6
+Miladinovci,2015,Summer,3,31.3
+Miladinovci,2015,Summer,4,28.2
+Miladinovci,2015,Summer,5,26.2
+Miladinovci,2015,Summer,6,18.8
+Miladinovci,2015,Summer,7,12.1
+Miladinovci,2015,Summer,8,14.7
+Miladinovci,2015,Summer,9,19.9
+Miladinovci,2015,Summer,10,24.8
+Miladinovci,2015,Summer,11,24.1
+Miladinovci,2015,Summer,12,24.2
+Miladinovci,2015,Summer,13,23.4
+Miladinovci,2015,Summer,14,27.3
+Miladinovci,2015,Summer,15,30.6
+Miladinovci,2015,Summer,16,33.0
+Miladinovci,2015,Summer,17,34.7
+Miladinovci,2015,Summer,18,40.2
+Miladinovci,2015,Summer,19,51.5
+Miladinovci,2015,Summer,20,49.5
+Miladinovci,2015,Summer,21,38.3
+Miladinovci,2015,Summer,22,32.6
+Miladinovci,2015,Summer,23,33.8
+Miladinovci,2015,Winter,0,59.1
+Miladinovci,2015,Winter,1,54.7
+Miladinovci,2015,Winter,2,55.7
+Miladinovci,2015,Winter,3,53.9
+Miladinovci,2015,Winter,4,52.1
+Miladinovci,2015,Winter,5,52.4
+Miladinovci,2015,Winter,6,60.9
+Miladinovci,2015,Winter,7,71.4
+Miladinovci,2015,Winter,8,64.0
+Miladinovci,2015,Winter,9,64.0
+Miladinovci,2015,Winter,10,64.1
+Miladinovci,2015,Winter,11,66.2
+Miladinovci,2015,Winter,12,64.9
+Miladinovci,2015,Winter,13,58.3
+Miladinovci,2015,Winter,14,54.6
+Miladinovci,2015,Winter,15,66.4
+Miladinovci,2015,Winter,16,88.8
+Miladinovci,2015,Winter,17,89.1
+Miladinovci,2015,Winter,18,87.1
+Miladinovci,2015,Winter,19,79.4
+Miladinovci,2015,Winter,20,77.4
+Miladinovci,2015,Winter,21,72.7
+Miladinovci,2015,Winter,22,68.2
+Miladinovci,2015,Winter,23,65.1
+Miladinovci,2016,Summer,0,34.6
+Miladinovci,2016,Summer,1,32.1
+Miladinovci,2016,Summer,2,30.5
+Miladinovci,2016,Summer,3,25.5
+Miladinovci,2016,Summer,4,26.6
+Miladinovci,2016,Summer,5,25.8
+Miladinovci,2016,Summer,6,21.9
+Miladinovci,2016,Summer,7,15.7
+Miladinovci,2016,Summer,8,14.9
+Miladinovci,2016,Summer,9,18.4
+Miladinovci,2016,Summer,10,18.5
+Miladinovci,2016,Summer,11,24.8
+Miladinovci,2016,Summer,12,22.9
+Miladinovci,2016,Summer,13,24.7
+Miladinovci,2016,Summer,14,26.2
+Miladinovci,2016,Summer,15,33.1
+Miladinovci,2016,Summer,16,29.7
+Miladinovci,2016,Summer,17,30.6
+Miladinovci,2016,Summer,18,37.1
+Miladinovci,2016,Summer,19,44.0
+Miladinovci,2016,Summer,20,42.9
+Miladinovci,2016,Summer,21,38.4
+Miladinovci,2016,Summer,22,31.5
+Miladinovci,2016,Summer,23,31.3
+Miladinovci,2016,Winter,0,62.8
+Miladinovci,2016,Winter,1,56.3
+Miladinovci,2016,Winter,2,53.1
+Miladinovci,2016,Winter,3,51.5
+Miladinovci,2016,Winter,4,49.9
+Miladinovci,2016,Winter,5,52.4
+Miladinovci,2016,Winter,6,56.4
+Miladinovci,2016,Winter,7,68.4
+Miladinovci,2016,Winter,8,64.8
+Miladinovci,2016,Winter,9,61.7
+Miladinovci,2016,Winter,10,67.4
+Miladinovci,2016,Winter,11,64.3
+Miladinovci,2016,Winter,12,60.0
+Miladinovci,2016,Winter,13,56.3
+Miladinovci,2016,Winter,14,58.1
+Miladinovci,2016,Winter,15,64.1
+Miladinovci,2016,Winter,16,90.0
+Miladinovci,2016,Winter,17,99.4
+Miladinovci,2016,Winter,18,95.7
+Miladinovci,2016,Winter,19,88.0
+Miladinovci,2016,Winter,20,83.1
+Miladinovci,2016,Winter,21,80.3
+Miladinovci,2016,Winter,22,75.2
+Miladinovci,2016,Winter,23,72.2
+Miladinovci,2017,Summer,0,38.6
+Miladinovci,2017,Summer,1,30.8
+Miladinovci,2017,Summer,2,33.0
+Miladinovci,2017,Summer,3,33.3
+Miladinovci,2017,Summer,4,30.9
+Miladinovci,2017,Summer,5,30.7
+Miladinovci,2017,Summer,6,31.2
+Miladinovci,2017,Summer,7,28.3
+Miladinovci,2017,Summer,8,26.8
+Miladinovci,2017,Summer,9,26.7
+Miladinovci,2017,Summer,10,27.4
+Miladinovci,2017,Summer,11,28.3
+Miladinovci,2017,Summer,12,29.2
+Miladinovci,2017,Summer,13,27.5
+Miladinovci,2017,Summer,14,27.6
+Miladinovci,2017,Summer,15,29.4
+Miladinovci,2017,Summer,16,32.2
+Miladinovci,2017,Summer,17,32.3
+Miladinovci,2017,Summer,18,32.4
+Miladinovci,2017,Summer,19,38.1
+Miladinovci,2017,Summer,20,43.9
+Miladinovci,2017,Summer,21,39.9
+Miladinovci,2017,Summer,22,38.4
+Miladinovci,2017,Summer,23,37.3
+Miladinovci,2017,Winter,0,79.3
+Miladinovci,2017,Winter,1,70.5
+Miladinovci,2017,Winter,2,66.8
+Miladinovci,2017,Winter,3,66.6
+Miladinovci,2017,Winter,4,69.7
+Miladinovci,2017,Winter,5,77.7
+Miladinovci,2017,Winter,6,79.9
+Miladinovci,2017,Winter,7,89.7
+Miladinovci,2017,Winter,8,93.0
+Miladinovci,2017,Winter,9,90.8
+Miladinovci,2017,Winter,10,90.8
+Miladinovci,2017,Winter,11,89.5
+Miladinovci,2017,Winter,12,84.2
+Miladinovci,2017,Winter,13,81.5
+Miladinovci,2017,Winter,14,78.9
+Miladinovci,2017,Winter,15,83.6
+Miladinovci,2017,Winter,16,103.7
+Miladinovci,2017,Winter,17,125.2
+Miladinovci,2017,Winter,18,127.0
+Miladinovci,2017,Winter,19,124.0
+Miladinovci,2017,Winter,20,113.8
+Miladinovci,2017,Winter,21,109.2
+Miladinovci,2017,Winter,22,101.9
+Miladinovci,2017,Winter,23,96.3
+Miladinovci,2018,Summer,0,33.1
+Miladinovci,2018,Summer,1,30.5
+Miladinovci,2018,Summer,2,29.0
+Miladinovci,2018,Summer,3,28.3
+Miladinovci,2018,Summer,4,27.8
+Miladinovci,2018,Summer,5,30.3
+Miladinovci,2018,Summer,6,28.2
+Miladinovci,2018,Summer,7,21.9
+Miladinovci,2018,Summer,8,20.6
+Miladinovci,2018,Summer,9,23.6
+Miladinovci,2018,Summer,10,29.7
+Miladinovci,2018,Summer,11,28.4
+Miladinovci,2018,Summer,12,27.5
+Miladinovci,2018,Summer,13,27.2
+Miladinovci,2018,Summer,14,31.2
+Miladinovci,2018,Summer,15,33.5
+Miladinovci,2018,Summer,16,36.2
+Miladinovci,2018,Summer,17,32.8
+Miladinovci,2018,Summer,18,38.8
+Miladinovci,2018,Summer,19,42.9
+Miladinovci,2018,Summer,20,47.9
+Miladinovci,2018,Summer,21,41.2
+Miladinovci,2018,Summer,22,40.6
+Miladinovci,2018,Summer,23,37.6
+Miladinovci,2018,Winter,0,64.8
+Miladinovci,2018,Winter,1,57.1
+Miladinovci,2018,Winter,2,53.4
+Miladinovci,2018,Winter,3,51.9
+Miladinovci,2018,Winter,4,50.6
+Miladinovci,2018,Winter,5,53.8
+Miladinovci,2018,Winter,6,61.8
+Miladinovci,2018,Winter,7,75.2
+Miladinovci,2018,Winter,8,78.0
+Miladinovci,2018,Winter,9,74.8
+Miladinovci,2018,Winter,10,74.0
+Miladinovci,2018,Winter,11,69.9
+Miladinovci,2018,Winter,12,66.1
+Miladinovci,2018,Winter,13,62.1
+Miladinovci,2018,Winter,14,61.6
+Miladinovci,2018,Winter,15,67.3
+Miladinovci,2018,Winter,16,90.4
+Miladinovci,2018,Winter,17,111.7
+Miladinovci,2018,Winter,18,112.4
+Miladinovci,2018,Winter,19,111.1
+Miladinovci,2018,Winter,20,102.0
+Miladinovci,2018,Winter,21,96.3
+Miladinovci,2018,Winter,22,88.9
+Miladinovci,2018,Winter,23,80.8
+Miladinovci,2019,Summer,0,33.4
+Miladinovci,2019,Summer,1,28.8
+Miladinovci,2019,Summer,2,28.3
+Miladinovci,2019,Summer,3,27.7
+Miladinovci,2019,Summer,4,26.6
+Miladinovci,2019,Summer,5,28.5
+Miladinovci,2019,Summer,6,23.4
+Miladinovci,2019,Summer,7,17.6
+Miladinovci,2019,Summer,8,18.4
+Miladinovci,2019,Summer,9,22.1
+Miladinovci,2019,Summer,10,23.9
+Miladinovci,2019,Summer,11,23.4
+Miladinovci,2019,Summer,12,22.5
+Miladinovci,2019,Summer,13,24.1
+Miladinovci,2019,Summer,14,23.0
+Miladinovci,2019,Summer,15,26.1
+Miladinovci,2019,Summer,16,29.8
+Miladinovci,2019,Summer,17,29.6
+Miladinovci,2019,Summer,18,31.1
+Miladinovci,2019,Summer,19,40.4
+Miladinovci,2019,Summer,20,44.3
+Miladinovci,2019,Summer,21,38.5
+Miladinovci,2019,Summer,22,33.5
+Miladinovci,2019,Summer,23,32.4
+Miladinovci,2019,Winter,0,52.7
+Miladinovci,2019,Winter,1,49.4
+Miladinovci,2019,Winter,2,50.1
+Miladinovci,2019,Winter,3,48.1
+Miladinovci,2019,Winter,4,45.8
+Miladinovci,2019,Winter,5,46.9
+Miladinovci,2019,Winter,6,52.9
+Miladinovci,2019,Winter,7,60.9
+Miladinovci,2019,Winter,8,63.8
+Miladinovci,2019,Winter,9,64.0
+Miladinovci,2019,Winter,10,64.4
+Miladinovci,2019,Winter,11,64.9
+Miladinovci,2019,Winter,12,56.9
+Miladinovci,2019,Winter,13,56.7
+Miladinovci,2019,Winter,14,56.3
+Miladinovci,2019,Winter,15,61.8
+Miladinovci,2019,Winter,16,70.2
+Miladinovci,2019,Winter,17,87.5
+Miladinovci,2019,Winter,18,91.1
+Miladinovci,2019,Winter,19,90.4
+Miladinovci,2019,Winter,20,87.0
+Miladinovci,2019,Winter,21,82.3
+Miladinovci,2019,Winter,22,71.5
+Miladinovci,2019,Winter,23,68.7
+Miladinovci,2020,Summer,0,31.8
+Miladinovci,2020,Summer,1,25.3
+Miladinovci,2020,Summer,2,22.7
+Miladinovci,2020,Summer,3,22.3
+Miladinovci,2020,Summer,4,23.4
+Miladinovci,2020,Summer,5,20.1
+Miladinovci,2020,Summer,6,12.6
+Miladinovci,2020,Summer,7,12.6
+Miladinovci,2020,Summer,8,18.0
+Miladinovci,2020,Summer,9,22.7
+Miladinovci,2020,Summer,10,23.6
+Miladinovci,2020,Summer,11,22.8
+Miladinovci,2020,Summer,12,27.1
+Miladinovci,2020,Summer,13,21.5
+Miladinovci,2020,Summer,14,23.1
+Miladinovci,2020,Summer,15,22.8
+Miladinovci,2020,Summer,16,26.6
+Miladinovci,2020,Summer,17,30.9
+Miladinovci,2020,Summer,18,26.1
+Miladinovci,2020,Summer,19,35.4
+Miladinovci,2020,Summer,20,33.8
+Miladinovci,2020,Summer,21,27.1
+Miladinovci,2020,Summer,22,29.0
+Miladinovci,2020,Summer,23,26.3
+Miladinovci,2020,Winter,0,67.2
+Miladinovci,2020,Winter,1,60.7
+Miladinovci,2020,Winter,2,59.3
+Miladinovci,2020,Winter,3,57.9
+Miladinovci,2020,Winter,4,55.0
+Miladinovci,2020,Winter,5,56.2
+Miladinovci,2020,Winter,6,66.9
+Miladinovci,2020,Winter,7,79.8
+Miladinovci,2020,Winter,8,75.8
+Miladinovci,2020,Winter,9,65.9
+Miladinovci,2020,Winter,10,66.2
+Miladinovci,2020,Winter,11,65.3
+Miladinovci,2020,Winter,12,65.1
+Miladinovci,2020,Winter,13,59.5
+Miladinovci,2020,Winter,14,55.3
+Miladinovci,2020,Winter,15,61.3
+Miladinovci,2020,Winter,16,75.7
+Miladinovci,2020,Winter,17,99.5
+Miladinovci,2020,Winter,18,108.9
+Miladinovci,2020,Winter,19,109.7
+Miladinovci,2020,Winter,20,106.6
+Miladinovci,2020,Winter,21,106.1
+Miladinovci,2020,Winter,22,96.4
+Miladinovci,2020,Winter,23,86.6
+Miladinovci,2021,Summer,0,24.1
+Miladinovci,2021,Summer,1,22.1
+Miladinovci,2021,Summer,2,21.0
+Miladinovci,2021,Summer,3,20.4
+Miladinovci,2021,Summer,4,20.1
+Miladinovci,2021,Summer,5,21.7
+Miladinovci,2021,Summer,6,22.2
+Miladinovci,2021,Summer,7,23.3
+Miladinovci,2021,Summer,8,23.8
+Miladinovci,2021,Summer,9,24.2
+Miladinovci,2021,Summer,10,24.7
+Miladinovci,2021,Summer,11,24.1
+Miladinovci,2021,Summer,12,23.7
+Miladinovci,2021,Summer,13,25.0
+Miladinovci,2021,Summer,14,24.3
+Miladinovci,2021,Summer,15,25.0
+Miladinovci,2021,Summer,16,25.6
+Miladinovci,2021,Summer,17,28.0
+Miladinovci,2021,Summer,18,29.9
+Miladinovci,2021,Summer,19,34.9
+Miladinovci,2021,Summer,20,35.4
+Miladinovci,2021,Summer,21,29.9
+Miladinovci,2021,Summer,22,28.2
+Miladinovci,2021,Summer,23,25.5
+Miladinovci,2021,Winter,0,36.3
+Miladinovci,2021,Winter,1,31.0
+Miladinovci,2021,Winter,2,27.3
+Miladinovci,2021,Winter,3,23.5
+Miladinovci,2021,Winter,4,22.8
+Miladinovci,2021,Winter,5,23.3
+Miladinovci,2021,Winter,6,25.8
+Miladinovci,2021,Winter,7,33.2
+Miladinovci,2021,Winter,8,41.2
+Miladinovci,2021,Winter,9,40.1
+Miladinovci,2021,Winter,10,36.7
+Miladinovci,2021,Winter,11,34.5
+Miladinovci,2021,Winter,12,32.9
+Miladinovci,2021,Winter,13,30.4
+Miladinovci,2021,Winter,14,29.7
+Miladinovci,2021,Winter,15,31.6
+Miladinovci,2021,Winter,16,37.6
+Miladinovci,2021,Winter,17,54.1
+Miladinovci,2021,Winter,18,55.0
+Miladinovci,2021,Winter,19,53.1
+Miladinovci,2021,Winter,20,53.9
+Miladinovci,2021,Winter,21,51.7
+Miladinovci,2021,Winter,22,48.0
+Miladinovci,2021,Winter,23,42.1
+Miladinovci,2022,Summer,0,20.8
+Miladinovci,2022,Summer,1,19.5
+Miladinovci,2022,Summer,2,18.6
+Miladinovci,2022,Summer,3,17.2
+Miladinovci,2022,Summer,4,18.0
+Miladinovci,2022,Summer,5,20.1
+Miladinovci,2022,Summer,6,21.0
+Miladinovci,2022,Summer,7,20.4
+Miladinovci,2022,Summer,8,21.3
+Miladinovci,2022,Summer,9,21.9
+Miladinovci,2022,Summer,10,21.8
+Miladinovci,2022,Summer,11,21.6
+Miladinovci,2022,Summer,12,21.5
+Miladinovci,2022,Summer,13,21.4
+Miladinovci,2022,Summer,14,20.8
+Miladinovci,2022,Summer,15,21.8
+Miladinovci,2022,Summer,16,22.8
+Miladinovci,2022,Summer,17,23.9
+Miladinovci,2022,Summer,18,25.4
+Miladinovci,2022,Summer,19,32.0
+Miladinovci,2022,Summer,20,33.1
+Miladinovci,2022,Summer,21,28.1
+Miladinovci,2022,Summer,22,25.8
+Miladinovci,2022,Summer,23,22.5
+Miladinovci,2022,Winter,0,40.8
+Miladinovci,2022,Winter,1,34.8
+Miladinovci,2022,Winter,2,31.6
+Miladinovci,2022,Winter,3,29.0
+Miladinovci,2022,Winter,4,27.4
+Miladinovci,2022,Winter,5,26.6
+Miladinovci,2022,Winter,6,29.3
+Miladinovci,2022,Winter,7,35.4
+Miladinovci,2022,Winter,8,38.8
+Miladinovci,2022,Winter,9,37.6
+Miladinovci,2022,Winter,10,35.0
+Miladinovci,2022,Winter,11,33.2
+Miladinovci,2022,Winter,12,30.8
+Miladinovci,2022,Winter,13,29.7
+Miladinovci,2022,Winter,14,29.4
+Miladinovci,2022,Winter,15,31.4
+Miladinovci,2022,Winter,16,37.2
+Miladinovci,2022,Winter,17,53.1
+Miladinovci,2022,Winter,18,57.3
+Miladinovci,2022,Winter,19,56.4
+Miladinovci,2022,Winter,20,52.8
+Miladinovci,2022,Winter,21,51.9
+Miladinovci,2022,Winter,22,51.4
+Miladinovci,2022,Winter,23,47.3
+Miladinovci,2023,Summer,0,19.4
+Miladinovci,2023,Summer,1,19.4
+Miladinovci,2023,Summer,2,17.9
+Miladinovci,2023,Summer,3,17.0
+Miladinovci,2023,Summer,4,16.9
+Miladinovci,2023,Summer,5,19.5
+Miladinovci,2023,Summer,6,20.6
+Miladinovci,2023,Summer,7,19.6
+Miladinovci,2023,Summer,8,20.6
+Miladinovci,2023,Summer,9,20.5
+Miladinovci,2023,Summer,10,20.3
+Miladinovci,2023,Summer,11,19.6
+Miladinovci,2023,Summer,12,19.6
+Miladinovci,2023,Summer,13,18.4
+Miladinovci,2023,Summer,14,19.8
+Miladinovci,2023,Summer,15,19.1
+Miladinovci,2023,Summer,16,19.5
+Miladinovci,2023,Summer,17,19.5
+Miladinovci,2023,Summer,18,21.7
+Miladinovci,2023,Summer,19,26.5
+Miladinovci,2023,Summer,20,24.5
+Miladinovci,2023,Summer,21,24.3
+Miladinovci,2023,Summer,22,22.2
+Miladinovci,2023,Summer,23,21.1
+Miladinovci,2023,Winter,0,38.6
+Miladinovci,2023,Winter,1,34.0
+Miladinovci,2023,Winter,2,30.7
+Miladinovci,2023,Winter,3,27.9
+Miladinovci,2023,Winter,4,26.3
+Miladinovci,2023,Winter,5,26.0
+Miladinovci,2023,Winter,6,27.7
+Miladinovci,2023,Winter,7,34.3
+Miladinovci,2023,Winter,8,37.7
+Miladinovci,2023,Winter,9,37.4
+Miladinovci,2023,Winter,10,35.6
+Miladinovci,2023,Winter,11,33.5
+Miladinovci,2023,Winter,12,32.9
+Miladinovci,2023,Winter,13,30.0
+Miladinovci,2023,Winter,14,29.1
+Miladinovci,2023,Winter,15,31.7
+Miladinovci,2023,Winter,16,36.4
+Miladinovci,2023,Winter,17,50.1
+Miladinovci,2023,Winter,18,56.9
+Miladinovci,2023,Winter,19,53.8
+Miladinovci,2023,Winter,20,51.5
+Miladinovci,2023,Winter,21,48.8
+Miladinovci,2023,Winter,22,48.1
+Miladinovci,2023,Winter,23,43.4
+Miladinovci,2024,Summer,0,20.1
+Miladinovci,2024,Summer,1,19.0
+Miladinovci,2024,Summer,2,17.9
+Miladinovci,2024,Summer,3,17.2
+Miladinovci,2024,Summer,4,17.7
+Miladinovci,2024,Summer,5,19.3
+Miladinovci,2024,Summer,6,21.8
+Miladinovci,2024,Summer,7,21.8
+Miladinovci,2024,Summer,8,21.7
+Miladinovci,2024,Summer,9,22.2
+Miladinovci,2024,Summer,10,22.4
+Miladinovci,2024,Summer,11,23.2
+Miladinovci,2024,Summer,12,23.3
+Miladinovci,2024,Summer,13,21.9
+Miladinovci,2024,Summer,14,25.1
+Miladinovci,2024,Summer,15,24.2
+Miladinovci,2024,Summer,16,25.3
+Miladinovci,2024,Summer,17,23.9
+Miladinovci,2024,Summer,18,26.2
+Miladinovci,2024,Summer,19,29.6
+Miladinovci,2024,Summer,20,29.1
+Miladinovci,2024,Summer,21,26.7
+Miladinovci,2024,Summer,22,24.6
+Miladinovci,2024,Summer,23,22.3
+Miladinovci,2024,Winter,0,37.4
+Miladinovci,2024,Winter,1,35.1
+Miladinovci,2024,Winter,2,31.0
+Miladinovci,2024,Winter,3,27.1
+Miladinovci,2024,Winter,4,25.5
+Miladinovci,2024,Winter,5,24.7
+Miladinovci,2024,Winter,6,25.9
+Miladinovci,2024,Winter,7,32.0
+Miladinovci,2024,Winter,8,35.8
+Miladinovci,2024,Winter,9,36.6
+Miladinovci,2024,Winter,10,33.5
+Miladinovci,2024,Winter,11,30.1
+Miladinovci,2024,Winter,12,29.6
+Miladinovci,2024,Winter,13,27.5
+Miladinovci,2024,Winter,14,28.3
+Miladinovci,2024,Winter,15,28.4
+Miladinovci,2024,Winter,16,35.3
+Miladinovci,2024,Winter,17,49.7
+Miladinovci,2024,Winter,18,56.4
+Miladinovci,2024,Winter,19,54.5
+Miladinovci,2024,Winter,20,52.5
+Miladinovci,2024,Winter,21,48.1
+Miladinovci,2024,Winter,22,46.7
+Miladinovci,2024,Winter,23,42.8
+Miladinovci,2025,Summer,0,20.8
+Miladinovci,2025,Summer,1,19.6
+Miladinovci,2025,Summer,2,18.2
+Miladinovci,2025,Summer,3,17.7
+Miladinovci,2025,Summer,4,18.1
+Miladinovci,2025,Summer,5,20.2
+Miladinovci,2025,Summer,6,21.9
+Miladinovci,2025,Summer,7,22.3
+Miladinovci,2025,Summer,8,22.7
+Miladinovci,2025,Summer,9,22.6
+Miladinovci,2025,Summer,10,21.2
+Miladinovci,2025,Summer,11,20.9
+Miladinovci,2025,Summer,12,19.2
+Miladinovci,2025,Summer,13,18.1
+Miladinovci,2025,Summer,14,18.0
+Miladinovci,2025,Summer,15,17.5
+Miladinovci,2025,Summer,16,20.4
+Miladinovci,2025,Summer,17,19.5
+Miladinovci,2025,Summer,18,21.2
+Miladinovci,2025,Summer,19,27.9
+Miladinovci,2025,Summer,20,29.4
+Miladinovci,2025,Summer,21,29.4
+Miladinovci,2025,Summer,22,26.1
+Miladinovci,2025,Summer,23,23.4
+Miladinovci,2025,Winter,0,43.6
+Miladinovci,2025,Winter,1,38.1
+Miladinovci,2025,Winter,2,35.4
+Miladinovci,2025,Winter,3,33.4
+Miladinovci,2025,Winter,4,31.4
+Miladinovci,2025,Winter,5,30.1
+Miladinovci,2025,Winter,6,31.2
+Miladinovci,2025,Winter,7,37.0
+Miladinovci,2025,Winter,8,40.3
+Miladinovci,2025,Winter,9,39.9
+Miladinovci,2025,Winter,10,38.7
+Miladinovci,2025,Winter,11,38.4
+Miladinovci,2025,Winter,12,35.2
+Miladinovci,2025,Winter,13,33.2
+Miladinovci,2025,Winter,14,34.6
+Miladinovci,2025,Winter,15,35.6
+Miladinovci,2025,Winter,16,43.9
+Miladinovci,2025,Winter,17,57.6
+Miladinovci,2025,Winter,18,61.5
+Miladinovci,2025,Winter,19,62.2
+Miladinovci,2025,Winter,20,59.0
+Miladinovci,2025,Winter,21,55.3
+Miladinovci,2025,Winter,22,52.9
+Miladinovci,2025,Winter,23,49.2
+Miladinovci,2026,Summer,0,19.7
+Miladinovci,2026,Summer,1,17.8
+Miladinovci,2026,Summer,2,17.2
+Miladinovci,2026,Summer,3,16.5
+Miladinovci,2026,Summer,4,15.6
+Miladinovci,2026,Summer,5,17.2
+Miladinovci,2026,Summer,6,19.8
+Miladinovci,2026,Summer,7,20.0
+Miladinovci,2026,Summer,8,20.6
+Miladinovci,2026,Summer,9,20.1
+Miladinovci,2026,Summer,10,19.5
+Miladinovci,2026,Summer,11,19.3
+Miladinovci,2026,Summer,12,18.2
+Miladinovci,2026,Summer,13,17.7
+Miladinovci,2026,Summer,14,18.2
+Miladinovci,2026,Summer,15,18.4
+Miladinovci,2026,Summer,16,18.5
+Miladinovci,2026,Summer,17,19.5
+Miladinovci,2026,Summer,18,19.7
+Miladinovci,2026,Summer,19,24.9
+Miladinovci,2026,Summer,20,26.7
+Miladinovci,2026,Summer,21,25.1
+Miladinovci,2026,Summer,22,23.8
+Miladinovci,2026,Summer,23,22.2
+Miladinovci,2026,Winter,0,36.6
+Miladinovci,2026,Winter,1,31.3
+Miladinovci,2026,Winter,2,27.8
+Miladinovci,2026,Winter,3,24.3
+Miladinovci,2026,Winter,4,23.0
+Miladinovci,2026,Winter,5,22.8
+Miladinovci,2026,Winter,6,25.8
+Miladinovci,2026,Winter,7,30.9
+Miladinovci,2026,Winter,8,33.0
+Miladinovci,2026,Winter,9,32.1
+Miladinovci,2026,Winter,10,31.4
+Miladinovci,2026,Winter,11,29.2
+Miladinovci,2026,Winter,12,27.8
+Miladinovci,2026,Winter,13,27.1
+Miladinovci,2026,Winter,14,26.7
+Miladinovci,2026,Winter,15,26.6
+Miladinovci,2026,Winter,16,33.7
+Miladinovci,2026,Winter,17,47.5
+Miladinovci,2026,Winter,18,50.3
+Miladinovci,2026,Winter,19,49.6
+Miladinovci,2026,Winter,20,49.1
+Miladinovci,2026,Winter,21,46.5
+Miladinovci,2026,Winter,22,45.4
+Miladinovci,2026,Winter,23,41.8
+Rektorat,2021,Summer,0,35.9
+Rektorat,2021,Summer,1,30.2
+Rektorat,2021,Summer,2,27.6
+Rektorat,2021,Summer,3,25.4
+Rektorat,2021,Summer,4,24.5
+Rektorat,2021,Summer,5,28.9
+Rektorat,2021,Summer,6,32.1
+Rektorat,2021,Summer,7,36.9
+Rektorat,2021,Summer,8,38.7
+Rektorat,2021,Summer,9,37.8
+Rektorat,2021,Summer,10,34.8
+Rektorat,2021,Summer,11,34.5
+Rektorat,2021,Summer,12,33.6
+Rektorat,2021,Summer,13,33.8
+Rektorat,2021,Summer,14,35.7
+Rektorat,2021,Summer,15,33.7
+Rektorat,2021,Summer,16,36.2
+Rektorat,2021,Summer,17,35.2
+Rektorat,2021,Summer,18,36.0
+Rektorat,2021,Summer,19,40.9
+Rektorat,2021,Summer,20,44.3
+Rektorat,2021,Summer,21,45.3
+Rektorat,2021,Summer,22,45.6
+Rektorat,2021,Summer,23,41.4
+Rektorat,2021,Winter,0,72.1
+Rektorat,2021,Winter,1,60.4
+Rektorat,2021,Winter,2,57.1
+Rektorat,2021,Winter,3,49.4
+Rektorat,2021,Winter,4,44.7
+Rektorat,2021,Winter,5,43.6
+Rektorat,2021,Winter,6,43.3
+Rektorat,2021,Winter,7,48.1
+Rektorat,2021,Winter,8,53.7
+Rektorat,2021,Winter,9,59.7
+Rektorat,2021,Winter,10,59.6
+Rektorat,2021,Winter,11,57.3
+Rektorat,2021,Winter,12,51.7
+Rektorat,2021,Winter,13,49.3
+Rektorat,2021,Winter,14,46.1
+Rektorat,2021,Winter,15,51.1
+Rektorat,2021,Winter,16,57.5
+Rektorat,2021,Winter,17,70.0
+Rektorat,2021,Winter,18,88.5
+Rektorat,2021,Winter,19,88.2
+Rektorat,2021,Winter,20,81.2
+Rektorat,2021,Winter,21,82.3
+Rektorat,2021,Winter,22,84.6
+Rektorat,2021,Winter,23,80.9
+Rektorat,2022,Summer,0,33.1
+Rektorat,2022,Summer,1,29.0
+Rektorat,2022,Summer,2,25.7
+Rektorat,2022,Summer,3,24.1
+Rektorat,2022,Summer,4,24.2
+Rektorat,2022,Summer,5,27.0
+Rektorat,2022,Summer,6,31.1
+Rektorat,2022,Summer,7,34.5
+Rektorat,2022,Summer,8,34.8
+Rektorat,2022,Summer,9,35.0
+Rektorat,2022,Summer,10,32.0
+Rektorat,2022,Summer,11,30.6
+Rektorat,2022,Summer,12,30.0
+Rektorat,2022,Summer,13,29.2
+Rektorat,2022,Summer,14,29.2
+Rektorat,2022,Summer,15,30.6
+Rektorat,2022,Summer,16,30.4
+Rektorat,2022,Summer,17,28.3
+Rektorat,2022,Summer,18,31.1
+Rektorat,2022,Summer,19,33.8
+Rektorat,2022,Summer,20,39.7
+Rektorat,2022,Summer,21,40.2
+Rektorat,2022,Summer,22,39.7
+Rektorat,2022,Summer,23,36.6
+Rektorat,2022,Winter,0,82.5
+Rektorat,2022,Winter,1,73.1
+Rektorat,2022,Winter,2,67.2
+Rektorat,2022,Winter,3,60.6
+Rektorat,2022,Winter,4,57.6
+Rektorat,2022,Winter,5,53.1
+Rektorat,2022,Winter,6,53.6
+Rektorat,2022,Winter,7,54.2
+Rektorat,2022,Winter,8,58.4
+Rektorat,2022,Winter,9,59.7
+Rektorat,2022,Winter,10,60.1
+Rektorat,2022,Winter,11,60.6
+Rektorat,2022,Winter,12,54.4
+Rektorat,2022,Winter,13,50.3
+Rektorat,2022,Winter,14,47.7
+Rektorat,2022,Winter,15,47.4
+Rektorat,2022,Winter,16,55.6
+Rektorat,2022,Winter,17,69.3
+Rektorat,2022,Winter,18,84.6
+Rektorat,2022,Winter,19,88.9
+Rektorat,2022,Winter,20,86.6
+Rektorat,2022,Winter,21,85.2
+Rektorat,2022,Winter,22,84.1
+Rektorat,2022,Winter,23,87.9
+Rektorat,2023,Summer,0,26.7
+Rektorat,2023,Summer,1,24.6
+Rektorat,2023,Summer,2,21.1
+Rektorat,2023,Summer,3,18.5
+Rektorat,2023,Summer,4,18.9
+Rektorat,2023,Summer,5,21.7
+Rektorat,2023,Summer,6,23.4
+Rektorat,2023,Summer,7,25.5
+Rektorat,2023,Summer,8,28.9
+Rektorat,2023,Summer,9,25.5
+Rektorat,2023,Summer,10,23.1
+Rektorat,2023,Summer,11,21.4
+Rektorat,2023,Summer,12,19.8
+Rektorat,2023,Summer,13,21.2
+Rektorat,2023,Summer,14,22.4
+Rektorat,2023,Summer,15,24.4
+Rektorat,2023,Summer,16,24.1
+Rektorat,2023,Summer,17,22.1
+Rektorat,2023,Summer,18,22.2
+Rektorat,2023,Summer,19,25.2
+Rektorat,2023,Summer,20,26.4
+Rektorat,2023,Summer,21,28.5
+Rektorat,2023,Summer,22,30.0
+Rektorat,2023,Summer,23,29.4
+Rektorat,2023,Winter,0,88.4
+Rektorat,2023,Winter,1,88.0
+Rektorat,2023,Winter,2,80.6
+Rektorat,2023,Winter,3,72.3
+Rektorat,2023,Winter,4,62.9
+Rektorat,2023,Winter,5,59.6
+Rektorat,2023,Winter,6,57.7
+Rektorat,2023,Winter,7,59.3
+Rektorat,2023,Winter,8,65.8
+Rektorat,2023,Winter,9,65.4
+Rektorat,2023,Winter,10,67.1
+Rektorat,2023,Winter,11,64.2
+Rektorat,2023,Winter,12,62.0
+Rektorat,2023,Winter,13,57.1
+Rektorat,2023,Winter,14,53.3
+Rektorat,2023,Winter,15,51.1
+Rektorat,2023,Winter,16,67.3
+Rektorat,2023,Winter,17,84.5
+Rektorat,2023,Winter,18,108.6
+Rektorat,2023,Winter,19,100.3
+Rektorat,2023,Winter,20,94.9
+Rektorat,2023,Winter,21,98.0
+Rektorat,2023,Winter,22,98.8
+Rektorat,2023,Winter,23,101.2
+Rektorat,2024,Summer,0,27.9
+Rektorat,2024,Summer,1,24.3
+Rektorat,2024,Summer,2,22.6
+Rektorat,2024,Summer,3,20.9
+Rektorat,2024,Summer,4,20.0
+Rektorat,2024,Summer,5,22.0
+Rektorat,2024,Summer,6,24.7
+Rektorat,2024,Summer,7,27.6
+Rektorat,2024,Summer,8,27.9
+Rektorat,2024,Summer,9,27.1
+Rektorat,2024,Summer,10,26.1
+Rektorat,2024,Summer,11,25.5
+Rektorat,2024,Summer,12,26.0
+Rektorat,2024,Summer,13,25.6
+Rektorat,2024,Summer,14,25.9
+Rektorat,2024,Summer,15,26.3
+Rektorat,2024,Summer,16,26.6
+Rektorat,2024,Summer,17,25.9
+Rektorat,2024,Summer,18,26.2
+Rektorat,2024,Summer,19,28.3
+Rektorat,2024,Summer,20,33.0
+Rektorat,2024,Summer,21,33.6
+Rektorat,2024,Summer,22,32.8
+Rektorat,2024,Summer,23,30.1
+Rektorat,2024,Winter,0,80.8
+Rektorat,2024,Winter,1,75.5
+Rektorat,2024,Winter,2,66.0
+Rektorat,2024,Winter,3,58.7
+Rektorat,2024,Winter,4,54.9
+Rektorat,2024,Winter,5,50.5
+Rektorat,2024,Winter,6,49.0
+Rektorat,2024,Winter,7,51.1
+Rektorat,2024,Winter,8,57.2
+Rektorat,2024,Winter,9,59.0
+Rektorat,2024,Winter,10,58.6
+Rektorat,2024,Winter,11,57.1
+Rektorat,2024,Winter,12,51.8
+Rektorat,2024,Winter,13,46.7
+Rektorat,2024,Winter,14,44.6
+Rektorat,2024,Winter,15,45.9
+Rektorat,2024,Winter,16,54.8
+Rektorat,2024,Winter,17,74.8
+Rektorat,2024,Winter,18,92.1
+Rektorat,2024,Winter,19,88.3
+Rektorat,2024,Winter,20,85.9
+Rektorat,2024,Winter,21,88.6
+Rektorat,2024,Winter,22,86.0
+Rektorat,2024,Winter,23,87.2
+Rektorat,2025,Summer,0,27.1
+Rektorat,2025,Summer,1,26.3
+Rektorat,2025,Summer,2,23.9
+Rektorat,2025,Summer,3,21.8
+Rektorat,2025,Summer,4,22.1
+Rektorat,2025,Summer,5,23.8
+Rektorat,2025,Summer,6,26.3
+Rektorat,2025,Summer,7,30.4
+Rektorat,2025,Summer,8,30.4
+Rektorat,2025,Summer,9,29.1
+Rektorat,2025,Summer,10,26.5
+Rektorat,2025,Summer,11,23.9
+Rektorat,2025,Summer,12,23.2
+Rektorat,2025,Summer,13,22.2
+Rektorat,2025,Summer,14,23.7
+Rektorat,2025,Summer,15,22.5
+Rektorat,2025,Summer,16,23.6
+Rektorat,2025,Summer,17,23.2
+Rektorat,2025,Summer,18,22.6
+Rektorat,2025,Summer,19,25.5
+Rektorat,2025,Summer,20,31.6
+Rektorat,2025,Summer,21,35.5
+Rektorat,2025,Summer,22,33.3
+Rektorat,2025,Summer,23,31.7
+Rektorat,2025,Winter,0,79.8
+Rektorat,2025,Winter,1,72.1
+Rektorat,2025,Winter,2,66.4
+Rektorat,2025,Winter,3,61.0
+Rektorat,2025,Winter,4,57.5
+Rektorat,2025,Winter,5,53.3
+Rektorat,2025,Winter,6,52.6
+Rektorat,2025,Winter,7,52.7
+Rektorat,2025,Winter,8,56.0
+Rektorat,2025,Winter,9,55.7
+Rektorat,2025,Winter,10,58.2
+Rektorat,2025,Winter,11,58.0
+Rektorat,2025,Winter,12,52.3
+Rektorat,2025,Winter,13,49.9
+Rektorat,2025,Winter,14,50.4
+Rektorat,2025,Winter,15,50.7
+Rektorat,2025,Winter,16,57.8
+Rektorat,2025,Winter,17,71.4
+Rektorat,2025,Winter,18,84.3
+Rektorat,2025,Winter,19,83.5
+Rektorat,2025,Winter,20,84.8
+Rektorat,2025,Winter,21,81.6
+Rektorat,2025,Winter,22,81.1
+Rektorat,2025,Winter,23,83.1
+Rektorat,2026,Summer,0,25.3
+Rektorat,2026,Summer,1,22.5
+Rektorat,2026,Summer,2,20.6
+Rektorat,2026,Summer,3,19.3
+Rektorat,2026,Summer,4,18.2
+Rektorat,2026,Summer,5,20.7
+Rektorat,2026,Summer,6,23.1
+Rektorat,2026,Summer,7,25.1
+Rektorat,2026,Summer,8,26.6
+Rektorat,2026,Summer,9,26.7
+Rektorat,2026,Summer,10,25.9
+Rektorat,2026,Summer,11,22.7
+Rektorat,2026,Summer,12,22.4
+Rektorat,2026,Summer,13,22.0
+Rektorat,2026,Summer,14,22.7
+Rektorat,2026,Summer,15,22.4
+Rektorat,2026,Summer,16,22.7
+Rektorat,2026,Summer,17,23.1
+Rektorat,2026,Summer,18,20.7
+Rektorat,2026,Summer,19,24.8
+Rektorat,2026,Summer,20,30.4
+Rektorat,2026,Summer,21,30.1
+Rektorat,2026,Summer,22,29.0
+Rektorat,2026,Summer,23,27.2
+Rektorat,2026,Winter,0,63.1
+Rektorat,2026,Winter,1,56.2
+Rektorat,2026,Winter,2,51.0
+Rektorat,2026,Winter,3,45.0
+Rektorat,2026,Winter,4,42.3
+Rektorat,2026,Winter,5,40.0
+Rektorat,2026,Winter,6,40.2
+Rektorat,2026,Winter,7,40.3
+Rektorat,2026,Winter,8,42.8
+Rektorat,2026,Winter,9,43.5
+Rektorat,2026,Winter,10,45.6
+Rektorat,2026,Winter,11,42.8
+Rektorat,2026,Winter,12,39.1
+Rektorat,2026,Winter,13,36.4
+Rektorat,2026,Winter,14,37.5
+Rektorat,2026,Winter,15,37.2
+Rektorat,2026,Winter,16,43.5
+Rektorat,2026,Winter,17,56.3
+Rektorat,2026,Winter,18,65.9
+Rektorat,2026,Winter,19,66.6
+Rektorat,2026,Winter,20,68.9
+Rektorat,2026,Winter,21,68.4
+Rektorat,2026,Winter,22,65.0
+Rektorat,2026,Winter,23,67.3

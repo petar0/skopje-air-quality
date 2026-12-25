@@ -1,0 +1,77 @@
+station,year,valid_days,polluted_days,avg_pm10,coverage_pct,above_allowed,status,last_day
+Centar,2013,321,170,76.6,88,true,complete,2013-12-31
+Centar,2014,348,160,64.8,95,true,complete,2014-12-31
+Centar,2015,320,125,73.4,88,true,complete,2015-12-31
+Centar,2016,334,138,64.6,91,true,complete,2016-12-30
+Centar,2017,331,108,56.7,91,true,complete,2017-12-31
+Centar,2018,323,109,53.9,88,true,complete,2018-12-31
+Centar,2019,335,92,46.9,92,true,complete,2019-12-31
+Centar,2020,344,97,45.1,94,true,complete,2020-12-31
+Centar,2021,348,99,43.7,95,true,complete,2021-12-31
+Centar,2022,334,118,49.8,92,true,complete,2022-12-31
+Centar,2023,327,86,44.3,90,true,complete,2023-12-31
+Centar,2024,355,101,43.9,97,true,complete,2024-12-31
+Centar,2025,363,101,44.5,99,true,complete,2025-12-31
+Centar,2026,352,64,34.0,96,true,in progress,2026-12-24
+Gazi Baba,2013,209,124,68.0,57,true,too few days,2013-08-09
+Gazi Baba,2014,170,127,84.6,47,true,too few days,2014-12-31
+Gazi Baba,2015,332,162,80.9,91,true,complete,2015-12-31
+Gazi Baba,2016,260,161,84.4,71,true,too few days,2016-12-31
+Gazi Baba,2017,350,169,73.2,96,true,complete,2017-12-31
+Gazi Baba,2018,202,52,50.5,55,true,too few days,2018-08-12
+Gazi Baba,2019,126,35,41.5,35,false,too few days,2019-12-31
+Gazi Baba,2020,360,80,37.0,98,true,complete,2020-12-31
+Gazi Baba,2021,355,70,35.1,97,true,complete,2021-12-31
+Gazi Baba,2022,360,70,35.4,99,true,complete,2022-12-31
+Gazi Baba,2023,359,60,33.7,98,true,complete,2023-12-31
+Gazi Baba,2024,366,63,32.8,100,true,complete,2024-12-31
+Gazi Baba,2025,362,58,32.5,99,true,complete,2025-12-31
+Gazi Baba,2026,326,17,22.6,89,false,in progress,2026-12-21
+Karposh,2013,326,132,65.5,89,true,complete,2013-12-31
+Karposh,2014,344,141,61.0,94,true,complete,2014-12-31
+Karposh,2015,335,105,56.4,92,true,complete,2015-12-31
+Karposh,2016,361,134,60.6,99,true,complete,2016-12-31
+Karposh,2017,362,131,64.1,99,true,complete,2017-12-31
+Karposh,2018,360,125,54.2,99,true,complete,2018-12-31
+Karposh,2019,292,84,48.8,80,true,complete,2019-12-31
+Karposh,2020,282,97,49.1,77,true,complete,2020-12-31
+Karposh,2021,328,84,42.2,90,true,complete,2021-12-31
+Karposh,2022,309,67,39.7,85,true,complete,2022-12-31
+Karposh,2023,305,53,37.5,84,true,complete,2023-12-31
+Karposh,2024,348,64,35.7,95,true,complete,2024-12-31
+Karposh,2025,359,59,31.3,98,true,complete,2025-12-31
+Karposh,2026,349,42,31.8,96,true,in progress,2026-12-24
+Lisice,2013,349,195,85.7,96,true,complete,2013-12-31
+Lisice,2014,350,215,90.2,96,true,complete,2014-12-31
+Lisice,2015,365,163,88.5,100,true,complete,2015-12-31
+Lisice,2016,351,160,79.5,96,true,complete,2016-12-31
+Lisice,2017,356,145,75.3,98,true,complete,2017-12-31
+Lisice,2018,276,69,56.3,76,true,complete,2018-10-03
+Lisice,2019,14,7,54.4,4,false,too few days,2019-12-31
+Lisice,2020,360,132,60.4,98,true,complete,2020-12-31
+Lisice,2021,362,120,52.7,99,true,complete,2021-12-31
+Lisice,2022,361,118,49.9,99,true,complete,2022-12-31
+Lisice,2023,360,91,48.3,99,true,complete,2023-12-31
+Lisice,2024,353,103,49.5,96,true,complete,2024-12-31
+Lisice,2025,358,104,49.9,98,true,complete,2025-12-31
+Lisice,2026,353,73,39.2,97,true,in progress,2026-12-21
+Miladinovci,2013,201,48,42.9,55,true,too few days,2013-12-10
+Miladinovci,2014,248,87,54.1,68,true,too few days,2014-12-31
+Miladinovci,2015,363,66,41.3,99,true,complete,2015-12-31
+Miladinovci,2016,356,89,43.0,97,true,complete,2016-12-31
+Miladinovci,2017,353,109,52.4,97,true,complete,2017-12-31
+Miladinovci,2018,356,109,50.9,98,true,complete,2018-12-31
+Miladinovci,2019,357,101,46.7,98,true,complete,2019-12-31
+Miladinovci,2020,131,52,51.5,36,true,too few days,2020-07-20
+Miladinovci,2021,268,25,26.7,73,false,too few days,2021-12-31
+Miladinovci,2022,363,32,28.7,99,false,complete,2022-12-31
+Miladinovci,2023,365,35,27.1,100,false,complete,2023-12-31
+Miladinovci,2024,364,34,27.2,99,false,complete,2024-12-31
+Miladinovci,2025,364,36,28.5,100,true,complete,2025-12-31
+Miladinovci,2026,354,22,24.8,97,false,in progress,2026-12-24
+Rektorat,2021,270,65,41.7,74,true,too few days,2021-12-31
+Rektorat,2022,361,102,45.3,99,true,complete,2022-12-31
+Rektorat,2023,151,45,47.3,41,true,too few days,2023-12-31
+Rektorat,2024,365,86,41.4,100,true,complete,2024-12-31
+Rektorat,2025,350,78,40.5,96,true,complete,2025-12-31
+Rektorat,2026,330,52,33.8,90,true,in progress,2026-12-24
