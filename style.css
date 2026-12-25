@@ -27,6 +27,14 @@ h2 { font-size: 1.25rem; font-weight: 600; margin-bottom: 1rem; }
 a { color: var(--main); }
 .note { margin-top: 0.75rem; font-size: 0.9rem; color: var(--muted); }
 
+/* Links to the other pages. */
+nav { display: flex; flex-wrap: wrap; align-items: center; gap: 0.3rem 1.6rem; margin-bottom: 1rem; }
+nav a { padding: 0.2rem 0; border-bottom: 2px solid transparent; color: var(--text); text-decoration: none; }
+nav a:hover { color: var(--main); }
+nav [aria-current] { border-color: var(--main); color: var(--main); font-weight: 600; }
+nav .home { font-family: Lexend, sans-serif; font-weight: 600; }
+nav .code { margin-left: auto; }
+
 /* The title section looks like a light sky. */
 header {
   display: grid;
@@ -152,4 +160,5 @@ footer { margin-top: 1.5rem; font-size: 0.9rem; color: var(--muted); }
   .numbers .card { padding: 0.8rem; }
   .numbers p, .label { font-size: 0.85rem; }
   .numbers strong { font-size: 1.6rem; }
+  nav { gap: 0.3rem 1rem; font-size: 0.95rem; }
 }
