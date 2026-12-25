@@ -1,0 +1,155 @@
+/* All colors are here. page.js reads them too, so the charts always match the page. */
+:root {
+  --main: #0B6E99;    /* buttons, icons, the chosen station */
+  --accent: #D1480C;  /* summer, warnings, worse than the year before */
+  --gray: #B4C3CA;    /* the other stations in the charts */
+  --text: #17323D;
+  --muted: #4A626D;   /* small text */
+  --line: #D3E2E9;
+  --tint: #E3EEF3;    /* light blue behind icons and labels */
+  --page: #F3F8FA;
+}
+
+* { box-sizing: border-box; margin: 0; }
+
+body {
+  max-width: 1080px;
+  margin: 0 auto;
+  padding: 1.5rem 1rem 2rem;
+  background: var(--page);
+  color: var(--text);
+  font: 1rem/1.6 "Source Sans 3", sans-serif;
+}
+
+h1, h2, .question { font-family: Lexend, sans-serif; line-height: 1.25; text-wrap: balance; }
+h1 { font-size: clamp(2rem, 6vw, 2.6rem); }
+h2 { font-size: 1.25rem; font-weight: 600; margin-bottom: 1rem; }
+a { color: var(--main); }
+.note { margin-top: 0.75rem; font-size: 0.9rem; color: var(--muted); }
+
+/* The title section looks like a light sky. */
+header {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 2rem;
+  align-items: end;
+  padding: 2rem clamp(1.25rem, 4vw, 2.5rem) 0;
+  border-radius: 1rem;
+  background: linear-gradient(#CFE2EB, white);
+}
+header p { margin-top: 0.75rem; }
+header img { display: block; width: 100%; height: auto; }
+.question { font-size: 1.25rem; font-weight: 600; }
+.facts { display: flex; flex-wrap: wrap; gap: 0.5rem; margin: 1rem 0 1.75rem; padding: 0; list-style: none; }
+.facts li { padding: 0.1rem 0.6rem; border-radius: 0.5rem; background: var(--tint); font-size: 0.9rem; }
+
+/* White cards. */
+main { display: grid; gap: 1.5rem; margin-top: 1.5rem; }
+.card {
+  min-width: 0;
+  padding: 1.5rem;
+  border: 1px solid var(--line);
+  border-radius: 0.75rem;
+  background: white;
+  box-shadow: 0 2px 8px rgb(0 0 0 / 5%);
+}
+.pair { display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem; }
+.card ul { padding-left: 1.2rem; }
+.card li + li { margin-top: 0.5rem; }
+
+/* Icons are letters of the Material Symbols font. */
+.icon {
+  color: var(--main);
+  font: 1.25em/1 "Material Symbols Rounded";
+  vertical-align: -0.2em;
+}
+
+/* Station buttons are radio buttons, so they also work with the keyboard. */
+.filters { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 1.25rem 2rem; }
+fieldset { min-width: 0; padding: 0; border: 0; }
+legend, label { padding: 0; font-size: 0.9rem; }
+.buttons { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-top: 0.4rem; }
+.buttons input { position: absolute; opacity: 0; }
+.buttons span, .button, select {
+  display: inline-block;
+  padding: 0.45rem 0.9rem;
+  border: 1px solid var(--line);
+  border-radius: 0.6rem;
+  background: var(--page);
+  color: var(--text);
+  font: inherit;
+  font-size: 0.95rem;
+  text-decoration: none;
+  cursor: pointer;
+}
+.buttons span:hover, .button:hover, select:hover { border-color: var(--main); }
+.buttons input:checked + span, .button.main { border-color: var(--main); background: var(--main); color: white; }
+.button.main .icon { color: white; }
+.buttons input:focus-visible + span, .button:focus-visible, select:focus-visible, summary:focus-visible {
+  outline: 3px solid var(--accent);
+  outline-offset: 2px;
+}
+.filters select { display: block; width: 11rem; margin-top: 0.4rem; }
+.links { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-top: 1.25rem; }
+
+/* Message about a year that is not complete. */
+.message { padding: 0.8rem 1.1rem; border-radius: 0.75rem; background: #DBE9F0; }
+.message.warning { background: #FAE8E0; color: #8A2F07; }
+.message.warning .icon { color: inherit; }
+
+/* Four cards with key numbers. */
+.numbers { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1rem; min-height: 8.5rem; }
+.numbers .card { padding: 1rem 1.1rem; }
+.numbers p { font-size: 0.95rem; }
+.numbers .icon {
+  display: inline-block;
+  width: 1.7rem;
+  margin-right: 0.15rem;
+  border-radius: 0.4rem;
+  background: var(--tint);
+  font-size: 1.1rem;
+  line-height: 1.7rem;
+  text-align: center;
+  vertical-align: middle;
+}
+.numbers strong { display: block; margin: 0.2rem 0; font-size: 2.1rem; font-weight: 600; line-height: 1.3; }
+.label { display: inline-block; padding: 0.1rem 0.6rem; border-radius: 0.6rem; background: #EDF1F3; font-size: 0.9rem; }
+.label.worse { background: #FAE8E0; color: #8A2F07; }
+.label.better { background: var(--tint); color: #074B69; }
+
+/* Charts and their tooltips. */
+.chart { width: 100%; min-height: 260px; }
+.chart.tall { min-height: 340px; }
+#vg-tooltip-element.vg-tooltip {
+  border: 1px solid var(--line);
+  border-radius: 0.6rem;
+  color: var(--text);
+  font: 0.9rem "Source Sans 3", sans-serif;
+}
+
+/* Tables. */
+.table { overflow-x: auto; }
+.table.scroll { max-height: 22rem; margin: 1rem 0; overflow-y: auto; }
+.table table { width: 100%; border-collapse: collapse; font-size: 0.95rem; font-variant-numeric: tabular-nums; }
+.table th, .table td { padding: 0.45rem 0.75rem; border-bottom: 1px solid var(--line); text-align: left; white-space: nowrap; }
+.table th { position: sticky; top: 0; background: var(--tint); font-weight: 600; }
+summary { font-weight: 600; cursor: pointer; }
+details fieldset { margin-top: 1rem; }
+
+footer { margin-top: 1.5rem; font-size: 0.9rem; color: var(--muted); }
+
+/* Tablet: two number cards in a row. */
+@media (max-width: 900px) {
+  .numbers { grid-template-columns: 1fr 1fr; }
+}
+
+/* Phone: one column. */
+@media (max-width: 700px) {
+  header, .pair { grid-template-columns: 1fr; }
+  header { gap: 0; }
+  .card { padding: 1.1rem; }
+  .numbers { gap: 0.75rem; }
+  .numbers .card { padding: 0.8rem; }
+  .numbers p, .label { font-size: 0.85rem; }
+  .numbers strong { font-size: 1.6rem; }
+}

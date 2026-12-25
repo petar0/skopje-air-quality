@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Air quality in Skopje</title>
+  <meta name="description" content="How many days a year is the air in Skopje above the EU limit? Counted with SQL from official measurements.">
+
+  <!-- The preview when somebody shares the link, for example on LinkedIn -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Air quality in Skopje">
+  <meta property="og:description" content="How many days a year is the air in Skopje above the EU limit? Counted with SQL from official measurements.">
+  <meta property="og:url" content="https://petar0.github.io/skopje-air-quality/">
+  <meta property="og:image" content="https://petar0.github.io/skopje-air-quality/docs/page.jpg">
+
+  <link rel="icon" href="assets/skopje.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lexend:wght@600;700&family=Source+Sans+3:wght@400;600&display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Rounded&icon_names=air,calendar_month,code,database,date_range,download,gavel,hourglass_top,leaderboard,location_on,masks,schedule,table_chart,timeline,verified,warning&display=block">
+  <link rel="stylesheet" href="style.css">
+
+  <!-- Vega-Lite draws the charts -->
+  <script defer src="https://cdn.jsdelivr.net/npm/vega@6.4.4"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/vega-lite@6.5.0"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/vega-embed@8.0.0"></script>
+  <script defer src="page.js"></script>
+</head>
+<body>
+  <header>
+    <div>
+      <h1>Air quality in Skopje</h1>
+      <p class="question">How many days a year is the air above the EU limit?</p>
+      <p>
+        This page counts polluted days in the official measurements. A day is <strong>polluted</strong>
+        when its average PM10, the particles smaller than 10 micrometers that we breathe in, is above
+        50 µg/m³. EU rules allow 35 such days a year.
+      </p>
+      <ul class="facts">
+        <li><span class="icon" aria-hidden="true">location_on</span> <span id="fact-stations"></span></li>
+        <li><span class="icon" aria-hidden="true">calendar_month</span> <span id="fact-years"></span></li>
+        <li><span class="icon" aria-hidden="true">schedule</span> <span id="fact-rows"></span></li>
+      </ul>
+    </div>
+    <img src="assets/skopje.svg" alt="The Stone Bridge in Skopje under a winter sun" width="560" height="246">
+  </header>
+
+  <main>
+    <form class="card filters" id="filters">
+      <fieldset>
+        <legend>Choose a station</legend>
+        <div class="buttons" id="stations"></div>
+      </fieldset>
+      <label>Choose a year <select id="year"></select></label>
+    </form>
+
+    <p class="message" id="message" role="status" hidden></p>
+
+    <section class="numbers" id="numbers" aria-label="Key numbers"></section>
+
+    <section class="card">
+      <h2><span class="icon" aria-hidden="true">timeline</span> <span id="years-title"></span></h2>
+      <div class="chart tall" id="years-chart"></div>
+      <p class="note">
+        Gray lines are the other stations. An open circle is a year that is not finished.
+        A line has a gap when less than 75% of the days have valid data.
+      </p>
+    </section>
+
+    <div class="pair">
+      <section class="card">
+        <h2><span class="icon" aria-hidden="true">leaderboard</span> <span id="ranking-title"></span></h2>
+        <div class="chart" id="ranking-chart"></div>
+        <p class="note" id="ranking-note"></p>
+      </section>
+      <section class="card">
+        <h2><span class="icon" aria-hidden="true">calendar_month</span> <span id="months-title"></span></h2>
+        <div class="chart" id="months-chart"></div>
+        <p class="note" id="months-note"></p>
+      </section>
+    </div>
+
+    <div class="pair">
+      <section class="card">
+        <h2><span class="icon" aria-hidden="true">air</span> <span id="wind-title"></span></h2>
+        <div class="chart" id="wind-chart"></div>
+        <p class="note">
+          The winter days since 2021 are sorted by wind and split into four groups of the same size.
+          Winter is November to February.
+        </p>
+      </section>
+      <section class="card">
+        <h2><span class="icon" aria-hidden="true">schedule</span> <span id="hours-title"></span></h2>
+        <div class="chart" id="hours-chart"></div>
+        <p class="note">
+          Winter is November to February and summer is May to August. In summer the hours of Centar and
+          Karposh can be one hour ahead, because only these two stations follow summer time.
+        </p>
+      </section>
+    </div>
+
+    <div class="pair">
+      <section class="card">
+        <h2><span class="icon" aria-hidden="true">date_range</span> <span id="streaks-title"></span></h2>
+        <div class="table" id="streaks-table"></div>
+        <p class="note" id="streaks-note"></p>
+      </section>
+      <section class="card">
+        <h2><span class="icon" aria-hidden="true">verified</span> Can we trust these numbers?</h2>
+        <ul>
+          <li><strong>Check:</strong> <span id="quality-check"></span></li>
+          <li><strong>Cleaning:</strong> <span id="quality-cleaning"></span></li>
+          <li><strong>Updates:</strong> <span id="quality-update"></span></li>
+        </ul>
+        <p class="links">
+          <a class="button" href="https://www.eea.europa.eu/en/datahub/datahubitem-view/778ef9f5-6293-4846-badd-56a29c70880d"><span class="icon" aria-hidden="true">database</span> Official data</a>
+          <a class="button" href="https://github.com/petar0/skopje-air-quality"><span class="icon" aria-hidden="true">code</span> SQL code</a>
+        </p>
+      </section>
+    </div>
+
+    <details class="card">
+      <summary><span class="icon" aria-hidden="true">table_chart</span> Show the numbers as tables</summary>
+      <fieldset>
+        <legend id="tables-legend"></legend>
+        <div class="buttons" id="tables"></div>
+      </fieldset>
+      <div class="table scroll" id="table"></div>
+      <a class="button main" id="download" download><span class="icon" aria-hidden="true">download</span> Download for all stations (CSV)</a>
+    </details>
+  </main>
+
+  <footer>
+    Air: European Environment Agency (CC BY). Wind: Open-Meteo weather model (CC BY 4.0).
+    Check: <a href="https://air.moepp.gov.mk/Pages/DataAnalysis">Ministry of Environment, North Macedonia</a>.
+  </footer>
+  <noscript><p class="message warning">This page needs JavaScript to show the charts.</p></noscript>
+</body>
+</html>
